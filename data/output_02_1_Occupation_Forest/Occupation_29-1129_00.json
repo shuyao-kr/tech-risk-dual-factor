@@ -1,0 +1,291 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "29-1129.00",
+    "Title": "Therapists, All Other",
+    "Description": "All therapists not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Animal Assisted Therapist",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Animal Therapist",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Aromatherapist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Auriculotherapist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Aviation Medicine Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Chemical Dependency Therapist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Child Life Therapist",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Clinical Fellow",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Colon Therapist",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Corrective and Manual Arts Therapist",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Corrective Therapist",
+      "Short Title": null,
+      "Source(s)": "06,08"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Doctor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Doctor of Osteopathy",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Ear Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Ecotherapist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Educational Therapist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Electrotherapist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Exercise Scientist",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Health Therapist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Heliotherapist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Herb Counselor",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Herb Doctor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Herbalist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Homeopathic Doctor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Hydrotherapist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Hypnotherapist",
+      "Short Title": null,
+      "Source(s)": "04,08"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Industrial Therapist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Kinesiologist",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Kinesiotherapist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Magnetic Doctor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Manipulative Therapy Specialist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Manual Arts Therapist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Medical Doctor (MD)",
+      "Short Title": "MD",
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Medical Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Medicine Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Movement Therapist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Nephrologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Osteopath",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Peripatologist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Physical Integration Practitioner",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Play Therapist",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Rehabilitation Program Coordinator",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Reiki Practitioner",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Rolfer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Sanipractic Physician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Sex Therapist",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "29-1129.00",
+      "Alternate Title": "Sexologist",
+      "Short Title": null,
+      "Source(s)": "09"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "43-3099.00",
+    "Title": "Financial Clerks, All Other",
+    "Description": "All financial clerks not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "43-3099.00",
+      "Alternate Title": "Bank Vault Attendant",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-3099.00",
+      "Alternate Title": "Bank Vault Clerk",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-3099.00",
+      "Alternate Title": "Bank Vault Custodian",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-3099.00",
+      "Alternate Title": "Financial Operations Clerk",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-3099.00",
+      "Alternate Title": "Financial Reserve Clerk",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-3099.00",
+      "Alternate Title": "Safe Deposit Clerk",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-3099.00",
+      "Alternate Title": "Safety Deposit Clerk",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-3099.00",
+      "Alternate Title": "Vault Teller",
+      "Short Title": null,
+      "Source(s)": "04"
+    }
+  ]
+}

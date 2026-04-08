@@ -1,0 +1,1071 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "43-9199.00",
+    "Title": "Office and Administrative Support Workers, All Other",
+    "Description": "All office and administrative support workers not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Accuracy Expert",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Acreage Reporter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Addresser",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Admissions Coordinator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Advertising Assistant",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Aircraft Log Clerk",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Apartment Locator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Attendant",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Auction Assistant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Automobile Contract Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Bank Clerk",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Bank Vault Attendant",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Bank Vault Clerk",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Bank Vault Custodian",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Blood Bank Calendar Control Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Blueprint Reader",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Board Writer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Boardman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Booking Clerk",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Braille Transcriber",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Car Sealer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Career Guidance Technician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Cashier",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Catalogue Compiler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Catalogue Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Cataloguer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Charge Out Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Charter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Check Examiner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Church Communications Administrator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Circular Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Circular Stuffer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Claim Inspector",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Clerical Adviser",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Clerical Assigner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Clerical Grader",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Clerical Transcriber",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Clerk Stenographer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Clipper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Clipping Marker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Coin Counter and Wrapper",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Collator Operator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Commercial Reporter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Congressional Aide",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Congressional Assistant",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Copyright Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Copyright Expert",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Coupon Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Crew Clerk",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Currency Counter",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Data Transcriber",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Deputy Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Diagram Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Directory Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Directory Compiler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Document Coordinator",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Document Manager",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Drafting Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Drafting Technician",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Editorial Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Efficiency Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Election Judge",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Election Watcher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Embossing Machine Operator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Engineering Document Control Clerk",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Envelope Stuffer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Escrow Assistant",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Escrow Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Extension Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Fact Checker",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Farm Reporter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Film Reader",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Finance Assistant",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Finance Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Financial Operations Clerk",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Financial Reserve Clerk",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Fingerprint Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Fingerprint Technician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Fingerprinter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Flight Operations Specialist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Fraud Investigator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Freight Adjuster",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Freight Claim Investigator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Gas Usage Meter Clerk",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Gofer",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Hand Clerical Verifier",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Hearing Stenographer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Identification Technician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Inserter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Insurance Clerk",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Intermission Coordinator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Investigation Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Laboratory Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Land Classifier",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Land Leasing Examiner",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Legal Stenographer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Liability Analyst",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Mail Censor",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Mail Inserter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Maintenance of Way Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Manifest Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Microfilm Camera Operator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Microfilm Mounter",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Music Cataloguer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Music Copyist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "News Assistant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "News Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "News Clipping Cutter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Newspaper Clipper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Newspaper Inserter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Newspaper Stuffer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Notary Public",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Odd Ticket Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Office Inspector",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Operations Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "OSD Clerk (On Screen Display Clerk)",
+      "Short Title": "OSD Clerk",
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Paper Inserter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Parts Cataloger",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Pedigree Tracer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Penman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Performance Reporter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Pit Recorder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Platform Man",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Platform Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Poll Watcher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Press Clipper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Press Reader",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Prize Coordinator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Progress Man",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Progress Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Public Stenographer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Railroad Maintenance Clerk",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Reader",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Reference Investigator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Revenue Stamp Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Safe Deposit Clerk",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Safety Deposit Clerk",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Schedule Hanger",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Sealer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Service Assistant",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Service Observer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Settlement Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Shorthand Reporter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Signing Agent",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Special Certificate Dictator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Special Service Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Specifications Checker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Stenographer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Stenotype Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Stenotypist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Stuffer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Tabber",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Tag Writer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Tariff Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Tariff Inspector",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Technical Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Telegraph Service Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Terminal Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Test Grader",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Ticket Sorter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Ticket Taker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Ticket Writer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Tire Adjuster",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Tracer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Tracer Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Traffic Agent",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Transcribing Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Transfer Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Trip Follower",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Tub Puller",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Tube Man",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Tube Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Vault Teller",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Volunteer Coordinator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Watcher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Waterway Traffic Checker",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "43-9199.00",
+      "Alternate Title": "Weight and Balance Control Agent",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    }
+  ]
+}

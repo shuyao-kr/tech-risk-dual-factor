@@ -1,0 +1,135 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "19-1029.00",
+    "Title": "Biological Scientists, All Other",
+    "Description": "All biological scientists not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "19-1029.00",
+      "Alternate Title": "Algologist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-1029.00",
+      "Alternate Title": "Astrobiologist",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "19-1029.00",
+      "Alternate Title": "Bioanalyst",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-1029.00",
+      "Alternate Title": "Bioassayist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-1029.00",
+      "Alternate Title": "Biologist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-1029.00",
+      "Alternate Title": "Biomedical Scientist",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "19-1029.00",
+      "Alternate Title": "Botanist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-1029.00",
+      "Alternate Title": "Bryologist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-1029.00",
+      "Alternate Title": "Collector of Aquarium Specimens",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-1029.00",
+      "Alternate Title": "Embryologist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-1029.00",
+      "Alternate Title": "Etiologist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-1029.00",
+      "Alternate Title": "Morphologist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-1029.00",
+      "Alternate Title": "Mycologist",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "19-1029.00",
+      "Alternate Title": "Olericulturist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-1029.00",
+      "Alternate Title": "Osteologist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-1029.00",
+      "Alternate Title": "Paleobotanist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-1029.00",
+      "Alternate Title": "Physiologist",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "19-1029.00",
+      "Alternate Title": "Phytopathologist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-1029.00",
+      "Alternate Title": "Plant Etiologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "19-1029.00",
+      "Alternate Title": "Plant Taxonomist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-1029.00",
+      "Alternate Title": "Taxonomist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    }
+  ]
+}

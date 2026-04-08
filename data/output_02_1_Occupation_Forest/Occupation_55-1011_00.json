@@ -1,0 +1,69 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "55-1011.00",
+    "Title": "Air Crew Officers",
+    "Description": "Perform and direct in-flight duties to ensure the successful completion of combat, reconnaissance, transport, and search and rescue missions. Duties include operating aircraft communications and radar equipment, such as establishing satellite linkages and jamming enemy communications capabilities; operating aircraft weapons and defensive systems; conducting preflight, in-flight, and postflight inspections of onboard equipment; and directing cargo and personnel drops."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "55-1011.00",
+      "Alternate Title": "Airdrop Systems Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1011.00",
+      "Alternate Title": "Astronaut, Mission Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1011.00",
+      "Alternate Title": "Helicopter Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1011.00",
+      "Alternate Title": "Naval Flight Officer, Airborne Reconnaissance Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1011.00",
+      "Alternate Title": "Naval Flight Officer, Bombardier/Navigator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1011.00",
+      "Alternate Title": "Naval Flight Officer, Electronic Warfare Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1011.00",
+      "Alternate Title": "Naval Flight Officer, Qualified Supporting Arms Coordinator (Airborne)",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1011.00",
+      "Alternate Title": "Naval Flight Officer, Radar Intercept Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1011.00",
+      "Alternate Title": "Naval Flight Officer, Weapons Systems Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1011.00",
+      "Alternate Title": "Special Project Airborne Electronics Evaluator",
+      "Short Title": null,
+      "Source(s)": "04"
+    }
+  ]
+}

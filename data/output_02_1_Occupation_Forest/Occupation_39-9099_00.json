@@ -1,0 +1,357 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "39-9099.00",
+    "Title": "Personal Care and Service Workers, All Other",
+    "Description": "All personal care and service workers not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Airline Lounge Receptionist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Body Piercer",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Bootblack",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Brush Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Butler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Chaperon",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Chaperone",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Closet Organizer",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Costumer Assistant",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Cremator",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Crematory Attendant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Dance Hall Host/Hostess",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Department Store Door Greeter",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Dog Walker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Doorkeeper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Doula",
+      "Short Title": null,
+      "Source(s)": "04,09"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Dresser",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Electrologist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Escalator Attendant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Escalator Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Escort",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Footman",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Graves Registration Specialist",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Greeter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Ground Host/Hostess",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Home Organizer",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Hospitality Aide",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Hot Room Attendant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "House Servant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "House Sitter",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Household Worker",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Magnetic Healer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Marina Porter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Parlor Chaperone",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Party Planner",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Passenger Service Representative",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Pet Crematory Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Piercing Artist",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Powder Room Attendant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Private Household Worker",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Professional Organizer",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Research Subject",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Scalp Treatment Operator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Servant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Shine Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Shoe Shiner",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Shoeblack",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Shoeshiner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Slumber Room Attendant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Tattoo and Body Artist",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Tattoo Artist",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Tattoo Technician",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Tattooer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Tattooist",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Taxi Dancer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Ticket Dispenser Changer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Valet",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-9099.00",
+      "Alternate Title": "Wedding Planner",
+      "Short Title": null,
+      "Source(s)": "09"
+    }
+  ]
+}

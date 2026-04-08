@@ -1,0 +1,2673 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "51-2099.00",
+    "Title": "Assemblers and Fabricators, All Other",
+    "Description": "All assemblers and fabricators not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Action Finisher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Action Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Ager",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Air Bag Builder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Aluminum Boats Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Antenna Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Antisqueak Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Arm Rest Builder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Art Display Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Artificial Cherry Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Artificial Flower Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Artificial Pearl Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Assembler",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Assembler Musical Equipment",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Assembling Fabricator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Assembling Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Atomic Fuel Assembler",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Atomizer Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Auto Battery Builder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Auto Seat Cover Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Auto Slip Cover Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Auto Vinyl Top Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Automobile Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Automobile Parts Assembler",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Awning Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Back Hanger",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Baffle Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Baffle Mounter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Bait Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Balance Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Ball Holder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Ball Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Ballpoint Pens Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Band Attacher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Band Top Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Barrel Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Barrel Cap Setter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Barrel Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Barrel Raiser",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Barrel Straightener",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Base Brander",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Baser",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Bead Builder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Bead Stringer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Bead Wrapper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Beader",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Beading Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Bed Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Bed Spring Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Bell Maker",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Bellows Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Bellows Charger Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Belt Buckle Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Belt Molder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Bench Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Bench Hand",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Bicycle Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Billet Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Billiard Table Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Bird Cage Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Blasting Cap Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Blind Lacer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Blindmaker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Boat Outfitter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Boat Wrapper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Body Builder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Body Fitter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Body Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Booster Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Bottom Liner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Bow Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Bowling Ball Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Box Spring Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Box Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Brass Wind Instrument Maker",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Buckle Coverer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Buckle Gluer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Buckle Stringer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Button Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Button Riveter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Cabinet Mounter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Cabinetmaker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Cable Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Cable Mock Up Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Camera Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Camera Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Camper Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Can Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Cane Splicer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Caner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Car Builder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Car Head Liner Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Car Seat Coverer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Cartridge Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Case Fitter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Casing Puller",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Casing Tier",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Casing Trimmer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Chair Caner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Chair Frame Builder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Chair Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Chair Springer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Channel Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Clamp Carrier Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Clamp Jig Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Clamp Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Clamper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Colleter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Core Maker Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Cosmetic Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Coverer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Crate Builder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Crate Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Crutch Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Curtain Roller Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Curtain Stretcher Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Cushion Builder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Cushion Filler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Cushion Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Damper Fitter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Dater Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "De Icer Kit Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Deadener",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Deck Lid Fitter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Design Inserter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Desk Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Desk Pens Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Desolderer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Detailer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Detonator Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Detonator Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Dial Mounter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Dice Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Display Screen Fabricator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Doll Dresser",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Doll Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Door Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Door Builder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Door Fitter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Door Frame Builder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Door Framer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Door Hanger",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Door Liner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Door Paneler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Door Patcher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Doormaker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Drapery Rod Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Drawer Fitter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Drawer Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Drawer Upfitter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Drip Molder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Dust Mop Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Ear Muff Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Earring Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Egg Processor",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Elastic Tape Inserter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Electric Screw Driver Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Element Burner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Element Setter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "End Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Explosive Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Faucets Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Favor Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Filament Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Filament Shaper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Filters Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Final Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Final Assembly Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Finer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Finish Off Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Fireproof Door Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Fireworks Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Fireworks Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Fishing Floats Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Fitter",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Flange Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Fletcher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Flower Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Fly Finisher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Fly Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Fly Tier",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Frame Builder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Frame Expander",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Frame Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Framer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Framing Consultant",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Furniture Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Furniture Fabricator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Furniture Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Furniture Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Fuse Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Gasket Winder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Glass Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Glue Clamp Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Golf Club Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Grid Trimmer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Hair Spring Cutter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Hair Weaver",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Hand Bulldozer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Hand Cell Tuber",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Handbag Framer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Handbag Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Hardener",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Hardware Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Harmonica Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Harness Rigger",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Harnessmaker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Harp Action Assembler",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Headliner Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Hog Ringer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Hogshead Builder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Hogshead Cooper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Hogshead Mat Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Hood Fitter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Hood Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Hose Builder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Hose Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Housing Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Hub Bander",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Hydraulic Chair Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Igniter Assembler",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Insulation Blanket Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Insulator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Interior Assemblies Installer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Jig Builder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Jig Fitter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Joiner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Jointer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Keg Raiser",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Kiln Furniture Caster",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Knife Setter Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Knocker Off",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Knockup Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Lamp Shade Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Leak Hunter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Lens Matcher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Line Leader",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Line Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Lineman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Liner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Liner Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Liner Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Linker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Lure Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Machine Stuffer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Mainspring Former",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Mainspring Winder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Major Assembler",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Major Assembly Lineman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Mallet Cutter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Manufacturing Assembler",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Mat Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Mattress Filler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Mattress Finisher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Mattress Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Mattress Renovator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Mattress Stuffer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Mattress Weaver",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Mechanical Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Mechanical Pencils Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Medical Instrument Cable Fabricator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Metal Cabinet Finisher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Metal Casket Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Metal Casket Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Metal Container Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Metal Furniture Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Metal Hanger",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Metal Organ Pipe Maker",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Metal Trimmer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Metal Window Frame Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Meter Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Mica Paster",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Mirror Framer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Mock Up Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Mold Filler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Mounter",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Muffler Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Musical Instruments Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Oil Seal Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Operating Table Assembler",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Organ Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Organ Builder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Overcoil Stepper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Overcoiler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Pad Hand",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Pad Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Panel Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Paper Box Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Paper Novelty Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Paperboard Box Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Papier Mache' Molder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Pearl Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Pearl Stringer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Pegger",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Pen Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Pencil Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Photo Tube Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Piano Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Piano Builder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Piano Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Picture Frame Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Picture Framer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Pipe Organ Installer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Piston Maker",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Plastic Fabricator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Plastic Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Player Piano Technician",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Plexiglas Former",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Plier Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Plug Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Plywood Patcher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Pocket Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Pocketbook Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Pot Builder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Power Screwdriver Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Precision Electronic Equipment Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Prefabricator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Primer Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Production Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Production Hand",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Production Leader",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Production Line Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Production Line Operator",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Production Line Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Production Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Propellant Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Pulley Man",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Pulley Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Purse Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Quarter Trimmer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Quilt Stuffer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Racquet Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Raiser",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Range Mounter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Reed Maker",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Reel Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Reeler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Regulator Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Rod Hanger",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Roller",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Roller Skates Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Rubber Stamp Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Rush Seater",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Safety Glass Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Sample Card Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Sample Mounter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Sample Paster",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Sash Finisher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Sash Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Screen Door Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Screw Driver Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Screw Eye Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Scroll Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Seat Builder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Seat Cover Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Seat Coverer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Seat Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Seat Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Seater Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Shade Bander",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Sheet Turner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Shell Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Ship Liner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Shock Absorber Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Shower Doors and Panels Fabricator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Sign Fabricator",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Sign Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Silk Screen Frame Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Silver Holloware Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Small Parts Assembler",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Sneller",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Solar Fabrication Technician",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Speaker Mounter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Spring Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Spring Setter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Springer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Staker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Stamp Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Stem Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Stem Shaper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Stopperer Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Storm Door Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Storm Sash Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Stove Fitter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Stove Mounter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Subassembler",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Swatch Paster",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Table Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Table Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Tank Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Tank Cooper",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Tanker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Tap Builder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Tap Puller",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Tappet Adjuster",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Television Antenna Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Thermometer Maker",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Thermostat Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Tire Beader Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Top Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Toy Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Trailer Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Travel Trailer Components Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Traverse Rod Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Trim Attacher",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Trim Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Trim Line Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Trombone Slide Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Trophy Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Truck Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Truss Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Truss Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Tube Mounter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Tube Pusher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Umbrella Frame Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Unit Assembler",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Upfitter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Utility Bag Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Vacuum Bottle Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Valve Maker",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Veneer Layer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Venetian Blind Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Venetian Blind Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Vinyl Top Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Visor Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Watch Band Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Wax Pattern Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Weaver",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Webber",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Wheel Truer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Wicker Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Wig Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Window Assembler",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Window Caser",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Window Framer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Window Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Window Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Wire Frame Lampshade Maker",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Wire Frame Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Wire Mesh Filter Fabricator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Wood Calker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Wood Repatcher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Wooden Box Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-2099.00",
+      "Alternate Title": "Woodworker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    }
+  ]
+}

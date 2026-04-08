@@ -1,0 +1,45 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "55-1013.00",
+    "Title": "Armored Assault Vehicle Officers",
+    "Description": "Direct the operation of tanks, light armor, and amphibious assault vehicle units during combat situations on land or in aquatic environments. Duties include directing crew members in the operation of targeting and firing systems; coordinating the operation of advanced onboard communications and navigation equipment; directing the transport of personnel and equipment during combat; formulating and implementing battle plans, including the tactical employment of armored vehicle units; and coordinating with infantry, artillery, and air support units."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "55-1013.00",
+      "Alternate Title": "Armor Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1013.00",
+      "Alternate Title": "Assault Amphibious Vehicle (AAV) Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1013.00",
+      "Alternate Title": "Cavalry Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1013.00",
+      "Alternate Title": "Light-Armored Reconnaissance Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1013.00",
+      "Alternate Title": "Light-Armored Vehicle Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1013.00",
+      "Alternate Title": "Tank Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "55-3012.00",
+    "Title": "Aircraft Launch and Recovery Specialists",
+    "Description": "Operate and maintain catapults, arresting gear, and associated mechanical, hydraulic, and control systems involved primarily in aircraft carrier takeoff and landing operations. Duties include installing and maintaining visual landing aids; testing and maintaining launch and recovery equipment using electric and mechanical test equipment and hand tools; activating airfield arresting systems, such as crash barriers and cables, during emergency landing situations; directing aircraft launch and recovery operations using hand or light signals; and maintaining logs of airplane launches, recoveries, and equipment maintenance."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "55-3012.00",
+      "Alternate Title": "Aircraft Launch and Recovery Equipment Maintenance Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3012.00",
+      "Alternate Title": "Aircraft Launch and Recovery Technician",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "55-3012.00",
+      "Alternate Title": "Arresting Gear Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3012.00",
+      "Alternate Title": "Aviation Boatswain's Mate",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3012.00",
+      "Alternate Title": "Aviation Boatswain's Mate, Launching & Recovery Equipment",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3012.00",
+      "Alternate Title": "C-13 Catapult Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3012.00",
+      "Alternate Title": "Expeditionary Airfield Systems Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    }
+  ]
+}

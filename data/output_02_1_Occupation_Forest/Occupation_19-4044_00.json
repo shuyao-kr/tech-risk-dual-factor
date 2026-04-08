@@ -1,0 +1,1108 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "19-4044.00",
+    "Title": "Hydrologic Technicians",
+    "Description": "Collect and organize data concerning the distribution and circulation of ground and surface water, and data on its physical, chemical, and biological properties. Measure and report on flow rates and ground water levels, maintain field equipment, collect water samples, install and collect sampling equipment, and process samples for shipment to testing laboratories. May collect data on behalf of hydrologists, engineers, developers, government agencies, or agriculture."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Alternate Title": "Field Technician (Field Tech)",
+      "Short Title": "Field Tech",
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Alternate Title": "GIS Technician (Geographic Information System Technician)",
+      "Short Title": "GIS Technician",
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Alternate Title": "Groundwater Monitoring Technician",
+      "Short Title": null,
+      "Source(s)": "04,08"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Alternate Title": "Hydro Operator",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Alternate Title": "Hydrographer",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Alternate Title": "Hydrography Technician",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Alternate Title": "Hydrologic Aid",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Alternate Title": "Hydrologic Technician",
+      "Short Title": null,
+      "Source(s)": "08"
+    }
+  ],
+  "Interests": [
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.B.1.a",
+      "Element Name": "Realistic",
+      "Scale ID": "OI",
+      "Data Value": "5.48",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.B.1.b",
+      "Element Name": "Investigative",
+      "Scale ID": "OI",
+      "Data Value": "4.92",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.B.1.c",
+      "Element Name": "Artistic",
+      "Scale ID": "OI",
+      "Data Value": "1.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.B.1.d",
+      "Element Name": "Social",
+      "Scale ID": "OI",
+      "Data Value": "1.68",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.B.1.e",
+      "Element Name": "Enterprising",
+      "Scale ID": "OI",
+      "Data Value": "1.47",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.B.1.f",
+      "Element Name": "Conventional",
+      "Scale ID": "OI",
+      "Data Value": "5.28",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.B.1.g",
+      "Element Name": "First Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "1.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.B.1.h",
+      "Element Name": "Second Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "6.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.B.1.i",
+      "Element Name": "Third Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "2.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    }
+  ],
+  "Job_Zones": [
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Job Zone": "3",
+      "Date": "11/2021",
+      "Domain Source": "Analyst - Preliminary"
+    }
+  ],
+  "Related_Occupations": [
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Related O*NET-SOC Code": "19-2043.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "1"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Related O*NET-SOC Code": "17-2051.02",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "2"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Related O*NET-SOC Code": "19-4043.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "3"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Related O*NET-SOC Code": "11-9121.02",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "4"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Related O*NET-SOC Code": "19-1031.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "5"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Related O*NET-SOC Code": "19-2041.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "6"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Related O*NET-SOC Code": "17-3031.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "7"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Related O*NET-SOC Code": "19-4042.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "8"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Related O*NET-SOC Code": "17-3025.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "9"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Related O*NET-SOC Code": "17-2081.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "10"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Related O*NET-SOC Code": "17-1022.01",
+      "Relatedness Tier": "Supplemental",
+      "Index": "11"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Related O*NET-SOC Code": "19-2041.03",
+      "Relatedness Tier": "Supplemental",
+      "Index": "12"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Related O*NET-SOC Code": "19-2042.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "13"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Related O*NET-SOC Code": "19-2041.02",
+      "Relatedness Tier": "Supplemental",
+      "Index": "14"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Related O*NET-SOC Code": "15-1299.02",
+      "Relatedness Tier": "Supplemental",
+      "Index": "15"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Related O*NET-SOC Code": "19-2021.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "16"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Related O*NET-SOC Code": "19-3092.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "17"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Related O*NET-SOC Code": "17-2051.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "18"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Related O*NET-SOC Code": "19-4099.03",
+      "Relatedness Tier": "Supplemental",
+      "Index": "19"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Related O*NET-SOC Code": "19-2099.01",
+      "Relatedness Tier": "Supplemental",
+      "Index": "20"
+    }
+  ],
+  "Task_Statements": [
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22292",
+      "Task": "Analyze ecological data about the impact of pollution, erosion, floods, and other environmental problems on bodies of water.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22293",
+      "Task": "Answer technical questions from hydrologists, policymakers, or other customers developing water conservation plans.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22294",
+      "Task": "Apply research findings to minimize the environmental impacts of pollution, waterborne diseases, erosion, or sedimentation.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22295",
+      "Task": "Assist in designing programs to ensure the proper sealing of abandoned wells.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22296",
+      "Task": "Collect water and soil samples to test for physical, chemical, or biological properties, such as pH, oxygen level, temperature, and pollution.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22297",
+      "Task": "Develop computer models for hydrologic predictions.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22298",
+      "Task": "Estimate the costs and benefits of municipal projects, such as hydroelectric power plants, irrigation systems, and wastewater treatment facilities.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22299",
+      "Task": "Investigate complaints or conflicts related to the alteration of public waters by gathering information, recommending alternatives, or preparing legal documents.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22300",
+      "Task": "Investigate the properties, origins, or activities of glaciers, ice, snow, or permafrost.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22301",
+      "Task": "Locate and deliver information or data as requested by customers, such as contractors, government entities, and members of the public.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22302",
+      "Task": "Measure the properties of bodies of water, such as water levels, volume, and flow.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22303",
+      "Task": "Perform quality control checks on data to be used by hydrologists.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22304",
+      "Task": "Prepare, install, maintain, or repair equipment used for hydrologic study, such as water level recorders, stream flow gauges, and water analyzers.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22305",
+      "Task": "Provide real time data to emergency management and weather service personnel during flood events.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22306",
+      "Task": "Write groundwater contamination reports on known, suspected, or potential hazardous waste sites.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22307",
+      "Task": "Write materials for research publications, such as maps, tables, and reports, to disseminate findings.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    }
+  ],
+  "Tasks_to_DWAs": [
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22292",
+      "DWA ID": "4.A.2.a.4.I01.D04",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22293",
+      "DWA ID": "4.A.4.b.6.I03.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22294",
+      "DWA ID": "4.A.2.b.2.I16.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22295",
+      "DWA ID": "4.A.3.a.1.I07.D07",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22296",
+      "DWA ID": "4.A.3.a.2.I38.D05",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22297",
+      "DWA ID": "4.A.2.b.2.I26.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22298",
+      "DWA ID": "4.A.2.a.4.I05.D08",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22299",
+      "DWA ID": "4.A.2.a.2.I03.D05",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22299",
+      "DWA ID": "4.A.4.b.6.I03.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22300",
+      "DWA ID": "4.A.1.a.1.I08.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22301",
+      "DWA ID": "4.A.1.a.1.I04.D07",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22301",
+      "DWA ID": "4.A.4.a.2.I01.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22302",
+      "DWA ID": "4.A.1.b.3.I01.D17",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22303",
+      "DWA ID": "4.A.2.a.2.I01.D06",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22304",
+      "DWA ID": "4.A.3.a.1.I03.D16",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22304",
+      "DWA ID": "4.A.3.a.2.I04.D13",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22305",
+      "DWA ID": "4.A.4.b.6.I09.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22306",
+      "DWA ID": "4.A.3.b.6.I03.D06",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22307",
+      "DWA ID": "4.A.2.b.2.I18.D14",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Task ID": "22307",
+      "DWA ID": "4.A.3.b.6.I03.D06",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    }
+  ],
+  "Technology_Skills": [
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Example": "Adobe Acrobat",
+      "Commodity Code": "43232202",
+      "Commodity Title": "Document management software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Example": "Datasurge GEOPRO",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Example": "Delft GeoSystems MStab",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Example": "Email software",
+      "Commodity Code": "43233501",
+      "Commodity Title": "Electronic mail software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Example": "ESRI ArcGIS software",
+      "Commodity Code": "43232510",
+      "Commodity Title": "Geographic information system",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Example": "ESRI ArcInfo",
+      "Commodity Code": "43232510",
+      "Commodity Title": "Geographic information system",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Example": "ESRI ArcView",
+      "Commodity Code": "43232510",
+      "Commodity Title": "Geographic information system",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Example": "GEO-SLOPE SEEP/W",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Example": "Geographic information system GIS software",
+      "Commodity Code": "43232510",
+      "Commodity Title": "Geographic information system",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Example": "Geographic information system GIS systems",
+      "Commodity Code": "43232510",
+      "Commodity Title": "Geographic information system",
+      "Hot Technology": "N",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Example": "Microsoft Access",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Example": "Microsoft Active Server Pages ASP",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Example": "Microsoft Excel",
+      "Commodity Code": "43232110",
+      "Commodity Title": "Spreadsheet software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Example": "Microsoft Office software",
+      "Commodity Code": "43231513",
+      "Commodity Title": "Office suite software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Example": "Microsoft Outlook",
+      "Commodity Code": "43233501",
+      "Commodity Title": "Electronic mail software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Example": "Microsoft PowerPoint",
+      "Commodity Code": "43232106",
+      "Commodity Title": "Presentation software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Example": "Microsoft Windows",
+      "Commodity Code": "43233004",
+      "Commodity Title": "Operating system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Example": "Microsoft Word",
+      "Commodity Code": "43232104",
+      "Commodity Title": "Word processing software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Example": "Mitre Software GSLOPE",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Example": "Salix Applied Earthcare Erosion Draw",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Example": "State Soil Geographic STATSGO Database",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    }
+  ],
+  "Work_Styles": [
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.1.a",
+      "Element Name": "Innovation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.1.a",
+      "Element Name": "Innovation",
+      "Scale ID": "WI",
+      "Data Value": "1.23",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.1.b",
+      "Element Name": "Achievement Orientation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.1.b",
+      "Element Name": "Achievement Orientation",
+      "Scale ID": "WI",
+      "Data Value": "1.58",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.1.c",
+      "Element Name": "Intellectual Curiosity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.1.c",
+      "Element Name": "Intellectual Curiosity",
+      "Scale ID": "WI",
+      "Data Value": "1.97",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.1.d",
+      "Element Name": "Tolerance for Ambiguity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.1.d",
+      "Element Name": "Tolerance for Ambiguity",
+      "Scale ID": "WI",
+      "Data Value": "1.16",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.1.e",
+      "Element Name": "Initiative",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.1.e",
+      "Element Name": "Initiative",
+      "Scale ID": "WI",
+      "Data Value": "1.35",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.1.f",
+      "Element Name": "Adaptability",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.1.f",
+      "Element Name": "Adaptability",
+      "Scale ID": "WI",
+      "Data Value": "1.58",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.1.g",
+      "Element Name": "Self-Confidence",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.1.g",
+      "Element Name": "Self-Confidence",
+      "Scale ID": "WI",
+      "Data Value": "0.99",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.1.h",
+      "Element Name": "Perseverance",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.1.h",
+      "Element Name": "Perseverance",
+      "Scale ID": "WI",
+      "Data Value": "1.52",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.1.i",
+      "Element Name": "Leadership Orientation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.1.i",
+      "Element Name": "Leadership Orientation",
+      "Scale ID": "WI",
+      "Data Value": "0.14",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.2.a",
+      "Element Name": "Humility",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.2.a",
+      "Element Name": "Humility",
+      "Scale ID": "WI",
+      "Data Value": "0.40",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.2.b",
+      "Element Name": "Sincerity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.2.b",
+      "Element Name": "Sincerity",
+      "Scale ID": "WI",
+      "Data Value": "0.76",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.2.c",
+      "Element Name": "Empathy",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.2.c",
+      "Element Name": "Empathy",
+      "Scale ID": "WI",
+      "Data Value": "0.23",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.2.d",
+      "Element Name": "Cooperation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.2.d",
+      "Element Name": "Cooperation",
+      "Scale ID": "WI",
+      "Data Value": "1.47",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.2.e",
+      "Element Name": "Optimism",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.2.e",
+      "Element Name": "Optimism",
+      "Scale ID": "WI",
+      "Data Value": "0.20",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.2.f",
+      "Element Name": "Social Orientation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.2.f",
+      "Element Name": "Social Orientation",
+      "Scale ID": "WI",
+      "Data Value": "0.25",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.3.a",
+      "Element Name": "Cautiousness",
+      "Scale ID": "DR",
+      "Data Value": "1.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.3.a",
+      "Element Name": "Cautiousness",
+      "Scale ID": "WI",
+      "Data Value": "2.03",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.3.b",
+      "Element Name": "Attention to Detail",
+      "Scale ID": "DR",
+      "Data Value": "2.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.3.b",
+      "Element Name": "Attention to Detail",
+      "Scale ID": "WI",
+      "Data Value": "2.57",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.3.c",
+      "Element Name": "Dependability",
+      "Scale ID": "DR",
+      "Data Value": "3.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.3.c",
+      "Element Name": "Dependability",
+      "Scale ID": "WI",
+      "Data Value": "2.47",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.3.d",
+      "Element Name": "Integrity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.3.d",
+      "Element Name": "Integrity",
+      "Scale ID": "WI",
+      "Data Value": "1.89",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.4.a",
+      "Element Name": "Stress Tolerance",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.4.a",
+      "Element Name": "Stress Tolerance",
+      "Scale ID": "WI",
+      "Data Value": "0.93",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.4.b",
+      "Element Name": "Self-Control",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "19-4044.00",
+      "Element ID": "1.D.4.b",
+      "Element Name": "Self-Control",
+      "Scale ID": "WI",
+      "Data Value": "0.80",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    }
+  ]
+}

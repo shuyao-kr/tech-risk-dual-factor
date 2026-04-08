@@ -1,0 +1,57 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "29-1029.00",
+    "Title": "Dentists, All Other Specialists",
+    "Description": "All dentists not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "29-1029.00",
+      "Alternate Title": "Cosmetic Dentist",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "29-1029.00",
+      "Alternate Title": "Endodontist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-1029.00",
+      "Alternate Title": "Maxillofacial Pathology",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1029.00",
+      "Alternate Title": "Oral Pathologist",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "29-1029.00",
+      "Alternate Title": "Pediatric Dentist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-1029.00",
+      "Alternate Title": "Pedodontist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-1029.00",
+      "Alternate Title": "Periodontist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-1029.00",
+      "Alternate Title": "Public Health Dentist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    }
+  ]
+}

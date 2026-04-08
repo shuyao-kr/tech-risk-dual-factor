@@ -1,0 +1,417 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "41-9099.00",
+    "Title": "Sales and Related Workers, All Other",
+    "Description": "All sales and related workers not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Advertisement Distributor",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Apparel Stock Checker",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Appraiser",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Auctioneer",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Automobile Locator",
+      "Short Title": null,
+      "Source(s)": "06,08"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Bid Analyst",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Blood Donor Recruiter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Bridal Consultant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Cemetery Counselor",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Circulation Man",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Coin Collector",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Collector",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Commercial Representative",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Comparison Shopper",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Competitive Shopper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Contact Person",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Counselor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Customer Service Clerk",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Department Store Door Greeter",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Donor Relations Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Drapery and Upholstery Estimator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Drapery and Upholstery Measurer",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Field Representative",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Freight Solicitor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Fund Raiser",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Gift Wrapper",
+      "Short Title": null,
+      "Source(s)": "06,08"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Greeter",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Group Sales Representative",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Investigative Shopper",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Leaflet Distributor",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Linen Controller",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Liquidator",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Livestock Auctioneer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Measurer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Membership Solicitor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Memorial Adviser",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Memorial Counselor",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Merchandise Shopper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Moving Consultant",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Mystery Shopper",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Pawn Broker",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Pawn Shop Clerk",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Pawnbroker",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "People Greeter",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Personal Shopper",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Professional Shopper",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Rug Measurer",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Sales Assistant",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Sales Coordinator",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Sales Specialist",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Service Representative",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Shopper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Shorer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Soliciting Freight Agent",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Song Plugger",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Sponsor",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Stamp Analyst",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Stamp Classifier",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Store Gift Wrap Associate",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Store Shopper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Territory Manager",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Ticket Broker",
+      "Short Title": null,
+      "Source(s)": "04,08"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Ticket Speculator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Trousseau Consultant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Vending Machine Operator",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Wedding Consultant",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Wedding Coordinator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "41-9099.00",
+      "Alternate Title": "Wedding Planner",
+      "Short Title": null,
+      "Source(s)": "08"
+    }
+  ]
+}

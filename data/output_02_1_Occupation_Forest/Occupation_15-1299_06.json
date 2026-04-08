@@ -1,0 +1,1700 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "15-1299.06",
+    "Title": "Digital Forensics Analysts",
+    "Description": "Conduct investigations on computer-based crimes establishing documentary or physical evidence, such as digital media and logs associated with cyber intrusion incidents. Analyze digital evidence and investigate computer security incidents to derive information in support of system and network vulnerability mitigation. Preserve and present computer-related evidence in support of criminal, fraud, counterintelligence, or law enforcement investigations."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Alternate Title": "Cyber Analyst",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Alternate Title": "Cyber Defense Analyst",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Alternate Title": "Cyber Digital Forensics",
+      "Short Title": null,
+      "Source(s)": "03"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Alternate Title": "Cyber Digital Media Analyst",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Alternate Title": "Cyber Forensics Analyst",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Alternate Title": "Cyber Intelligence Analyst",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Alternate Title": "Cyber Threat Analyst",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Alternate Title": "Cyber Threat Hunter",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Alternate Title": "Cyber Threat Intelligence Analyst",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Alternate Title": "Cybersecurity Analyst (Cyber)",
+      "Short Title": "Cyber",
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Alternate Title": "Cybersecurity Engineer (Cyber)",
+      "Short Title": "Cyber",
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Alternate Title": "Cybersecurity Incident Response Analyst (Cyber)",
+      "Short Title": "Cyber",
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Alternate Title": "Cybersecurity Specialist (Cyber)",
+      "Short Title": "Cyber",
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Alternate Title": "Digital Analyst",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Alternate Title": "Digital Computer Analyst",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Alternate Title": "Digital Cyber Analyst",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Alternate Title": "Digital Forensic Analyst",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Alternate Title": "Digital Forensic Examiner",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Alternate Title": "Digital Forensics Analyst",
+      "Short Title": null,
+      "Source(s)": "08,10"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Alternate Title": "Digital Investigator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Alternate Title": "Digital Media Analyst",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Alternate Title": "Incident Responder",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Alternate Title": "Incident Response Analyst",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Alternate Title": "Information Technology Security Analyst (IT Security Analyst)",
+      "Short Title": "IT Security Analyst",
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Alternate Title": "Insider Threat Analyst",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Alternate Title": "IT Analyst (Information Technology Analyst)",
+      "Short Title": "IT Analyst",
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Alternate Title": "Law Enforcement Counterintelligence Forensics Analyst",
+      "Short Title": null,
+      "Source(s)": "01"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Alternate Title": "Legal Digital Analyst",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Alternate Title": "Malware Analyst",
+      "Short Title": null,
+      "Source(s)": "01"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Alternate Title": "Offensive Security Engineer",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Alternate Title": "Operations Analyst",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Alternate Title": "Security Analyst",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Alternate Title": "Threat Analyst",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Alternate Title": "Threat Intelligence Analyst",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Alternate Title": "Threat Researcher",
+      "Short Title": null,
+      "Source(s)": "10"
+    }
+  ],
+  "Interests": [
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.B.1.a",
+      "Element Name": "Realistic",
+      "Scale ID": "OI",
+      "Data Value": "3.20",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.B.1.b",
+      "Element Name": "Investigative",
+      "Scale ID": "OI",
+      "Data Value": "6.11",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.B.1.c",
+      "Element Name": "Artistic",
+      "Scale ID": "OI",
+      "Data Value": "1.69",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.B.1.d",
+      "Element Name": "Social",
+      "Scale ID": "OI",
+      "Data Value": "1.65",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.B.1.e",
+      "Element Name": "Enterprising",
+      "Scale ID": "OI",
+      "Data Value": "2.71",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.B.1.f",
+      "Element Name": "Conventional",
+      "Scale ID": "OI",
+      "Data Value": "6.03",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.B.1.g",
+      "Element Name": "First Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "2.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.B.1.h",
+      "Element Name": "Second Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "6.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.B.1.i",
+      "Element Name": "Third Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "0.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    }
+  ],
+  "Job_Zones": [
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Job Zone": "4",
+      "Date": "11/2021",
+      "Domain Source": "Analyst - Preliminary"
+    }
+  ],
+  "Related_Occupations": [
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Related O*NET-SOC Code": "15-1212.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "1"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Related O*NET-SOC Code": "15-1299.05",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "2"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Related O*NET-SOC Code": "33-3021.06",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "3"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Related O*NET-SOC Code": "15-1299.04",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "4"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Related O*NET-SOC Code": "13-1199.07",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "5"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Related O*NET-SOC Code": "11-3013.01",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "6"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Related O*NET-SOC Code": "15-1211.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "7"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Related O*NET-SOC Code": "19-4092.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "8"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Related O*NET-SOC Code": "15-2051.01",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "9"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Related O*NET-SOC Code": "15-1299.03",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "10"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Related O*NET-SOC Code": "15-1231.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "11"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Related O*NET-SOC Code": "11-3021.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "12"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Related O*NET-SOC Code": "15-2099.01",
+      "Relatedness Tier": "Supplemental",
+      "Index": "13"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Related O*NET-SOC Code": "33-9031.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "14"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Related O*NET-SOC Code": "15-1241.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "15"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Related O*NET-SOC Code": "33-3021.02",
+      "Relatedness Tier": "Supplemental",
+      "Index": "16"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Related O*NET-SOC Code": "15-1242.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "17"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Related O*NET-SOC Code": "13-2099.04",
+      "Relatedness Tier": "Supplemental",
+      "Index": "18"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Related O*NET-SOC Code": "15-1299.02",
+      "Relatedness Tier": "Supplemental",
+      "Index": "19"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Related O*NET-SOC Code": "15-1243.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "20"
+    }
+  ],
+  "Task_Statements": [
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21786",
+      "Task": "Adhere to legal policies and procedures related to handling digital media.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21787",
+      "Task": "Analyze log files or other digital information to identify the perpetrators of network intrusions.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21788",
+      "Task": "Conduct predictive or reactive analyses on security measures to support cyber security initiatives.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21789",
+      "Task": "Create system images or capture network settings from information technology environments to preserve as evidence.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21790",
+      "Task": "Develop plans for investigating alleged computer crimes, violations, or suspicious activity.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21791",
+      "Task": "Develop policies or requirements for data collection, processing, or reporting.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21792",
+      "Task": "Duplicate digital evidence to use for data recovery and analysis procedures.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21793",
+      "Task": "Identify or develop reverse-engineering tools to improve system capabilities or detect vulnerabilities.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21794",
+      "Task": "Maintain cyber defense software or hardware to support responses to cyber incidents.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21795",
+      "Task": "Maintain knowledge of laws, regulations, policies or other issuances pertaining to digital forensics or information privacy.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21796",
+      "Task": "Perform file signature analysis to verify files on storage media or discover potential hidden files.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21797",
+      "Task": "Perform forensic investigations of operating or file systems.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21798",
+      "Task": "Perform web service network traffic analysis or waveform analysis to detect anomalies, such as unusual events or trends.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21799",
+      "Task": "Preserve and maintain digital forensic evidence for analysis.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21800",
+      "Task": "Recommend cyber defense software or hardware to support responses to cyber incidents.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21801",
+      "Task": "Recover data or decrypt seized data.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21802",
+      "Task": "Write and execute scripts to automate tasks, such as parsing large data files.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21803",
+      "Task": "Write cyber defense recommendations, reports, or white papers using research or experience.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21804",
+      "Task": "Write reports, sign affidavits, or give depositions for legal proceedings.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21805",
+      "Task": "Write technical summaries to report findings.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    }
+  ],
+  "Tasks_to_DWAs": [
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21786",
+      "DWA ID": "4.A.1.a.2.I10.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21787",
+      "DWA ID": "4.A.1.a.1.I03.D05",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21788",
+      "DWA ID": "4.A.2.a.4.I12.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21789",
+      "DWA ID": "4.A.2.a.2.I03.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21790",
+      "DWA ID": "4.A.2.b.6.I02.D09",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21791",
+      "DWA ID": "4.A.2.b.2.I15.D05",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21792",
+      "DWA ID": "4.A.3.b.6.I05.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21793",
+      "DWA ID": "4.A.2.b.1.I08.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21793",
+      "DWA ID": "4.A.2.b.4.I03.D14",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21794",
+      "DWA ID": "4.A.3.b.4.I04.D06",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21795",
+      "DWA ID": "4.A.2.b.3.I01.D15",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21796",
+      "DWA ID": "4.A.1.a.1.I03.D05",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21797",
+      "DWA ID": "4.A.1.a.1.I03.D05",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21798",
+      "DWA ID": "4.A.1.a.1.I03.D05",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21798",
+      "DWA ID": "4.A.2.a.4.I07.D16",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21799",
+      "DWA ID": "4.A.3.b.6.I08.D09",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21800",
+      "DWA ID": "4.A.4.b.6.I04.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21800",
+      "DWA ID": "4.A.4.b.6.I04.D06",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21801",
+      "DWA ID": "4.A.4.a.1.I03.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21802",
+      "DWA ID": "4.A.3.b.1.I01.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21802",
+      "DWA ID": "4.A.3.b.1.I06.D10",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21803",
+      "DWA ID": "4.A.3.b.6.I03.D06",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21803",
+      "DWA ID": "4.A.4.b.6.I04.D06",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21804",
+      "DWA ID": "4.A.3.b.6.I03.D06",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21804",
+      "DWA ID": "4.A.4.a.3.I01.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Task ID": "21805",
+      "DWA ID": "4.A.3.b.6.I03.D06",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    }
+  ],
+  "Technology_Skills": [
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "AccessData FTK",
+      "Commodity Code": "43232801",
+      "Commodity Title": "Network monitoring software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Amazon Simple Storage Service S3",
+      "Commodity Code": "43232907",
+      "Commodity Title": "Storage networking software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Amazon Web Services AWS software",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Ansible software",
+      "Commodity Code": "43231511",
+      "Commodity Title": "Expert system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Apple iOS",
+      "Commodity Code": "43233004",
+      "Commodity Title": "Operating system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Apple macOS",
+      "Commodity Code": "43233004",
+      "Commodity Title": "Operating system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Bash",
+      "Commodity Code": "43233004",
+      "Commodity Title": "Operating system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Border Gateway Protocol BGP",
+      "Commodity Code": "43232908",
+      "Commodity Title": "Switch or router software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "C",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "C#",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "C++",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Cisco Systems Cisco NetFlow Collection Engine",
+      "Commodity Code": "43232801",
+      "Commodity Title": "Network monitoring software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Computer forensic software",
+      "Commodity Code": "43233001",
+      "Commodity Title": "Filesystem software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Enterprise application integration EAI software",
+      "Commodity Code": "43232403",
+      "Commodity Title": "Enterprise application integration software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Extensible markup language XML",
+      "Commodity Code": "43232403",
+      "Commodity Title": "Enterprise application integration software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Firewall software",
+      "Commodity Code": "43233204",
+      "Commodity Title": "Network security and virtual private network VPN equipment software",
+      "Hot Technology": "N",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Geographic information system GIS systems",
+      "Commodity Code": "43232510",
+      "Commodity Title": "Geographic information system",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Go",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Google Workspace software",
+      "Commodity Code": "43231513",
+      "Commodity Title": "Office suite software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Graphical user interface GUI design software",
+      "Commodity Code": "43232404",
+      "Commodity Title": "Graphical user interface development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Guidance Software EnCase Enterprise",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Hypertext markup language HTML",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "IBM QRadar SIEM",
+      "Commodity Code": "43232801",
+      "Commodity Title": "Network monitoring software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "IBM Terraform",
+      "Commodity Code": "43232401",
+      "Commodity Title": "Configuration management software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Intrusion detection system IDS",
+      "Commodity Code": "43233203",
+      "Commodity Title": "Network security or virtual private network VPN management software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "JavaScript",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Kali Linux",
+      "Commodity Code": "43232406",
+      "Commodity Title": "Program testing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Kubernetes",
+      "Commodity Code": "43232701",
+      "Commodity Title": "Application server software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Linux",
+      "Commodity Code": "43233004",
+      "Commodity Title": "Operating system software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Management information systems MIS",
+      "Commodity Code": "43231602",
+      "Commodity Title": "Enterprise resource planning ERP software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Metasploit",
+      "Commodity Code": "43233205",
+      "Commodity Title": "Transaction security and virus protection software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Microsoft Access",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Microsoft Active Directory",
+      "Commodity Code": "43232704",
+      "Commodity Title": "Internet directory services software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Microsoft Azure software",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Microsoft Defender Antivirus",
+      "Commodity Code": "43233205",
+      "Commodity Title": "Transaction security and virus protection software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Microsoft Excel",
+      "Commodity Code": "43232110",
+      "Commodity Title": "Spreadsheet software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Microsoft Office software",
+      "Commodity Code": "43231513",
+      "Commodity Title": "Office suite software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Microsoft PowerPoint",
+      "Commodity Code": "43232106",
+      "Commodity Title": "Presentation software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Microsoft PowerShell",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Microsoft Windows",
+      "Commodity Code": "43233004",
+      "Commodity Title": "Operating system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Microsoft Windows Server",
+      "Commodity Code": "43233004",
+      "Commodity Title": "Operating system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "MITRE ATT&CK software",
+      "Commodity Code": "43232406",
+      "Commodity Title": "Program testing software",
+      "Hot Technology": "N",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Network directory services software",
+      "Commodity Code": "43232704",
+      "Commodity Title": "Internet directory services software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "OpenVAS",
+      "Commodity Code": "43233205",
+      "Commodity Title": "Transaction security and virus protection software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Operating system software",
+      "Commodity Code": "43233004",
+      "Commodity Title": "Operating system software",
+      "Hot Technology": "N",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Oracle Java",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Perl",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "PHP",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Platform as a service PaaS",
+      "Commodity Code": "43233513",
+      "Commodity Title": "Cloud-based data access and sharing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Portswigger BurP Suite",
+      "Commodity Code": "43233205",
+      "Commodity Title": "Transaction security and virus protection software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Python",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "R",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Ruby",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Security assertion markup language SAML",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "ServiceNow",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Single sign-on SSO",
+      "Commodity Code": "43233201",
+      "Commodity Title": "Authentication server software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Slack",
+      "Commodity Code": "43233513",
+      "Commodity Title": "Cloud-based data access and sharing software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Snort",
+      "Commodity Code": "43232801",
+      "Commodity Title": "Network monitoring software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Splunk Enterprise",
+      "Commodity Code": "43233701",
+      "Commodity Title": "Enterprise system management software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Structured query language SQL",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "System testing software",
+      "Commodity Code": "43232406",
+      "Commodity Title": "Program testing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Tenable Nessus",
+      "Commodity Code": "43233205",
+      "Commodity Title": "Transaction security and virus protection software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "UNIX",
+      "Commodity Code": "43233004",
+      "Commodity Title": "Operating system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Web server software",
+      "Commodity Code": "43232313",
+      "Commodity Title": "Transaction server software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Example": "Wireshark",
+      "Commodity Code": "43232801",
+      "Commodity Title": "Network monitoring software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    }
+  ],
+  "Work_Styles": [
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.1.a",
+      "Element Name": "Innovation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.1.a",
+      "Element Name": "Innovation",
+      "Scale ID": "WI",
+      "Data Value": "1.97",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.1.b",
+      "Element Name": "Achievement Orientation",
+      "Scale ID": "DR",
+      "Data Value": "2.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.1.b",
+      "Element Name": "Achievement Orientation",
+      "Scale ID": "WI",
+      "Data Value": "2.08",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.1.c",
+      "Element Name": "Intellectual Curiosity",
+      "Scale ID": "DR",
+      "Data Value": "3.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.1.c",
+      "Element Name": "Intellectual Curiosity",
+      "Scale ID": "WI",
+      "Data Value": "2.37",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.1.d",
+      "Element Name": "Tolerance for Ambiguity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.1.d",
+      "Element Name": "Tolerance for Ambiguity",
+      "Scale ID": "WI",
+      "Data Value": "1.76",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.1.e",
+      "Element Name": "Initiative",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.1.e",
+      "Element Name": "Initiative",
+      "Scale ID": "WI",
+      "Data Value": "1.72",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.1.f",
+      "Element Name": "Adaptability",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.1.f",
+      "Element Name": "Adaptability",
+      "Scale ID": "WI",
+      "Data Value": "1.86",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.1.g",
+      "Element Name": "Self-Confidence",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.1.g",
+      "Element Name": "Self-Confidence",
+      "Scale ID": "WI",
+      "Data Value": "1.41",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.1.h",
+      "Element Name": "Perseverance",
+      "Scale ID": "DR",
+      "Data Value": "1.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.1.h",
+      "Element Name": "Perseverance",
+      "Scale ID": "WI",
+      "Data Value": "2.12",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.1.i",
+      "Element Name": "Leadership Orientation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.1.i",
+      "Element Name": "Leadership Orientation",
+      "Scale ID": "WI",
+      "Data Value": "0.02",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.2.a",
+      "Element Name": "Humility",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.2.a",
+      "Element Name": "Humility",
+      "Scale ID": "WI",
+      "Data Value": "0.12",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.2.b",
+      "Element Name": "Sincerity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.2.b",
+      "Element Name": "Sincerity",
+      "Scale ID": "WI",
+      "Data Value": "0.72",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.2.c",
+      "Element Name": "Empathy",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.2.c",
+      "Element Name": "Empathy",
+      "Scale ID": "WI",
+      "Data Value": "-0.09",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.2.d",
+      "Element Name": "Cooperation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.2.d",
+      "Element Name": "Cooperation",
+      "Scale ID": "WI",
+      "Data Value": "0.80",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.2.e",
+      "Element Name": "Optimism",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.2.e",
+      "Element Name": "Optimism",
+      "Scale ID": "WI",
+      "Data Value": "-0.13",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.2.f",
+      "Element Name": "Social Orientation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.2.f",
+      "Element Name": "Social Orientation",
+      "Scale ID": "WI",
+      "Data Value": "-0.16",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.3.a",
+      "Element Name": "Cautiousness",
+      "Scale ID": "DR",
+      "Data Value": "4.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.3.a",
+      "Element Name": "Cautiousness",
+      "Scale ID": "WI",
+      "Data Value": "2.78",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.3.b",
+      "Element Name": "Attention to Detail",
+      "Scale ID": "DR",
+      "Data Value": "6.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.3.b",
+      "Element Name": "Attention to Detail",
+      "Scale ID": "WI",
+      "Data Value": "3.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.3.c",
+      "Element Name": "Dependability",
+      "Scale ID": "DR",
+      "Data Value": "7.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.3.c",
+      "Element Name": "Dependability",
+      "Scale ID": "WI",
+      "Data Value": "2.65",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.3.d",
+      "Element Name": "Integrity",
+      "Scale ID": "DR",
+      "Data Value": "5.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.3.d",
+      "Element Name": "Integrity",
+      "Scale ID": "WI",
+      "Data Value": "2.93",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.4.a",
+      "Element Name": "Stress Tolerance",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.4.a",
+      "Element Name": "Stress Tolerance",
+      "Scale ID": "WI",
+      "Data Value": "1.96",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.4.b",
+      "Element Name": "Self-Control",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.06",
+      "Element ID": "1.D.4.b",
+      "Element Name": "Self-Control",
+      "Scale ID": "WI",
+      "Data Value": "1.84",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    }
+  ]
+}

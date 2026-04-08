@@ -1,0 +1,57 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "55-2012.00",
+    "Title": "First-Line Supervisors of Weapons Specialists/Crew Members",
+    "Description": "Supervise and coordinate the activities of weapons specialists/crew members. Supervisors may also perform the same activities as the workers they supervise."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "55-2012.00",
+      "Alternate Title": "Aerial Gunner, Superintendent",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-2012.00",
+      "Alternate Title": "Air Defense Artillery Senior Sergeant",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-2012.00",
+      "Alternate Title": "Airborne Weapons Technical Manager",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-2012.00",
+      "Alternate Title": "Armament Weapons Support Equipment (ASWE) Maintenance Manager",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-2012.00",
+      "Alternate Title": "Armor Senior Sergeant",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-2012.00",
+      "Alternate Title": "Field Artillery Senior Sergeant",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-2012.00",
+      "Alternate Title": "Infantry Unit Leader",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-2012.00",
+      "Alternate Title": "Over The Horizon-Targeting (OTH-T) Supervisor",
+      "Short Title": null,
+      "Source(s)": "04"
+    }
+  ]
+}

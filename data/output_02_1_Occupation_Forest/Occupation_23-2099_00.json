@@ -1,0 +1,135 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "23-2099.00",
+    "Title": "Legal Support Workers, All Other",
+    "Description": "All legal support workers not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "23-2099.00",
+      "Alternate Title": "Advocate",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "23-2099.00",
+      "Alternate Title": "Brief Writer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "23-2099.00",
+      "Alternate Title": "Case Briefer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "23-2099.00",
+      "Alternate Title": "Closer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "23-2099.00",
+      "Alternate Title": "Contract Clerk",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "23-2099.00",
+      "Alternate Title": "Escrow Closer",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "23-2099.00",
+      "Alternate Title": "Escrow Officer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "23-2099.00",
+      "Alternate Title": "Friend of the Court",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "23-2099.00",
+      "Alternate Title": "Juror",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "23-2099.00",
+      "Alternate Title": "Law Examiner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "23-2099.00",
+      "Alternate Title": "Law Researcher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "23-2099.00",
+      "Alternate Title": "Legal Administrator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "23-2099.00",
+      "Alternate Title": "Legal Research Analyst",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "23-2099.00",
+      "Alternate Title": "Legal Technician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "23-2099.00",
+      "Alternate Title": "Legislative Aide",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "23-2099.00",
+      "Alternate Title": "Legislative Assistant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "23-2099.00",
+      "Alternate Title": "Life Care Planner",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "23-2099.00",
+      "Alternate Title": "Patent Examiner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "23-2099.00",
+      "Alternate Title": "Patent Searcher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "23-2099.00",
+      "Alternate Title": "Tariff Expert",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "23-2099.00",
+      "Alternate Title": "Trial Examiner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    }
+  ]
+}

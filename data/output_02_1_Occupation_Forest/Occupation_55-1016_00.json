@@ -1,0 +1,27 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "55-1016.00",
+    "Title": "Infantry Officers",
+    "Description": "Direct, train, and lead infantry units in ground combat operations. Duties include directing deployment of infantry weapons, vehicles, and equipment; directing location, construction, and camouflage of infantry positions and equipment; managing field communications operations; coordinating with armor, artillery, and air support units; performing strategic and tactical planning, including battle plan development; and leading basic reconnaissance operations."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "55-1016.00",
+      "Alternate Title": "Infantry Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1016.00",
+      "Alternate Title": "Infantry Unit Leader",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "55-1016.00",
+      "Alternate Title": "Infantry Weapons Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    }
+  ]
+}

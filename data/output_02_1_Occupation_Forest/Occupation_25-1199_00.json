@@ -1,0 +1,225 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "25-1199.00",
+    "Title": "Postsecondary Teachers, All Other",
+    "Description": "All postsecondary teachers not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "Adjunct Instructor",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "Assistant Professor",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "Associate Professor",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "Braille Teacher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "City Planning Teacher",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "College Instructor",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "College Teacher",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "Computer Technology Instructor",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "Faculty Member",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "Flight Simulation Instructor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "Flight Simulator Teacher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "Flight Teacher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "Foreign Service Teacher",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "Foreign Student Adviser Teacher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "Humanities Teacher",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "Industrial Arts Teacher",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "Instructor",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "Interdisciplinary Professor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "Interior Design Teacher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "Labor Relations Teacher",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "Lecturer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "Liberal Arts Teacher",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "Medical Secretary Teacher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "Metal Crafts Teacher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "Military Science Instructor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "Military Science Teacher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "Naval Science Teacher",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "Packaging Professor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "Project Management Professor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "Science Teacher",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "Survey Research Teacher",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "Teacher",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "University Professor",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "University Teacher",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "Urban Planning Teacher",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "25-1199.00",
+      "Alternate Title": "Weight Control Lecturer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    }
+  ]
+}

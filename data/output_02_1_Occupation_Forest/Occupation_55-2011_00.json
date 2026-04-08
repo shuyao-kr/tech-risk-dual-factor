@@ -1,0 +1,51 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "55-2011.00",
+    "Title": "First-Line Supervisors of Air Crew Members",
+    "Description": "Supervise and coordinate the activities of air crew members. Supervisors may also perform the same activities as the workers they supervise."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "55-2011.00",
+      "Alternate Title": "Airborne Mission Systems Superintendent",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-2011.00",
+      "Alternate Title": "Airborne Operations Manager",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-2011.00",
+      "Alternate Title": "Airborne Operations Superintendent",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-2011.00",
+      "Alternate Title": "Aircraft Loadmaster Superintendent",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-2011.00",
+      "Alternate Title": "C-40A Crew Chief",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-2011.00",
+      "Alternate Title": "Flight Engineer Manager",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-2011.00",
+      "Alternate Title": "In-Flight Refueling Manager",
+      "Short Title": null,
+      "Source(s)": "04"
+    }
+  ]
+}

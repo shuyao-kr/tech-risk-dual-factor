@@ -1,0 +1,81 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "15-2099.00",
+    "Title": "Mathematical Science Occupations, All Other",
+    "Description": "All mathematical scientists not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "15-2099.00",
+      "Alternate Title": "Balance Engineer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "15-2099.00",
+      "Alternate Title": "Cryptanalyst",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-2099.00",
+      "Alternate Title": "Cryptologist",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "15-2099.00",
+      "Alternate Title": "Geometer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "15-2099.00",
+      "Alternate Title": "Geometrician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "15-2099.00",
+      "Alternate Title": "Harmonic Analyst",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "15-2099.00",
+      "Alternate Title": "Mathematical Engineering Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "15-2099.00",
+      "Alternate Title": "Mathematical Scientist",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "15-2099.00",
+      "Alternate Title": "Mathematics Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "15-2099.00",
+      "Alternate Title": "Research Analyst",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "15-2099.00",
+      "Alternate Title": "Secret Code Expert",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "15-2099.00",
+      "Alternate Title": "Weight Analyst",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    }
+  ]
+}

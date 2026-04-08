@@ -1,0 +1,135 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "53-6099.00",
+    "Title": "Transportation Workers, All Other",
+    "Description": "All transportation workers not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "53-6099.00",
+      "Alternate Title": "Airplane Pilot Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-6099.00",
+      "Alternate Title": "Airplane Refueler",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "53-6099.00",
+      "Alternate Title": "Airport Ramp Attendant",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "53-6099.00",
+      "Alternate Title": "Airport Utility Worker",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "53-6099.00",
+      "Alternate Title": "Cable Ferryboat Operator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "53-6099.00",
+      "Alternate Title": "Check Pilot",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "53-6099.00",
+      "Alternate Title": "Elevator Operator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "53-6099.00",
+      "Alternate Title": "Flag Signaler",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "53-6099.00",
+      "Alternate Title": "Flag Signalman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-6099.00",
+      "Alternate Title": "Flying Instructor",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "53-6099.00",
+      "Alternate Title": "Food or Baggage Handling Rampman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-6099.00",
+      "Alternate Title": "Fueler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-6099.00",
+      "Alternate Title": "Gasoline Attendant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-6099.00",
+      "Alternate Title": "Jinriksha Driver (Rickshaw)",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-6099.00",
+      "Alternate Title": "Pedicab Driver",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "53-6099.00",
+      "Alternate Title": "Pilot Instructor",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "53-6099.00",
+      "Alternate Title": "Ramp Attendant",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "53-6099.00",
+      "Alternate Title": "Rampman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "53-6099.00",
+      "Alternate Title": "Refueler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-6099.00",
+      "Alternate Title": "Rickshaw Driver",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-6099.00",
+      "Alternate Title": "Shop Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    }
+  ]
+}

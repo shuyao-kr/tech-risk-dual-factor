@@ -1,0 +1,33 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "25-9049.00",
+    "Title": "Teaching Assistants, All Other",
+    "Description": "All teaching assistants not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "25-9049.00",
+      "Alternate Title": "Adult ESL TA (Adult English as a Second Language Teaching Aide)",
+      "Short Title": "Adult ESL TA",
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "25-9049.00",
+      "Alternate Title": "Adult Literacy Teaching Aide (Adult Literacy TA)",
+      "Short Title": "Adult Literacy TA",
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "25-9049.00",
+      "Alternate Title": "Sunday School Teaching Aide (Sunday School TA)",
+      "Short Title": "Sunday School TA",
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "25-9049.00",
+      "Alternate Title": "Tutor Assistant",
+      "Short Title": null,
+      "Source(s)": "03"
+    }
+  ]
+}

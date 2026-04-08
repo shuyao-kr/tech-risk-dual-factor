@@ -1,0 +1,81 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "19-1099.00",
+    "Title": "Life Scientists, All Other",
+    "Description": "All life scientists not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "19-1099.00",
+      "Alternate Title": "Collector of Aquarium Specimens",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "19-1099.00",
+      "Alternate Title": "Embryologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "19-1099.00",
+      "Alternate Title": "Forensic Scientist",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "19-1099.00",
+      "Alternate Title": "Life Science Taxonomist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "19-1099.00",
+      "Alternate Title": "Morphologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "19-1099.00",
+      "Alternate Title": "Olericulturist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "19-1099.00",
+      "Alternate Title": "Osteologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "19-1099.00",
+      "Alternate Title": "Paleobotanist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "19-1099.00",
+      "Alternate Title": "Physiologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "19-1099.00",
+      "Alternate Title": "Phytopathologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "19-1099.00",
+      "Alternate Title": "Plant Taxonomist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "19-1099.00",
+      "Alternate Title": "Public Health Microbiologist",
+      "Short Title": null,
+      "Source(s)": "08"
+    }
+  ]
+}

@@ -1,0 +1,982 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "33-9094.00",
+    "Title": "School Bus Monitors",
+    "Description": "Maintain order among students on a school bus. Duties include helping students safely board and exit and communicating behavioral problems. May perform pretrip and posttrip inspections and prepare for and assist in emergency evacuations."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Alternate Title": "Bus Monitor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Alternate Title": "School Bus Aide",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Alternate Title": "School Bus Assistant",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Alternate Title": "School Bus Attendant",
+      "Short Title": null,
+      "Source(s)": "04,08"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Alternate Title": "School Bus Escort",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Alternate Title": "School Bus Matron",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Alternate Title": "School Bus Monitor",
+      "Short Title": null,
+      "Source(s)": "08"
+    }
+  ],
+  "Interests": [
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.B.1.a",
+      "Element Name": "Realistic",
+      "Scale ID": "OI",
+      "Data Value": "3.43",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.B.1.b",
+      "Element Name": "Investigative",
+      "Scale ID": "OI",
+      "Data Value": "1.51",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.B.1.c",
+      "Element Name": "Artistic",
+      "Scale ID": "OI",
+      "Data Value": "1.74",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.B.1.d",
+      "Element Name": "Social",
+      "Scale ID": "OI",
+      "Data Value": "5.25",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.B.1.e",
+      "Element Name": "Enterprising",
+      "Scale ID": "OI",
+      "Data Value": "1.95",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.B.1.f",
+      "Element Name": "Conventional",
+      "Scale ID": "OI",
+      "Data Value": "4.76",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.B.1.g",
+      "Element Name": "First Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "4.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.B.1.h",
+      "Element Name": "Second Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "6.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.B.1.i",
+      "Element Name": "Third Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "1.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    }
+  ],
+  "Job_Zones": [
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Job Zone": "2",
+      "Date": "02/2026",
+      "Domain Source": "Analyst"
+    }
+  ],
+  "Related_Occupations": [
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Related O*NET-SOC Code": "53-3051.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "1"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Related O*NET-SOC Code": "53-3052.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "2"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Related O*NET-SOC Code": "53-3053.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "3"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Related O*NET-SOC Code": "53-6061.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "4"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Related O*NET-SOC Code": "53-4041.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "5"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Related O*NET-SOC Code": "53-3054.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "6"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Related O*NET-SOC Code": "33-9091.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "7"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Related O*NET-SOC Code": "53-4031.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "8"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Related O*NET-SOC Code": "43-5032.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "9"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Related O*NET-SOC Code": "53-2031.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "10"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Related O*NET-SOC Code": "11-9032.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "11"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Related O*NET-SOC Code": "19-3034.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "12"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Related O*NET-SOC Code": "25-9043.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "13"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Related O*NET-SOC Code": "25-2058.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "14"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Related O*NET-SOC Code": "25-2056.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "15"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Related O*NET-SOC Code": "25-9042.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "16"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Related O*NET-SOC Code": "25-2021.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "17"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Related O*NET-SOC Code": "33-3052.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "18"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Related O*NET-SOC Code": "21-1012.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "19"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Related O*NET-SOC Code": "25-3041.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "20"
+    }
+  ],
+  "Task_Statements": [
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23081",
+      "Task": "Announce routes or stops.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23082",
+      "Task": "Assist children with disabilities or children with psychological, emotional, or behavioral issues with boarding and exiting the school bus.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23083",
+      "Task": "Buckle seatbelts or fasten wheelchair tie-down straps to secure passengers for transportation.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23084",
+      "Task": "Clean school bus interiors by picking up waste, wiping down windows, or vacuuming.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23085",
+      "Task": "Direct students boarding and exiting the school bus.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23086",
+      "Task": "Direct students evacuating the bus during safety drills.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23087",
+      "Task": "Escort young children across roads or highways.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23088",
+      "Task": "Evacuate students from the school bus in emergency situations.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23089",
+      "Task": "Guide the driver when the bus is moving in reverse gear.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23090",
+      "Task": "Monitor for trains at railroad crossings and signal the bus driver when it is safe to proceed.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23091",
+      "Task": "Monitor the conduct of students to maintain discipline and safety.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23092",
+      "Task": "Open and close school bus doors for students.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23093",
+      "Task": "Operate a wheelchair lift to load or unload wheelchairs.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23094",
+      "Task": "Prevent or defuse altercations between students.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23095",
+      "Task": "Report delays, accidents, or other traffic and transportation situations to dispatchers or other bus drivers, using phones or mobile two-way radios.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23096",
+      "Task": "Respond to students' questions, requests, or complaints.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23097",
+      "Task": "Talk to children's parents or guardians about problematic behaviors, emotional or developmental problems, or related issues.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23098",
+      "Task": "Write and submit reports that include data such as the number of passengers or trips, hours worked, mileage driven, or fuel consumed.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    }
+  ],
+  "Tasks_to_DWAs": [
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23081",
+      "DWA ID": "4.A.4.a.3.I03.D12",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23082",
+      "DWA ID": "4.A.4.a.5.I09.D05",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23083",
+      "DWA ID": "4.A.4.a.5.I10.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23084",
+      "DWA ID": "4.A.3.a.1.I03.D25",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23085",
+      "DWA ID": "4.A.4.a.5.I10.D04",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23085",
+      "DWA ID": "4.A.4.a.5.I10.D06",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23086",
+      "DWA ID": "4.A.4.a.5.I10.D04",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23087",
+      "DWA ID": "4.A.4.a.5.I10.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23088",
+      "DWA ID": "4.A.4.a.5.I10.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23088",
+      "DWA ID": "4.A.4.a.5.I10.D04",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23089",
+      "DWA ID": "4.A.4.a.2.I03.D06",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23090",
+      "DWA ID": "4.A.1.a.2.I04.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23090",
+      "DWA ID": "4.A.4.a.2.I03.D06",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23091",
+      "DWA ID": "4.A.1.a.2.I06.D07",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23092",
+      "DWA ID": "4.A.3.a.4.I01.D06",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23093",
+      "DWA ID": "4.A.4.a.5.I09.D06",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23094",
+      "DWA ID": "4.A.4.a.7.I01.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23095",
+      "DWA ID": "4.A.4.a.2.I08.D07",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23096",
+      "DWA ID": "4.A.4.a.3.I03.D12",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23097",
+      "DWA ID": "4.A.4.b.6.I07.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23097",
+      "DWA ID": "4.A.4.b.6.I10.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Task ID": "23098",
+      "DWA ID": "4.A.3.b.6.I08.D19",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    }
+  ],
+  "Technology_Skills": [
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Example": "Microsoft Windows",
+      "Commodity Code": "43233004",
+      "Commodity Title": "Operating system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Example": "Web browser software",
+      "Commodity Code": "43232705",
+      "Commodity Title": "Internet browser software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    }
+  ],
+  "Work_Styles": [
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.1.a",
+      "Element Name": "Innovation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.1.a",
+      "Element Name": "Innovation",
+      "Scale ID": "WI",
+      "Data Value": "-0.54",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.1.b",
+      "Element Name": "Achievement Orientation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.1.b",
+      "Element Name": "Achievement Orientation",
+      "Scale ID": "WI",
+      "Data Value": "0.54",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.1.c",
+      "Element Name": "Intellectual Curiosity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.1.c",
+      "Element Name": "Intellectual Curiosity",
+      "Scale ID": "WI",
+      "Data Value": "-0.36",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.1.d",
+      "Element Name": "Tolerance for Ambiguity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.1.d",
+      "Element Name": "Tolerance for Ambiguity",
+      "Scale ID": "WI",
+      "Data Value": "0.06",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.1.e",
+      "Element Name": "Initiative",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.1.e",
+      "Element Name": "Initiative",
+      "Scale ID": "WI",
+      "Data Value": "0.67",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.1.f",
+      "Element Name": "Adaptability",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.1.f",
+      "Element Name": "Adaptability",
+      "Scale ID": "WI",
+      "Data Value": "0.99",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.1.g",
+      "Element Name": "Self-Confidence",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.1.g",
+      "Element Name": "Self-Confidence",
+      "Scale ID": "WI",
+      "Data Value": "1.05",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.1.h",
+      "Element Name": "Perseverance",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.1.h",
+      "Element Name": "Perseverance",
+      "Scale ID": "WI",
+      "Data Value": "1.46",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.1.i",
+      "Element Name": "Leadership Orientation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.1.i",
+      "Element Name": "Leadership Orientation",
+      "Scale ID": "WI",
+      "Data Value": "1.31",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.2.a",
+      "Element Name": "Humility",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.2.a",
+      "Element Name": "Humility",
+      "Scale ID": "WI",
+      "Data Value": "1.22",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.2.b",
+      "Element Name": "Sincerity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.2.b",
+      "Element Name": "Sincerity",
+      "Scale ID": "WI",
+      "Data Value": "1.72",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.2.c",
+      "Element Name": "Empathy",
+      "Scale ID": "DR",
+      "Data Value": "2.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.2.c",
+      "Element Name": "Empathy",
+      "Scale ID": "WI",
+      "Data Value": "2.17",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.2.d",
+      "Element Name": "Cooperation",
+      "Scale ID": "DR",
+      "Data Value": "6.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.2.d",
+      "Element Name": "Cooperation",
+      "Scale ID": "WI",
+      "Data Value": "2.34",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.2.e",
+      "Element Name": "Optimism",
+      "Scale ID": "DR",
+      "Data Value": "1.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.2.e",
+      "Element Name": "Optimism",
+      "Scale ID": "WI",
+      "Data Value": "2.02",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.2.f",
+      "Element Name": "Social Orientation",
+      "Scale ID": "DR",
+      "Data Value": "5.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.2.f",
+      "Element Name": "Social Orientation",
+      "Scale ID": "WI",
+      "Data Value": "2.20",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.3.a",
+      "Element Name": "Cautiousness",
+      "Scale ID": "DR",
+      "Data Value": "7.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.3.a",
+      "Element Name": "Cautiousness",
+      "Scale ID": "WI",
+      "Data Value": "2.14",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.3.b",
+      "Element Name": "Attention to Detail",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.3.b",
+      "Element Name": "Attention to Detail",
+      "Scale ID": "WI",
+      "Data Value": "1.74",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.3.c",
+      "Element Name": "Dependability",
+      "Scale ID": "DR",
+      "Data Value": "9.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.3.c",
+      "Element Name": "Dependability",
+      "Scale ID": "WI",
+      "Data Value": "2.65",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.3.d",
+      "Element Name": "Integrity",
+      "Scale ID": "DR",
+      "Data Value": "8.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.3.d",
+      "Element Name": "Integrity",
+      "Scale ID": "WI",
+      "Data Value": "2.32",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.4.a",
+      "Element Name": "Stress Tolerance",
+      "Scale ID": "DR",
+      "Data Value": "3.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.4.a",
+      "Element Name": "Stress Tolerance",
+      "Scale ID": "WI",
+      "Data Value": "2.03",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.4.b",
+      "Element Name": "Self-Control",
+      "Scale ID": "DR",
+      "Data Value": "4.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "33-9094.00",
+      "Element ID": "1.D.4.b",
+      "Element Name": "Self-Control",
+      "Scale ID": "WI",
+      "Data Value": "2.30",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    }
+  ]
+}

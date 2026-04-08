@@ -1,0 +1,1773 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "15-2051.00",
+    "Title": "Data Scientists",
+    "Description": "Develop and implement a set of techniques or analytics applications to transform raw data into meaningful information using data-oriented programming languages and visualization software. Apply data mining, data modeling, natural language processing, and machine learning to extract and analyze information from large structured and unstructured datasets. Visualize, interpret, and report data findings. May create dynamic data reports."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Alternate Title": "Analytics Consultant",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Alternate Title": "Applied Scientist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Alternate Title": "Data Analyst",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Alternate Title": "Data Analytic Scientist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Alternate Title": "Data Analytics Manager",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Alternate Title": "Data Analytics Scientist",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Alternate Title": "Data Analytics Specialist",
+      "Short Title": null,
+      "Source(s)": "04,08"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Alternate Title": "Data Architect",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Alternate Title": "Data Consultant",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Alternate Title": "Data Economist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Alternate Title": "Data Engineer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Alternate Title": "Data Management Scientist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Alternate Title": "Data Mining Analyst",
+      "Short Title": null,
+      "Source(s)": "04,08"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Alternate Title": "Data Modeler",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Alternate Title": "Data Quality Analyst",
+      "Short Title": null,
+      "Source(s)": "01"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Alternate Title": "Data Science Engineer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Alternate Title": "Data Science Intern",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Alternate Title": "Data Scientist",
+      "Short Title": null,
+      "Source(s)": "08,10"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Alternate Title": "Data Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Alternate Title": "Data Visualization Developer",
+      "Short Title": null,
+      "Source(s)": "04,08"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Alternate Title": "Machine Learning Data Scientist",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Alternate Title": "Machine Learning Engineer",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Alternate Title": "Machine Learning Scientist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Alternate Title": "Machine Learning Software Engineer",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Alternate Title": "Marketing Data Scientist",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Alternate Title": "Psychometric Consultant",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Alternate Title": "Quantitative Methodologist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Alternate Title": "Quantitative Researcher",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Alternate Title": "Research Analyst",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Alternate Title": "Research Scientist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Alternate Title": "Statistical Analyst",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Alternate Title": "Statistical Consultant",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Alternate Title": "Tableau Developer",
+      "Short Title": null,
+      "Source(s)": "01"
+    }
+  ],
+  "Interests_Illustrative_Occupations": [
+    {
+      "Element ID": "1.B.3.p",
+      "Element Name": "Mathematics/Statistics",
+      "Interest Type": "Basic",
+      "O*NET-SOC Code": "15-2051.00"
+    }
+  ],
+  "Interests": [
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.B.1.a",
+      "Element Name": "Realistic",
+      "Scale ID": "OI",
+      "Data Value": "2.17",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.B.1.b",
+      "Element Name": "Investigative",
+      "Scale ID": "OI",
+      "Data Value": "6.98",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.B.1.c",
+      "Element Name": "Artistic",
+      "Scale ID": "OI",
+      "Data Value": "2.61",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.B.1.d",
+      "Element Name": "Social",
+      "Scale ID": "OI",
+      "Data Value": "1.66",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.B.1.e",
+      "Element Name": "Enterprising",
+      "Scale ID": "OI",
+      "Data Value": "1.71",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.B.1.f",
+      "Element Name": "Conventional",
+      "Scale ID": "OI",
+      "Data Value": "5.39",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.B.1.g",
+      "Element Name": "First Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "2.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.B.1.h",
+      "Element Name": "Second Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "6.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.B.1.i",
+      "Element Name": "Third Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "0.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    }
+  ],
+  "Job_Zones": [
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Job Zone": "4",
+      "Date": "11/2021",
+      "Domain Source": "Analyst - Preliminary"
+    }
+  ],
+  "Related_Occupations": [
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Related O*NET-SOC Code": "15-2041.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "1"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Related O*NET-SOC Code": "43-9111.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "2"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Related O*NET-SOC Code": "13-2099.01",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "3"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Related O*NET-SOC Code": "15-2031.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "4"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Related O*NET-SOC Code": "19-1029.01",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "5"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Related O*NET-SOC Code": "15-2099.01",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "6"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Related O*NET-SOC Code": "15-2021.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "7"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Related O*NET-SOC Code": "15-1221.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "8"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Related O*NET-SOC Code": "15-2041.01",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "9"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Related O*NET-SOC Code": "15-2051.01",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "10"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Related O*NET-SOC Code": "15-1243.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "11"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Related O*NET-SOC Code": "15-2051.02",
+      "Relatedness Tier": "Supplemental",
+      "Index": "12"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Related O*NET-SOC Code": "13-1111.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "13"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Related O*NET-SOC Code": "19-4061.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "14"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Related O*NET-SOC Code": "19-3022.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "15"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Related O*NET-SOC Code": "15-1299.02",
+      "Relatedness Tier": "Supplemental",
+      "Index": "16"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Related O*NET-SOC Code": "15-1211.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "17"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Related O*NET-SOC Code": "15-1243.01",
+      "Relatedness Tier": "Supplemental",
+      "Index": "18"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Related O*NET-SOC Code": "17-2031.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "19"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Related O*NET-SOC Code": "13-1161.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "20"
+    }
+  ],
+  "Task_Statements": [
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Task ID": "21823",
+      "Task": "Analyze, manipulate, or process large sets of data using statistical software.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Task ID": "21824",
+      "Task": "Apply feature selection algorithms to models predicting outcomes of interest, such as sales, attrition, and healthcare use.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Task ID": "21825",
+      "Task": "Apply sampling techniques to determine groups to be surveyed or use complete enumeration methods.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Task ID": "21826",
+      "Task": "Clean and manipulate raw data using statistical software.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Task ID": "21827",
+      "Task": "Compare models using statistical performance metrics, such as loss functions or proportion of explained variance.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Task ID": "21828",
+      "Task": "Create graphs, charts, or other visualizations to convey the results of data analysis using specialized software.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Task ID": "21829",
+      "Task": "Deliver oral or written presentations of the results of mathematical modeling and data analysis to management or other end users.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Task ID": "21830",
+      "Task": "Design surveys, opinion polls, or other instruments to collect data.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Task ID": "21831",
+      "Task": "Identify business problems or management objectives that can be addressed through data analysis.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Task ID": "21832",
+      "Task": "Identify relationships and trends or any factors that could affect the results of research.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Task ID": "21833",
+      "Task": "Identify solutions to business problems, such as budgeting, staffing, and marketing decisions, using the results of data analysis.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Task ID": "21834",
+      "Task": "Propose solutions in engineering, the sciences, and other fields using mathematical theories and techniques.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Task ID": "21835",
+      "Task": "Read scientific articles, conference papers, or other sources of research to identify emerging analytic trends and technologies.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Task ID": "21836",
+      "Task": "Recommend data-driven solutions to key stakeholders.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Task ID": "21837",
+      "Task": "Test, validate, and reformulate models to ensure accurate prediction of outcomes of interest.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Task ID": "21838",
+      "Task": "Write new functions or applications in programming languages to conduct analyses.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    }
+  ],
+  "Tasks_to_DWAs": [
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Task ID": "21823",
+      "DWA ID": "4.A.2.a.4.I07.D12",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Task ID": "21824",
+      "DWA ID": "4.A.2.a.4.I11.D04",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Task ID": "21825",
+      "DWA ID": "4.A.2.b.1.I04.D10",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Task ID": "21826",
+      "DWA ID": "4.A.3.b.1.I06.D07",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Task ID": "21827",
+      "DWA ID": "4.A.2.a.4.I04.D01",
+      "Date": "08/2024",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Task ID": "21828",
+      "DWA ID": "4.A.2.b.2.I18.D14",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Task ID": "21828",
+      "DWA ID": "4.A.3.b.6.I03.D05",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Task ID": "21829",
+      "DWA ID": "4.A.3.b.6.I03.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Task ID": "21830",
+      "DWA ID": "4.A.2.b.4.I03.D13",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Task ID": "21831",
+      "DWA ID": "4.A.2.b.1.I10.D11",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Task ID": "21832",
+      "DWA ID": "4.A.2.a.4.I04.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Task ID": "21833",
+      "DWA ID": "4.A.2.a.4.I07.D14",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Task ID": "21834",
+      "DWA ID": "4.A.2.a.4.I04.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Task ID": "21835",
+      "DWA ID": "4.A.2.b.3.I01.D20",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Task ID": "21836",
+      "DWA ID": "4.A.4.b.6.I05.D05",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Task ID": "21837",
+      "DWA ID": "4.A.2.b.2.I26.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Task ID": "21838",
+      "DWA ID": "4.A.3.b.1.I01.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    }
+  ],
+  "Technology_Skills": [
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Alteryx software",
+      "Commodity Code": "43232314",
+      "Commodity Title": "Business intelligence and data analysis software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Amazon Elastic Compute Cloud EC2",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Amazon Redshift",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Amazon Simple Storage Service S3",
+      "Commodity Code": "43232907",
+      "Commodity Title": "Storage networking software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Amazon Web Services AWS SageMaker",
+      "Commodity Code": "43232806",
+      "Commodity Title": "Cloud-based management software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Amazon Web Services AWS software",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Apache Airflow",
+      "Commodity Code": "43231517",
+      "Commodity Title": "Procedure management software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Apache Cassandra",
+      "Commodity Code": "43232304",
+      "Commodity Title": "Data base management system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Apache Hadoop",
+      "Commodity Code": "43232304",
+      "Commodity Title": "Data base management system software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Apache Hive",
+      "Commodity Code": "43232304",
+      "Commodity Title": "Data base management system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Apache Kafka",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Apache MXNet",
+      "Commodity Code": "43232608",
+      "Commodity Title": "Industrial control software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Apache Pig",
+      "Commodity Code": "43232304",
+      "Commodity Title": "Data base management system software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Apache Spark",
+      "Commodity Code": "43232314",
+      "Commodity Title": "Business intelligence and data analysis software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Atlassian Confluence",
+      "Commodity Code": "43231507",
+      "Commodity Title": "Project management software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Atlassian JIRA",
+      "Commodity Code": "43232201",
+      "Commodity Title": "Content workflow software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Bash",
+      "Commodity Code": "43233004",
+      "Commodity Title": "Operating system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "BigQuery",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Business intelligence software",
+      "Commodity Code": "43232314",
+      "Commodity Title": "Business intelligence and data analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "C",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "C#",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "C++",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Docker",
+      "Commodity Code": "43232701",
+      "Commodity Title": "Application server software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Elasticsearch",
+      "Commodity Code": "43232304",
+      "Commodity Title": "Data base management system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Flask",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Geographic information system GIS systems",
+      "Commodity Code": "43232510",
+      "Commodity Title": "Geographic information system",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Git",
+      "Commodity Code": "43232203",
+      "Commodity Title": "File versioning software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "GitHub",
+      "Commodity Code": "43232701",
+      "Commodity Title": "Application server software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Go",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Google Cloud software",
+      "Commodity Code": "43232806",
+      "Commodity Title": "Cloud-based management software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Google Looker Analytics",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "IBM SPSS Statistics",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "JavaScript",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "JavaScript Object Notation JSON",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Jenkins CI",
+      "Commodity Code": "43232403",
+      "Commodity Title": "Enterprise application integration software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Julia",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Jupyter software",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Keras",
+      "Commodity Code": "43233004",
+      "Commodity Title": "Operating system software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Kubeflow",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Kubernetes",
+      "Commodity Code": "43232701",
+      "Commodity Title": "Application server software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Linux",
+      "Commodity Code": "43233004",
+      "Commodity Title": "Operating system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Management information systems MIS",
+      "Commodity Code": "43231602",
+      "Commodity Title": "Enterprise resource planning ERP software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "MapReduce big data software",
+      "Commodity Code": "43232314",
+      "Commodity Title": "Business intelligence and data analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Mathematical software",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Microsoft Access",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Microsoft Azure software",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Microsoft Excel",
+      "Commodity Code": "43232110",
+      "Commodity Title": "Spreadsheet software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Microsoft Office software",
+      "Commodity Code": "43231513",
+      "Commodity Title": "Office suite software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Microsoft Power BI",
+      "Commodity Code": "43232314",
+      "Commodity Title": "Business intelligence and data analysis software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Microsoft PowerPoint",
+      "Commodity Code": "43232106",
+      "Commodity Title": "Presentation software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Microsoft SQL Server",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Mlflow",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "MongoDB",
+      "Commodity Code": "43232304",
+      "Commodity Title": "Data base management system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Neo4j",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "NoSQL",
+      "Commodity Code": "43232304",
+      "Commodity Title": "Data base management system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "NumPy",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "N",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "OpenAI ChatGPT",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Oracle Java",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "pandas",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "N",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Perl",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "PostgreSQL",
+      "Commodity Code": "43232311",
+      "Commodity Title": "Object oriented data base management software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "PySpark",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Python",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "PyTorch",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Qlik Tech QlikView",
+      "Commodity Code": "43232314",
+      "Commodity Title": "Business intelligence and data analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "R",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Reporting software",
+      "Commodity Code": "43232305",
+      "Commodity Title": "Data base reporting software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "RESTful API",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Ruby",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "SAS",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Scala",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Scikit-learn",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "N",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "SciPy",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Shell script",
+      "Commodity Code": "43233004",
+      "Commodity Title": "Operating system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Shiny",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Snowflake",
+      "Commodity Code": "43232307",
+      "Commodity Title": "Data mining software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "spaCy",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Splunk Enterprise",
+      "Commodity Code": "43233701",
+      "Commodity Title": "Enterprise system management software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "StataCorp Stata",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Statistical software",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Structured query language SQL",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Tableau",
+      "Commodity Code": "43232314",
+      "Commodity Title": "Business intelligence and data analysis software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "TensorFlow",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "Teradata Database",
+      "Commodity Code": "43232304",
+      "Commodity Title": "Data base management system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "The MathWorks MATLAB",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "UNIX",
+      "Commodity Code": "43233004",
+      "Commodity Title": "Operating system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Example": "XGBoost",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    }
+  ],
+  "Work_Styles": [
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.1.a",
+      "Element Name": "Innovation",
+      "Scale ID": "DR",
+      "Data Value": "1.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.1.a",
+      "Element Name": "Innovation",
+      "Scale ID": "WI",
+      "Data Value": "2.42",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.1.b",
+      "Element Name": "Achievement Orientation",
+      "Scale ID": "DR",
+      "Data Value": "2.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.1.b",
+      "Element Name": "Achievement Orientation",
+      "Scale ID": "WI",
+      "Data Value": "2.14",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.1.c",
+      "Element Name": "Intellectual Curiosity",
+      "Scale ID": "DR",
+      "Data Value": "3.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.1.c",
+      "Element Name": "Intellectual Curiosity",
+      "Scale ID": "WI",
+      "Data Value": "3.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.1.d",
+      "Element Name": "Tolerance for Ambiguity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.1.d",
+      "Element Name": "Tolerance for Ambiguity",
+      "Scale ID": "WI",
+      "Data Value": "1.97",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.1.e",
+      "Element Name": "Initiative",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.1.e",
+      "Element Name": "Initiative",
+      "Scale ID": "WI",
+      "Data Value": "1.53",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.1.f",
+      "Element Name": "Adaptability",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.1.f",
+      "Element Name": "Adaptability",
+      "Scale ID": "WI",
+      "Data Value": "1.86",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.1.g",
+      "Element Name": "Self-Confidence",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.1.g",
+      "Element Name": "Self-Confidence",
+      "Scale ID": "WI",
+      "Data Value": "1.44",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.1.h",
+      "Element Name": "Perseverance",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.1.h",
+      "Element Name": "Perseverance",
+      "Scale ID": "WI",
+      "Data Value": "1.83",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.1.i",
+      "Element Name": "Leadership Orientation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.1.i",
+      "Element Name": "Leadership Orientation",
+      "Scale ID": "WI",
+      "Data Value": "0.36",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.2.a",
+      "Element Name": "Humility",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.2.a",
+      "Element Name": "Humility",
+      "Scale ID": "WI",
+      "Data Value": "0.58",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.2.b",
+      "Element Name": "Sincerity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.2.b",
+      "Element Name": "Sincerity",
+      "Scale ID": "WI",
+      "Data Value": "0.32",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.2.c",
+      "Element Name": "Empathy",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.2.c",
+      "Element Name": "Empathy",
+      "Scale ID": "WI",
+      "Data Value": "0.13",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.2.d",
+      "Element Name": "Cooperation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.2.d",
+      "Element Name": "Cooperation",
+      "Scale ID": "WI",
+      "Data Value": "0.71",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.2.e",
+      "Element Name": "Optimism",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.2.e",
+      "Element Name": "Optimism",
+      "Scale ID": "WI",
+      "Data Value": "0.43",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.2.f",
+      "Element Name": "Social Orientation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.2.f",
+      "Element Name": "Social Orientation",
+      "Scale ID": "WI",
+      "Data Value": "0.31",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.3.a",
+      "Element Name": "Cautiousness",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.3.a",
+      "Element Name": "Cautiousness",
+      "Scale ID": "WI",
+      "Data Value": "1.38",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.3.b",
+      "Element Name": "Attention to Detail",
+      "Scale ID": "DR",
+      "Data Value": "5.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.3.b",
+      "Element Name": "Attention to Detail",
+      "Scale ID": "WI",
+      "Data Value": "2.99",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.3.c",
+      "Element Name": "Dependability",
+      "Scale ID": "DR",
+      "Data Value": "6.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.3.c",
+      "Element Name": "Dependability",
+      "Scale ID": "WI",
+      "Data Value": "2.36",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.3.d",
+      "Element Name": "Integrity",
+      "Scale ID": "DR",
+      "Data Value": "4.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.3.d",
+      "Element Name": "Integrity",
+      "Scale ID": "WI",
+      "Data Value": "2.10",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.4.a",
+      "Element Name": "Stress Tolerance",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.4.a",
+      "Element Name": "Stress Tolerance",
+      "Scale ID": "WI",
+      "Data Value": "1.14",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.4.b",
+      "Element Name": "Self-Control",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-2051.00",
+      "Element ID": "1.D.4.b",
+      "Element Name": "Self-Control",
+      "Scale ID": "WI",
+      "Data Value": "0.75",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    }
+  ]
+}

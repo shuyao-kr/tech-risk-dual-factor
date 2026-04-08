@@ -1,0 +1,255 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "51-7099.00",
+    "Title": "Woodworkers, All Other",
+    "Description": "All woodworkers not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Accordion Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Airplane Woodworker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Belly Builder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Boat Oar Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Dry House Attendant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Dyer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Furniture Reproducer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Gun Stock Checker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Gun Stock Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Hand Carver",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Hand Woodworking Sander",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Hat Block Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Layout Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Loft Worker Apprentice",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Pattern Marker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Patternmaker",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Piano Case Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Pipe Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Planer Hand",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Plywood Matcher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Pole Framer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Sash Sticker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Shaper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Showcase Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Sled Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Smoking Pipe Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Stock Checker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Tank Cooper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Tanker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Tight Cooper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Timber Framer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Tip Inserter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Veneer Drier",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Veneer Marker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Veneer Patcher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Veneer Taper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Wood Carver",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Wood Casket Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Wood Casket Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Wood Ski Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-7099.00",
+      "Alternate Title": "Wood Veneer Taper",
+      "Short Title": null,
+      "Source(s)": "04"
+    }
+  ]
+}

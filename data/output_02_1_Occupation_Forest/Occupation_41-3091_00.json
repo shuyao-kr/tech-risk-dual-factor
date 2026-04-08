@@ -1,0 +1,1198 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "41-3091.00",
+    "Title": "Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",
+    "Description": "Sell services to individuals or businesses. May describe options or resolve client problems."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Alternate Title": "Account Executive",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Alternate Title": "Accounts Manager",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Alternate Title": "Accounts Representative",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Alternate Title": "Automobile Club Membership Sales Agent",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Alternate Title": "Automotive Sales Consultant (Auto Sales Consultant)",
+      "Short Title": "Auto Sales Consultant",
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Alternate Title": "Business Services Sales Representative",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Alternate Title": "Business-to-Business Sales Representative",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Alternate Title": "Client Relationship Consultant",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Alternate Title": "Customer Service Representative (Customer Service Rep)",
+      "Short Title": "Customer Service Rep",
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Alternate Title": "Customer Service Sales Representative (Customer Service Sales Rep)",
+      "Short Title": "Customer Service Sales Rep",
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Alternate Title": "Field Sales Consultant",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Alternate Title": "Field Sales Representative",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Alternate Title": "Independent Sales Representative",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Alternate Title": "Inside Sales and Customer Service Representative (Inside Sales and Customer Service Rep)",
+      "Short Title": "Inside Sales and Customer Service Rep",
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Alternate Title": "Inside Sales Representative",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Alternate Title": "Marketing Representative",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Alternate Title": "Member Service Representative (Member Service Rep)",
+      "Short Title": "Member Service Rep",
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Alternate Title": "Member Services Representative (Member Services Rep)",
+      "Short Title": "Member Services Rep",
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Alternate Title": "Membership Representative (Membership Rep)",
+      "Short Title": "Membership Rep",
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Alternate Title": "Membership Solicitor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Alternate Title": "Outside Sales Representative",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Alternate Title": "Pest Control Service Sales Agent",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Alternate Title": "Product Specialist",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Alternate Title": "Route Sales Representative (Route Sales Rep)",
+      "Short Title": "Route Sales Rep",
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Alternate Title": "Sales Advisor",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Alternate Title": "Sales Agent",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Alternate Title": "Sales Associate",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Alternate Title": "Sales Consultant",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Alternate Title": "Sales Coordinator",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Alternate Title": "Sales Development Representative",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Alternate Title": "Sales Representative (Sales Rep)",
+      "Short Title": "Sales Rep",
+      "Source(s)": "08,10"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Alternate Title": "Sales Specialist",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Alternate Title": "Salesman",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Alternate Title": "Technical Sales Representative",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Alternate Title": "Wireless Sales Specialist",
+      "Short Title": null,
+      "Source(s)": "10"
+    }
+  ],
+  "Interests": [
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.B.1.a",
+      "Element Name": "Realistic",
+      "Scale ID": "OI",
+      "Data Value": "1.07",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.B.1.b",
+      "Element Name": "Investigative",
+      "Scale ID": "OI",
+      "Data Value": "1.94",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.B.1.c",
+      "Element Name": "Artistic",
+      "Scale ID": "OI",
+      "Data Value": "1.45",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.B.1.d",
+      "Element Name": "Social",
+      "Scale ID": "OI",
+      "Data Value": "3.75",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.B.1.e",
+      "Element Name": "Enterprising",
+      "Scale ID": "OI",
+      "Data Value": "6.73",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.B.1.f",
+      "Element Name": "Conventional",
+      "Scale ID": "OI",
+      "Data Value": "5.07",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.B.1.g",
+      "Element Name": "First Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "5.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.B.1.h",
+      "Element Name": "Second Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "6.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.B.1.i",
+      "Element Name": "Third Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "4.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    }
+  ],
+  "Job_Zones": [
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Job Zone": "2",
+      "Date": "02/2026",
+      "Domain Source": "Analyst"
+    }
+  ],
+  "Related_Occupations": [
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Related O*NET-SOC Code": "43-4051.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "1"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Related O*NET-SOC Code": "41-9041.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "2"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Related O*NET-SOC Code": "11-2022.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "3"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Related O*NET-SOC Code": "41-3011.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "4"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Related O*NET-SOC Code": "41-4011.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "5"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Related O*NET-SOC Code": "41-4012.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "6"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Related O*NET-SOC Code": "11-2021.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "7"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Related O*NET-SOC Code": "43-4141.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "8"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Related O*NET-SOC Code": "41-3021.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "9"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Related O*NET-SOC Code": "41-9011.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "10"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Related O*NET-SOC Code": "41-3031.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "11"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Related O*NET-SOC Code": "41-1012.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "12"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Related O*NET-SOC Code": "41-9031.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "13"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Related O*NET-SOC Code": "13-1161.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "14"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Related O*NET-SOC Code": "13-1023.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "15"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Related O*NET-SOC Code": "13-1022.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "16"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Related O*NET-SOC Code": "41-2021.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "17"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Related O*NET-SOC Code": "13-2052.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "18"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Related O*NET-SOC Code": "27-3031.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "19"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Related O*NET-SOC Code": "43-4011.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "20"
+    }
+  ],
+  "Task_Statements": [
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Task ID": "23222",
+      "Task": "Answer customers' questions about services, prices, availability, or credit terms.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Task ID": "23223",
+      "Task": "Attend sales or trade meetings or read related publications to obtain information about market conditions, business trends, regulations, or industry developments.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Task ID": "23224",
+      "Task": "Compute and compare costs of services.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Task ID": "23225",
+      "Task": "Consult with clients after sales or contract signings to resolve problems and provide ongoing support.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Task ID": "23226",
+      "Task": "Contact prospective or existing customers to discuss how services can meet their needs.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Task ID": "23227",
+      "Task": "Create forms or agreements to complete sales.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Task ID": "23228",
+      "Task": "Develop sales presentations or proposals to explain service specifications.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Task ID": "23229",
+      "Task": "Distribute promotional materials at meetings, conferences, or trade shows.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Task ID": "23230",
+      "Task": "Emphasize or recommend service features based on knowledge of customers' needs and vendor capabilities and limitations.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Task ID": "23231",
+      "Task": "Identify prospective customers using business directories, leads from clients, or information from conferences or trade shows.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Task ID": "23232",
+      "Task": "Inform customers of contracts or other information pertaining to purchased services.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Task ID": "23233",
+      "Task": "Maintain customer records using automated systems.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Task ID": "23234",
+      "Task": "Monitor market conditions, innovations, and competitors' services, prices, and sales.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Task ID": "23235",
+      "Task": "Negotiate prices or terms of sales or service agreements.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Task ID": "23236",
+      "Task": "Quote prices, credit terms, contract terms, or fulfillment dates for services.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    }
+  ],
+  "Tasks_to_DWAs": [
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Task ID": "23222",
+      "DWA ID": "4.A.4.a.8.I03.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Task ID": "23223",
+      "DWA ID": "4.A.1.a.2.I08.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Task ID": "23223",
+      "DWA ID": "4.A.2.b.3.I01.D04",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Task ID": "23224",
+      "DWA ID": "4.A.2.a.1.I07.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Task ID": "23224",
+      "DWA ID": "4.A.2.b.1.I01.D07",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Task ID": "23225",
+      "DWA ID": "4.A.4.b.6.I02.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Task ID": "23226",
+      "DWA ID": "4.A.4.a.6.I03.D05",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Task ID": "23227",
+      "DWA ID": "4.A.3.b.6.I13.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Task ID": "23228",
+      "DWA ID": "4.A.2.b.2.I12.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Task ID": "23229",
+      "DWA ID": "4.A.4.a.6.I03.D09",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Task ID": "23230",
+      "DWA ID": "4.A.4.a.1.I01.D05",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Task ID": "23230",
+      "DWA ID": "4.A.4.b.6.I02.D04",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Task ID": "23231",
+      "DWA ID": "4.A.1.b.1.I02.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Task ID": "23232",
+      "DWA ID": "4.A.4.b.6.I05.D10",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Task ID": "23233",
+      "DWA ID": "4.A.3.b.6.I08.D15",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Task ID": "23234",
+      "DWA ID": "4.A.1.a.2.I08.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Task ID": "23234",
+      "DWA ID": "4.A.2.b.3.I01.D22",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Task ID": "23235",
+      "DWA ID": "4.A.4.a.7.I02.D07",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Task ID": "23236",
+      "DWA ID": "4.A.2.b.1.I01.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    }
+  ],
+  "Technology_Skills": [
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Example": "Apple macOS",
+      "Commodity Code": "43233004",
+      "Commodity Title": "Operating system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Example": "Customer relationship management CRM software",
+      "Commodity Code": "43232303",
+      "Commodity Title": "Customer relationship management CRM software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Example": "Enterprise application integration EAI software",
+      "Commodity Code": "43232403",
+      "Commodity Title": "Enterprise application integration software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Example": "HubSpot software",
+      "Commodity Code": "43231514",
+      "Commodity Title": "Sales and marketing software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Example": "IBM SPSS Statistics",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Example": "JamBoard",
+      "Commodity Code": "43232102",
+      "Commodity Title": "Graphics or photo imaging software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Example": "Microsoft Dynamics",
+      "Commodity Code": "43231602",
+      "Commodity Title": "Enterprise resource planning ERP software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Example": "Microsoft Excel",
+      "Commodity Code": "43232110",
+      "Commodity Title": "Spreadsheet software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Example": "Microsoft Office software",
+      "Commodity Code": "43231513",
+      "Commodity Title": "Office suite software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Example": "Microsoft Outlook",
+      "Commodity Code": "43233501",
+      "Commodity Title": "Electronic mail software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Example": "Microsoft PowerPoint",
+      "Commodity Code": "43232106",
+      "Commodity Title": "Presentation software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Example": "Microsoft Project",
+      "Commodity Code": "43231507",
+      "Commodity Title": "Project management software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Example": "Microsoft Word",
+      "Commodity Code": "43232104",
+      "Commodity Title": "Word processing software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Example": "Salesforce software",
+      "Commodity Code": "43232303",
+      "Commodity Title": "Customer relationship management CRM software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    }
+  ],
+  "Work_Styles": [
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.1.a",
+      "Element Name": "Innovation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.1.a",
+      "Element Name": "Innovation",
+      "Scale ID": "WI",
+      "Data Value": "1.25",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.1.b",
+      "Element Name": "Achievement Orientation",
+      "Scale ID": "DR",
+      "Data Value": "4.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.1.b",
+      "Element Name": "Achievement Orientation",
+      "Scale ID": "WI",
+      "Data Value": "2.42",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.1.c",
+      "Element Name": "Intellectual Curiosity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.1.c",
+      "Element Name": "Intellectual Curiosity",
+      "Scale ID": "WI",
+      "Data Value": "1.14",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.1.d",
+      "Element Name": "Tolerance for Ambiguity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.1.d",
+      "Element Name": "Tolerance for Ambiguity",
+      "Scale ID": "WI",
+      "Data Value": "1.56",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.1.e",
+      "Element Name": "Initiative",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.1.e",
+      "Element Name": "Initiative",
+      "Scale ID": "WI",
+      "Data Value": "1.96",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.1.f",
+      "Element Name": "Adaptability",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.1.f",
+      "Element Name": "Adaptability",
+      "Scale ID": "WI",
+      "Data Value": "1.72",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.1.g",
+      "Element Name": "Self-Confidence",
+      "Scale ID": "DR",
+      "Data Value": "1.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.1.g",
+      "Element Name": "Self-Confidence",
+      "Scale ID": "WI",
+      "Data Value": "2.20",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.1.h",
+      "Element Name": "Perseverance",
+      "Scale ID": "DR",
+      "Data Value": "2.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.1.h",
+      "Element Name": "Perseverance",
+      "Scale ID": "WI",
+      "Data Value": "3.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.1.i",
+      "Element Name": "Leadership Orientation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.1.i",
+      "Element Name": "Leadership Orientation",
+      "Scale ID": "WI",
+      "Data Value": "1.48",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.2.a",
+      "Element Name": "Humility",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.2.a",
+      "Element Name": "Humility",
+      "Scale ID": "WI",
+      "Data Value": "-1.22",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.2.b",
+      "Element Name": "Sincerity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.2.b",
+      "Element Name": "Sincerity",
+      "Scale ID": "WI",
+      "Data Value": "1.05",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.2.c",
+      "Element Name": "Empathy",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.2.c",
+      "Element Name": "Empathy",
+      "Scale ID": "WI",
+      "Data Value": "1.59",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.2.d",
+      "Element Name": "Cooperation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.2.d",
+      "Element Name": "Cooperation",
+      "Scale ID": "WI",
+      "Data Value": "1.60",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.2.e",
+      "Element Name": "Optimism",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.2.e",
+      "Element Name": "Optimism",
+      "Scale ID": "WI",
+      "Data Value": "1.98",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.2.f",
+      "Element Name": "Social Orientation",
+      "Scale ID": "DR",
+      "Data Value": "3.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.2.f",
+      "Element Name": "Social Orientation",
+      "Scale ID": "WI",
+      "Data Value": "2.81",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.3.a",
+      "Element Name": "Cautiousness",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.3.a",
+      "Element Name": "Cautiousness",
+      "Scale ID": "WI",
+      "Data Value": "-0.19",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.3.b",
+      "Element Name": "Attention to Detail",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.3.b",
+      "Element Name": "Attention to Detail",
+      "Scale ID": "WI",
+      "Data Value": "1.44",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.3.c",
+      "Element Name": "Dependability",
+      "Scale ID": "DR",
+      "Data Value": "5.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.3.c",
+      "Element Name": "Dependability",
+      "Scale ID": "WI",
+      "Data Value": "2.06",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.3.d",
+      "Element Name": "Integrity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.3.d",
+      "Element Name": "Integrity",
+      "Scale ID": "WI",
+      "Data Value": "1.45",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.4.a",
+      "Element Name": "Stress Tolerance",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.4.a",
+      "Element Name": "Stress Tolerance",
+      "Scale ID": "WI",
+      "Data Value": "1.61",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.4.b",
+      "Element Name": "Self-Control",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "41-3091.00",
+      "Element ID": "1.D.4.b",
+      "Element Name": "Self-Control",
+      "Scale ID": "WI",
+      "Data Value": "1.66",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    }
+  ]
+}

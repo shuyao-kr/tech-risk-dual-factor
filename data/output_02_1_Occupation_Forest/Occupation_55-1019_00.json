@@ -1,0 +1,687 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "55-1019.00",
+    "Title": "Military Officer Special and Tactical Operations Leaders, All Other",
+    "Description": "All military officer special and tactical operations leaders not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Advanced Foreign Counterintelligence Officer (AFCO)",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Advanced Military Source Operations Officer (AMSOO)",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Air Antisubmarine Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Air Boatswain",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Air Intelligence Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "All Source Intelligence",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "All Source Intelligence Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Amphibious Operations Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Antisubmarine Warfare Intelligence Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Antisubmarine Weapons Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Area Intelligence Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Army Officer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Aviation All-Source Intelligence",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Aviation Ordnance Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Aviation Tactical Readiness Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Chemical Munitions and Materiel Management",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Chemical Operations and Training",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Chemical, Biological, Radiological, And Nuclear (CBRN) Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Coastal/Harbor Defense Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Combat Engineer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Communications Interceptor/Locator Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Counter Intelligence",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Counter Intelligence Agent",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Counter-Intelligence Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Counterintelligence (CI)/Human Source Intelligence (HUMINT) Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Counterintelligence Officer/Human Source Intelligence (CI/HUMINT) Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Counterintelligence Officer/Human Source Intelligence (Ci/Humint) Operations Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Cryptologic Digital Network Technician/Analyst (Officer)",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Electronic Intelligence Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Electronic Warfare Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Electronic Warfare Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Emanations Analysis Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Emitter Location/Identification Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Geographic Area Intelligence Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Ground Intelligence Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Gunnery/Ordnance Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Human Intelligence",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Human Intelligence Collection Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Imagery Intelligence",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Inshore Undersea Warfare Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Intelligence",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Intelligence Officer",
+      "Short Title": null,
+      "Source(s)": "04,09"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Intelligence Officer, Basic",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Intelligence Support Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Intelligence, Applications",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Intelligence, Mapping, Charting, and Geodesy",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Intelligence, Operations",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Joint Strategic Plans and Policy Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Marine Air/Ground Task Force (MAGTF) Intelligence Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Military Analyst",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Military Source Operations Officer (MSOO)",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Minesweeping Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Mission Commander",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Multisensor Intelligence Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Naval Gunfire Liaison Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Navy Airspace Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Navy Seal",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Non-Morse Intercept Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Officer in Charge, Aviation Unit or Detachment",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Officer in Charge/Assistant Officer in Charge, Combat Service Support Team",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Operational Intelligence Officer (Analyst)",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Operational Intelligence Officer (General)",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Operational Intelligence Officer (Management)",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Parachute Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Parachutist (Officer)",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Photographic Intelligence Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Psychological Operations",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Psychological Operations Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Psychological Operations Or Civil Affairs",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Senior All-Source Intelligence Analysis Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Ship's Electronic Warfare Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Signal Intelligence/Electronic Warfare",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Signal Intelligence/Ground Electronic Warfare Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Signals Collection Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Signals Intelligence Analysis Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Signals Intelligence/Electronics Warfare Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Space And Missile Operations",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Space and Missile Operations, Missile Combat Crew",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Space And Missile Operations, Satellite Command And Control",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Space And Missile Operations, Space Surveillance",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Space And Missile Operations, Space Warning",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Space And Missile Operations, Spacelift",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Space and Missile Operations, Tactical Airlift",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Space Operations",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Special Technical Operations Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Staff Air Defense Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Staff Air Tactical Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Staff Antisubmarine Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Staff Mine Warfare Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Staff Nuclear Weapons Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Staff Readiness Officer (Amphibious Warfare)",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Staff Readiness Officer (Antisubmarine Warfare)",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Staff Readiness Officer (Electronic Warfare)",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Staff Readiness Officer (Submarine Warfare)",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Staff Submarine Warfare Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Staff Weapons Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Strategic Debriefing Officer (SDO)",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Strategic Intelligence Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Strike Operations Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Submarine Advisory Team Watch Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Submarine Element Coordinator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Tactical Debriefer (TD) Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Tactical Deception Plans Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Tactical Intelligence Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Tactical Unmanned Aerial Vehicle (TUAV) Operations Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Target Aircraft Controller",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Technical Surveillance Countermeasures Trained Counterintelligence/Human Source Intelligence Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Traffic Analysis Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Unmanned Aerial Vehicle (TUAV) Operations Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Vertical Takeoff Unmanned Aerial Vehicle Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Voice Intercept Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Weapons",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1019.00",
+      "Alternate Title": "Weapons and Tactics Instructor-Air Control",
+      "Short Title": null,
+      "Source(s)": "04"
+    }
+  ]
+}

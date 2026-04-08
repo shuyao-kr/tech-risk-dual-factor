@@ -1,0 +1,315 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "55-3011.00",
+    "Title": "Air Crew Members",
+    "Description": "Perform in-flight duties to ensure the successful completion of combat, reconnaissance, transport, and search and rescue missions. Duties include operating aircraft communications and detection equipment, including establishing satellite linkages and jamming enemy communications capabilities; conducting preflight, in-flight, and postflight inspections of onboard equipment; operating and maintaining aircraft weapons and defensive systems; operating and maintaining aircraft in-flight refueling systems; executing aircraft safety and emergency procedures; computing and verifying passenger, cargo, fuel, and emergency and special equipment weight and balance data; and conducting cargo and personnel drops."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Acoustic Sensor Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Aerial Gunner",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Airborne and Air Delivery Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Airborne Battle Management Systems, Weapons Director",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Airborne Mine Countermeasures (AMCM) Aircrewman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Airborne Mission Systems",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Airborne Missions Systems",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Airborne Operations",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Airborne Radio Operator/In-Flight Refueling Observer/Loadmaster",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Airman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Aviation Antisubmarine Warfare Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Aviation Electronic Warfare Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Aviation Warfare Systems Operator (Acoustic)",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Aviation Warfare Systems Operator (Helicopter)",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Aviation Warfare Systems Operator (Non-Acoustic)",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Communications Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Crew Chief",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Cryptologic Technician Operator/Analyst",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Electronic Warfare Operational Intelligence Crewman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Electronic Warfare Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Enlisted Aircrew/Aerial Observer/Gunner",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Fixed-Wing Aircraft Crew Chief",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Fixed-Wing Aircraft Flight Engineer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Fixed-Wing Aircraft Flight Mechanic",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Flight Communications Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Flight Crew Ordnanceman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Flight Engineer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Flight Engineer, Helicopter",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Flight Engineer, Performance Qualified",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Helicopter Crew Chief",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Helicopter Search and Rescue Aircrew Swimmer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Helicopter Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Helicopter Utility Aircrewman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "In-Flight Refueling Craftsman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "In-flight Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Multi-Mission Helicopter Aircrewman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Naval Aircrewman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Naval Aircrewman (Special Assignment)",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Naval Aircrewman Avionics",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Naval Aircrewman Helicopter",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Naval Aircrewman Mechanical",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Naval Aircrewman Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Naval Aircrewman Tactical Helicopter",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Non-Acoustic Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Presidential Helicopter Crew Chief",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Reel System Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Tiltrotor Crew Chief",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Transport Aircrewman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Utility Aircrewman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Vertical Takeoff Unmanned Aerial Vehicle Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3011.00",
+      "Alternate Title": "Weapons and Tactics Instructor",
+      "Short Title": null,
+      "Source(s)": "04"
+    }
+  ]
+}

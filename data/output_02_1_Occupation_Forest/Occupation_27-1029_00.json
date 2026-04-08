@@ -1,0 +1,183 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "27-1029.00",
+    "Title": "Designers, All Other",
+    "Description": "All designers not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "27-1029.00",
+      "Alternate Title": "Advertising Designer",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "27-1029.00",
+      "Alternate Title": "China Painter",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-1029.00",
+      "Alternate Title": "Colorer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-1029.00",
+      "Alternate Title": "Colorist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-1029.00",
+      "Alternate Title": "Copyist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-1029.00",
+      "Alternate Title": "Creative Designer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-1029.00",
+      "Alternate Title": "Designer",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "27-1029.00",
+      "Alternate Title": "Digital Designer",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "27-1029.00",
+      "Alternate Title": "Flag Decorator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-1029.00",
+      "Alternate Title": "Food Stylist",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "27-1029.00",
+      "Alternate Title": "Frame Stylist",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "27-1029.00",
+      "Alternate Title": "Furniture Reproducer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-1029.00",
+      "Alternate Title": "Game Designer",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "27-1029.00",
+      "Alternate Title": "Home Stager",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "27-1029.00",
+      "Alternate Title": "Inker and Opaquer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-1029.00",
+      "Alternate Title": "Ivory Carver",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-1029.00",
+      "Alternate Title": "Memorial Designer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-1029.00",
+      "Alternate Title": "Memorial Marker Designer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-1029.00",
+      "Alternate Title": "Music Autographer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-1029.00",
+      "Alternate Title": "Music Grapher",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-1029.00",
+      "Alternate Title": "Ornamental Metalwork Designer",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "27-1029.00",
+      "Alternate Title": "Picture Copyist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-1029.00",
+      "Alternate Title": "Plumbing Designer",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "27-1029.00",
+      "Alternate Title": "Production Designer",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "27-1029.00",
+      "Alternate Title": "Space Planner",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "27-1029.00",
+      "Alternate Title": "Tattoo Designer",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "27-1029.00",
+      "Alternate Title": "Taxidermist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-1029.00",
+      "Alternate Title": "Visualizer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-1029.00",
+      "Alternate Title": "Wedding Cake Designer",
+      "Short Title": null,
+      "Source(s)": "09"
+    }
+  ]
+}

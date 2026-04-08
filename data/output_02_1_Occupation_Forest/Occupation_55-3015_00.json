@@ -1,0 +1,303 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "55-3015.00",
+    "Title": "Command and Control Center Specialists",
+    "Description": "Operate and monitor communications, detection, and weapons systems essential for controlling air, ground, and naval operations. Duties include maintaining and relaying critical communications between air, naval, and ground forces; implementing emergency plans for natural and wartime disasters; relaying command center information to high-level military and government decisionmakers; monitoring surveillance and detection systems, such as air defense; interpreting and evaluating tactical situations and making recommendations to superiors; and operating weapons targeting, firing, and launch computer systems."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "ACDS Block 1 Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "AEGIS Console Operator Track 3",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Aegis Operations Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Aerospace Control And Warning Systems",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Aerospace Control And Warning Systems, Manuel Systems",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Aerospace Control And Warning Systems, Sector Operations Control Center",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Aerospace Control And Warning Systems, Theater Air Control System",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Aerospace Control And Warning Systems, Weapons Director",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Air Control Electronics Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Air Defense Command, Control, Communications, Computers and Intelligence Tactical Operations Center Enhanced Operator/Maintainer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "AN/SSN-2 (V) 4 Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "AN/SYQ-13 NAV/C2 Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "AN/TSQ-73 Air Defense Artillery Command and Control System Operator/Maintainer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "ASW/ASUW Tactical Air Control (ASTAC) Leadership",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "ASW/ASUW Tactical Air Controller (ASTAC)",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "C2 Tactical Analysis Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Combat Control Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Command Post Craftsman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Counter Intelligence Agent",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Cryptologic Support Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Defense Analyst",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Direct Support (DIRSUP)/Ships Signals Exploitation Equipment Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Electronic Systems Security Assessment",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Electronic Warfare Technician (Advanced Application)",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Global Command and Control System Common Operational Picture/Maritime (GCCS COP/M) Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Global Command and Control System Common Operational Picture/Maritime 4.X (GCCS COP/M 4.X) Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Ground Surveillance Systems Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Intelligence Analyst",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Intelligence Officer",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Joint Tactical Ground Station (JTAGS)/Multi-Mission Mobile Processor (M3P) System Operator/Maintainer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Joint Terminal Attack Controller (JTAC)",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Joint Terminal Attack Controller Instructor (JTAC-I)",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Joint Terminal Attack Controller Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "LAMPS MK III Air Tactical Control Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Marine Air Ground Task Force (MAGTF) Planning Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "National OPELINT Analyst",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Navy Command and Control System (NCCS) Ashore System/Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Operations and Intelligence Assistant",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Operations Intelligence",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Operations Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Operations Specialists",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Sensor Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Ship Self Defense System (SSDS) MK1 Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Signals Analyst",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "SSN/SSBN Assistant Navigator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Strike Planning Applications",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Tactical Air Control Party",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Tactical Air Defense Controller",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3015.00",
+      "Alternate Title": "Telemetry Collection and Analysis Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    }
+  ]
+}

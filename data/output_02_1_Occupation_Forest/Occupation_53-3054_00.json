@@ -1,0 +1,1258 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "53-3054.00",
+    "Title": "Taxi Drivers",
+    "Description": "Drive a motor vehicle to transport passengers on an unplanned basis and charge a fare, usually based on a meter."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Alternate Title": "Bicycle Taxi Driver",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Alternate Title": "Cab Driver",
+      "Short Title": null,
+      "Source(s)": "02,04"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Alternate Title": "Driver",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Alternate Title": "Hack Driver",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Alternate Title": "Hacker",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Alternate Title": "Limo Driver (Limousine Driver)",
+      "Short Title": "Limo Driver",
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Alternate Title": "Lyft Driver",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Alternate Title": "Pedicab Driver",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Alternate Title": "Rickshaw Driver",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Alternate Title": "Rideshare Cab Driver",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Alternate Title": "Shuttle Driver",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Alternate Title": "Taxi Cab Driver",
+      "Short Title": null,
+      "Source(s)": "02"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Alternate Title": "Taxi Driver",
+      "Short Title": null,
+      "Source(s)": "02"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Alternate Title": "Taxicab Driver",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Alternate Title": "Transportation Aide",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Alternate Title": "Transportation Driver",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Alternate Title": "Transporter",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Alternate Title": "Van Driver",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Alternate Title": "Van Operator",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Alternate Title": "Van Owner",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Alternate Title": "Wheelchair Van Driver",
+      "Short Title": null,
+      "Source(s)": "10"
+    }
+  ],
+  "Interests_Illustrative_Occupations": [
+    {
+      "Element ID": "1.B.3.c",
+      "Element Name": "Transportation/Machine Operation",
+      "Interest Type": "Basic",
+      "O*NET-SOC Code": "53-3054.00"
+    }
+  ],
+  "Interests": [
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.B.1.a",
+      "Element Name": "Realistic",
+      "Scale ID": "OI",
+      "Data Value": "5.73",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.B.1.b",
+      "Element Name": "Investigative",
+      "Scale ID": "OI",
+      "Data Value": "1.10",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.B.1.c",
+      "Element Name": "Artistic",
+      "Scale ID": "OI",
+      "Data Value": "1.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.B.1.d",
+      "Element Name": "Social",
+      "Scale ID": "OI",
+      "Data Value": "2.80",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.B.1.e",
+      "Element Name": "Enterprising",
+      "Scale ID": "OI",
+      "Data Value": "2.49",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.B.1.f",
+      "Element Name": "Conventional",
+      "Scale ID": "OI",
+      "Data Value": "4.80",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.B.1.g",
+      "Element Name": "First Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "1.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.B.1.h",
+      "Element Name": "Second Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "6.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.B.1.i",
+      "Element Name": "Third Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "0.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    }
+  ],
+  "Job_Zones": [
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Job Zone": "2",
+      "Date": "02/2026",
+      "Domain Source": "Analyst"
+    }
+  ],
+  "Related_Occupations": [
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Related O*NET-SOC Code": "53-3053.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "1"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Related O*NET-SOC Code": "53-3052.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "2"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Related O*NET-SOC Code": "53-3033.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "3"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Related O*NET-SOC Code": "53-4041.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "4"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Related O*NET-SOC Code": "53-6021.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "5"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Related O*NET-SOC Code": "53-3051.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "6"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Related O*NET-SOC Code": "43-5032.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "7"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Related O*NET-SOC Code": "53-4031.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "8"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Related O*NET-SOC Code": "53-3031.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "9"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Related O*NET-SOC Code": "43-5021.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "10"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Related O*NET-SOC Code": "53-3032.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "11"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Related O*NET-SOC Code": "53-7051.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "12"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Related O*NET-SOC Code": "47-5044.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "13"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Related O*NET-SOC Code": "53-4011.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "14"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Related O*NET-SOC Code": "53-6061.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "15"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Related O*NET-SOC Code": "49-3031.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "16"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Related O*NET-SOC Code": "53-4022.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "17"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Related O*NET-SOC Code": "49-3043.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "18"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Related O*NET-SOC Code": "53-4013.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "19"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Related O*NET-SOC Code": "53-6051.07",
+      "Relatedness Tier": "Supplemental",
+      "Index": "20"
+    }
+  ],
+  "Sample_of_Reported_Titles": [
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Reported Job Title": "Cab Driver",
+      "Shown in My Next Move": "Y"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Reported Job Title": "Taxi Cab Driver",
+      "Shown in My Next Move": "Y"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Reported Job Title": "Taxi Driver",
+      "Shown in My Next Move": "Y"
+    }
+  ],
+  "Task_Statements": [
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Task ID": "23758",
+      "Task": "Collect fares or vouchers from passengers, and make change or issue receipts as necessary.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Task ID": "23759",
+      "Task": "Communicate with dispatchers by radio, telephone, or computer to exchange information and receive requests for passenger service.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Task ID": "23760",
+      "Task": "Complete accident reports when necessary.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Task ID": "23761",
+      "Task": "Determine fares based on trip distances and times, using taximeters and fee schedules, and announce fares to passengers.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Task ID": "23762",
+      "Task": "Drive taxicabs or privately owned vehicles to transport passengers.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Task ID": "23763",
+      "Task": "Follow relevant safety regulations and state laws governing vehicle operation, and ensure that passengers follow safety regulations.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Task ID": "23764",
+      "Task": "Notify dispatchers or company mechanics of vehicle problems.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Task ID": "23765",
+      "Task": "Perform minor vehicle repairs, such as cleaning spark plugs, or take vehicles to mechanics for servicing.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Task ID": "23766",
+      "Task": "Perform routine vehicle maintenance, such as regulating tire pressure and adding gasoline, oil, and water.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Task ID": "23767",
+      "Task": "Pick up passengers at prearranged locations, at taxi stands, or by cruising streets in high-traffic areas.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Task ID": "23768",
+      "Task": "Provide passengers with assistance entering and exiting vehicles, and help them with any luggage.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Task ID": "23769",
+      "Task": "Provide passengers with information or advice about the local area, points of interest, hotels, or restaurants.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Task ID": "23770",
+      "Task": "Report to taxicab services or garages to receive vehicle assignments.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Task ID": "23771",
+      "Task": "Test vehicle equipment, such as lights, brakes, horns, or windshield wipers, to ensure proper operation.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Task ID": "23772",
+      "Task": "Turn the taximeter on when passengers enter the cab, and turn it off when they reach the final destination.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Task ID": "23773",
+      "Task": "Vacuum and clean interiors and wash and polish exteriors of automobiles.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    }
+  ],
+  "Tasks_to_DWAs": [
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Task ID": "23758",
+      "DWA ID": "4.A.4.c.3.I04.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Task ID": "23759",
+      "DWA ID": "4.A.4.a.2.I03.D06",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Task ID": "23760",
+      "DWA ID": "4.A.3.b.6.I15.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Task ID": "23761",
+      "DWA ID": "4.A.4.a.3.I03.D12",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Task ID": "23762",
+      "DWA ID": "4.A.3.a.4.I01.D14",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Task ID": "23763",
+      "DWA ID": "4.A.3.a.4.I01.D04",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Task ID": "23764",
+      "DWA ID": "4.A.4.a.2.I08.D05",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Task ID": "23765",
+      "DWA ID": "4.A.3.a.1.I03.D25",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Task ID": "23765",
+      "DWA ID": "4.A.3.b.4.I08.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Task ID": "23766",
+      "DWA ID": "4.A.3.b.4.I08.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Task ID": "23767",
+      "DWA ID": "4.A.3.a.4.I01.D14",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Task ID": "23768",
+      "DWA ID": "4.A.4.a.5.I10.D06",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Task ID": "23769",
+      "DWA ID": "4.A.4.a.3.I03.D12",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Task ID": "23770",
+      "DWA ID": "4.A.4.a.2.I03.D19",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Task ID": "23771",
+      "DWA ID": "4.A.1.b.2.I04.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Task ID": "23772",
+      "DWA ID": "4.A.2.b.1.I01.D07",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Task ID": "23773",
+      "DWA ID": "4.A.3.a.1.I03.D25",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    }
+  ],
+  "Technology_Skills": [
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Example": "Actsoft Comet Tracker",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Example": "Digital Dispatch",
+      "Commodity Code": "43233511",
+      "Commodity Title": "Mobile location based services software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Example": "Easy Dispatch",
+      "Commodity Code": "43233511",
+      "Commodity Title": "Mobile location based services software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Example": "EventHelix WebTaxi",
+      "Commodity Code": "43233511",
+      "Commodity Title": "Mobile location based services software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Example": "Facebook",
+      "Commodity Code": "43232107",
+      "Commodity Title": "Web page creation and editing software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Example": "GPC Autocab",
+      "Commodity Code": "43233511",
+      "Commodity Title": "Mobile location based services software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Example": "Microsoft Excel",
+      "Commodity Code": "43232110",
+      "Commodity Title": "Spreadsheet software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Example": "Microsoft Office software",
+      "Commodity Code": "43231513",
+      "Commodity Title": "Office suite software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Example": "Microsoft Windows",
+      "Commodity Code": "43233004",
+      "Commodity Title": "Operating system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Example": "Mobile Knowledge Cabmate",
+      "Commodity Code": "43233511",
+      "Commodity Title": "Mobile location based services software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Example": "PC Dispatch",
+      "Commodity Code": "43233511",
+      "Commodity Title": "Mobile location based services software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Example": "Penchant Software dispatchOffice",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Example": "Piccolo Software PiccoloTaxi",
+      "Commodity Code": "43233511",
+      "Commodity Title": "Mobile location based services software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Example": "TranWare Enterprise Suite",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Example": "TSS Wireless Fleet Management Suite",
+      "Commodity Code": "43233511",
+      "Commodity Title": "Mobile location based services software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    }
+  ],
+  "Tools_Used": [
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Example": "Alarms",
+      "Commodity Code": "46171604",
+      "Commodity Title": "Alarm systems"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Example": "Closed-circuit TV cameras",
+      "Commodity Code": "46171621",
+      "Commodity Title": "Surveillance video or audio recorders"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Example": "Communications computers",
+      "Commodity Code": "43211506",
+      "Commodity Title": "Thin client computer"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Example": "Credit card processing machines",
+      "Commodity Code": "43211702",
+      "Commodity Title": "Magnetic stripe readers and encoders"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Example": "Global positioning system GPS receivers",
+      "Commodity Code": "52161518",
+      "Commodity Title": "Global positioning system GPS receiver"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Example": "Mobile data computers",
+      "Commodity Code": "43211503",
+      "Commodity Title": "Notebook computer"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Example": "Mobile electronic funds transfer point of sale EFTPOS equipment",
+      "Commodity Code": "43211505",
+      "Commodity Title": "Point of sale POS terminal"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Example": "Mobile electronic funds transfer point of sale EFTPOS printers",
+      "Commodity Code": "43212112",
+      "Commodity Title": "Point of sale POS receipt printers"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Example": "Satellite linkup systems",
+      "Commodity Code": "43223209",
+      "Commodity Title": "Location based messaging service platforms"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Example": "Security cameras",
+      "Commodity Code": "46171610",
+      "Commodity Title": "Security cameras"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Example": "Smartphones",
+      "Commodity Code": "43191501",
+      "Commodity Title": "Mobile phones"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Example": "Sport utility vehicles SUVs",
+      "Commodity Code": "25101507",
+      "Commodity Title": "Light trucks or sport utility vehicles"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Example": "Tablet computers",
+      "Commodity Code": "43211509",
+      "Commodity Title": "Tablet computer"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Example": "Taxicabs",
+      "Commodity Code": "25101503",
+      "Commodity Title": "Automobiles or cars"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Example": "Taximeters",
+      "Commodity Code": "41111613",
+      "Commodity Title": "Distance meters"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Example": "Text messaging equipment",
+      "Commodity Code": "43223205",
+      "Commodity Title": "Instant messaging platform"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Example": "Two way radios",
+      "Commodity Code": "43191510",
+      "Commodity Title": "Two way radios"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Example": "Vans",
+      "Commodity Code": "25101505",
+      "Commodity Title": "Minivans or vans"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Example": "Wheelchair lifts",
+      "Commodity Code": "24101604",
+      "Commodity Title": "Lifts"
+    }
+  ],
+  "Work_Styles": [
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.1.a",
+      "Element Name": "Innovation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.1.a",
+      "Element Name": "Innovation",
+      "Scale ID": "WI",
+      "Data Value": "-0.37",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.1.b",
+      "Element Name": "Achievement Orientation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.1.b",
+      "Element Name": "Achievement Orientation",
+      "Scale ID": "WI",
+      "Data Value": "0.97",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.1.c",
+      "Element Name": "Intellectual Curiosity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.1.c",
+      "Element Name": "Intellectual Curiosity",
+      "Scale ID": "WI",
+      "Data Value": "-0.26",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.1.d",
+      "Element Name": "Tolerance for Ambiguity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.1.d",
+      "Element Name": "Tolerance for Ambiguity",
+      "Scale ID": "WI",
+      "Data Value": "0.68",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.1.e",
+      "Element Name": "Initiative",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.1.e",
+      "Element Name": "Initiative",
+      "Scale ID": "WI",
+      "Data Value": "0.47",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.1.f",
+      "Element Name": "Adaptability",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.1.f",
+      "Element Name": "Adaptability",
+      "Scale ID": "WI",
+      "Data Value": "1.32",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.1.g",
+      "Element Name": "Self-Confidence",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.1.g",
+      "Element Name": "Self-Confidence",
+      "Scale ID": "WI",
+      "Data Value": "0.75",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.1.h",
+      "Element Name": "Perseverance",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.1.h",
+      "Element Name": "Perseverance",
+      "Scale ID": "WI",
+      "Data Value": "1.31",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.1.i",
+      "Element Name": "Leadership Orientation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.1.i",
+      "Element Name": "Leadership Orientation",
+      "Scale ID": "WI",
+      "Data Value": "-0.34",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.2.a",
+      "Element Name": "Humility",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.2.a",
+      "Element Name": "Humility",
+      "Scale ID": "WI",
+      "Data Value": "0.01",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.2.b",
+      "Element Name": "Sincerity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.2.b",
+      "Element Name": "Sincerity",
+      "Scale ID": "WI",
+      "Data Value": "1.09",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.2.c",
+      "Element Name": "Empathy",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.2.c",
+      "Element Name": "Empathy",
+      "Scale ID": "WI",
+      "Data Value": "0.67",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.2.d",
+      "Element Name": "Cooperation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.2.d",
+      "Element Name": "Cooperation",
+      "Scale ID": "WI",
+      "Data Value": "1.44",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.2.e",
+      "Element Name": "Optimism",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.2.e",
+      "Element Name": "Optimism",
+      "Scale ID": "WI",
+      "Data Value": "1.13",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.2.f",
+      "Element Name": "Social Orientation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.2.f",
+      "Element Name": "Social Orientation",
+      "Scale ID": "WI",
+      "Data Value": "1.36",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.3.a",
+      "Element Name": "Cautiousness",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.3.a",
+      "Element Name": "Cautiousness",
+      "Scale ID": "WI",
+      "Data Value": "1.56",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.3.b",
+      "Element Name": "Attention to Detail",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.3.b",
+      "Element Name": "Attention to Detail",
+      "Scale ID": "WI",
+      "Data Value": "1.17",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.3.c",
+      "Element Name": "Dependability",
+      "Scale ID": "DR",
+      "Data Value": "1.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.3.c",
+      "Element Name": "Dependability",
+      "Scale ID": "WI",
+      "Data Value": "2.27",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.3.d",
+      "Element Name": "Integrity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.3.d",
+      "Element Name": "Integrity",
+      "Scale ID": "WI",
+      "Data Value": "1.70",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.4.a",
+      "Element Name": "Stress Tolerance",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.4.a",
+      "Element Name": "Stress Tolerance",
+      "Scale ID": "WI",
+      "Data Value": "1.61",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.4.b",
+      "Element Name": "Self-Control",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "53-3054.00",
+      "Element ID": "1.D.4.b",
+      "Element Name": "Self-Control",
+      "Scale ID": "WI",
+      "Data Value": "1.56",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    }
+  ]
+}

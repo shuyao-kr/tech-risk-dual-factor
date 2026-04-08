@@ -1,0 +1,279 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "19-4099.00",
+    "Title": "Life, Physical, and Social Science Technicians, All Other",
+    "Description": "All life, physical, and social science technicians not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Assistant Oceanographer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Biomedical Instrument Technician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "City Planning Aide",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Colorist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Data Reduction Technician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Excavator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Gamma Facilities Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Gamma Ray Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Hot Cell Technician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Hydrographer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Laboratory Assistant",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Laboratory Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Laboratory Worker",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Laser Technician",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Map Plotter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Metallurgical Laboratory Assistant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Meteorological Aide",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Meteorological Technician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Missile Tracking Technician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Natural Resource Technician",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Observer",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Paleontological Helper",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Paranormal Investigator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Physical Science Aide",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Polygraph Examiner",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Public Health Technician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Radiation Control Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Radiation Technician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Radiographer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Radioisotope Production Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Radiosonde Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Research Assistant",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Science Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Scientific Aide",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Scientific Helper",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Smoke Tester",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Sonoscope Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Submersible Pilot",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Test and Research Reactor Operator",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Tester",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Textile Science Technician",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Vector Control Assistant",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Water Tester",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Weather Observer",
+      "Short Title": null,
+      "Source(s)": "06,08"
+    },
+    {
+      "O*NET-SOC Code": "19-4099.00",
+      "Alternate Title": "Weather Observer Technician",
+      "Short Title": null,
+      "Source(s)": "08"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "39-3099.00",
+    "Title": "Entertainment Attendants and Related Workers, All Other",
+    "Description": "All entertainment attendants and related workers not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "39-3099.00",
+      "Alternate Title": "Cardroom Attendant",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "39-3099.00",
+      "Alternate Title": "Cardroom Plastic Card Grader",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "39-3099.00",
+      "Alternate Title": "Chip Mucker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "39-3099.00",
+      "Alternate Title": "Chip Person",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "39-3099.00",
+      "Alternate Title": "Floor Attendant",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "39-3099.00",
+      "Alternate Title": "Gambler",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "39-3099.00",
+      "Alternate Title": "Game Attendant",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "39-3099.00",
+      "Alternate Title": "Game Room Attendant",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "39-3099.00",
+      "Alternate Title": "Jockey Valet",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "39-3099.00",
+      "Alternate Title": "Shill",
+      "Short Title": null,
+      "Source(s)": "04"
+    }
+  ]
+}

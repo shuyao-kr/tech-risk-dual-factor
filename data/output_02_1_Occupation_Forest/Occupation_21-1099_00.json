@@ -1,0 +1,387 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "21-1099.00",
+    "Title": "Community and Social Service Specialists, All Other",
+    "Description": "All community and social service specialists not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Activist",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Business Representative",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Case Investigator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Case Manager",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Case Reviewer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Case Supervisor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Case Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Children's Counselor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Community Center Worker",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Community Chest Officer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Community Educator",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Community Organization Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Community Organizer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Donation Worker",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Family Life Educator",
+      "Short Title": null,
+      "Source(s)": "03"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Field Reporter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Field Supervisor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Field Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Gospel Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Health Information Provider",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Health Promoter",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Home Mission Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Home Supervisor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Infirmarian",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "International Organizer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "International Representative",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Lay Brother",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Lodge Officer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Membership Secretary",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Mental Health Consultant",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Mental Hygiene Consultant",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Mental Hygienist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Mission Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Missionary",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Monk",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Novice",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Nun",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Organizer",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Political Organizer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Political Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Politician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Postulant",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Rural Health Consultant",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Sacristan",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Salvationist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Service Officer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Settlement Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Sister",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Sister Superior",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Social Insurance Adviser",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Social Insurance Analyst",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Social Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Solicitor",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Spiritual Advisor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Sunday School Missionary",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Veterans Adviser",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Veterans Service Officer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Volunteer Services Director",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Welfare Adviser",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Welfare Analyst",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Welfare Case Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Welfare Investigator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1099.00",
+      "Alternate Title": "Welfare Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    }
+  ]
+}

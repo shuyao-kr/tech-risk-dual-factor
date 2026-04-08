@@ -1,0 +1,111 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "25-3099.00",
+    "Title": "Teachers and Instructors, All Other",
+    "Description": "All teachers and instructors not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "25-3099.00",
+      "Alternate Title": "Adjunct Teacher",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "25-3099.00",
+      "Alternate Title": "Autism Tutor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "25-3099.00",
+      "Alternate Title": "Bilingual Instructor",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "25-3099.00",
+      "Alternate Title": "Bilingual Trainer",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "25-3099.00",
+      "Alternate Title": "Consumer Education Specialist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "25-3099.00",
+      "Alternate Title": "Environmental Educator",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "25-3099.00",
+      "Alternate Title": "Extension Work Instructor",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-3099.00",
+      "Alternate Title": "Human Resource Management Instructor",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-3099.00",
+      "Alternate Title": "Lecturer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "25-3099.00",
+      "Alternate Title": "Link Trainer Operator",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "25-3099.00",
+      "Alternate Title": "Special Education Preschool Teacher",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "25-3099.00",
+      "Alternate Title": "Special Education Teacher for Adults with Disabilities",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "25-3099.00",
+      "Alternate Title": "Substitute Teacher",
+      "Short Title": null,
+      "Source(s)": "04,09"
+    },
+    {
+      "O*NET-SOC Code": "25-3099.00",
+      "Alternate Title": "Sunday School Teacher",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "25-3099.00",
+      "Alternate Title": "Teacher",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-3099.00",
+      "Alternate Title": "Tutor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "25-3099.00",
+      "Alternate Title": "Visiting Teacher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    }
+  ]
+}

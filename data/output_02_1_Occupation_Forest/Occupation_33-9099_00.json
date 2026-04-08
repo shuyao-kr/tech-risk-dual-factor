@@ -1,0 +1,129 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "33-9099.00",
+    "Title": "Protective Service Workers, All Other",
+    "Description": "All protective service workers not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "33-9099.00",
+      "Alternate Title": "Bus Escort",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "33-9099.00",
+      "Alternate Title": "Bus Matron",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "33-9099.00",
+      "Alternate Title": "Bus Monitor",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "33-9099.00",
+      "Alternate Title": "Cafeteria Monitor",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "33-9099.00",
+      "Alternate Title": "Community Service Patrol Officer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "33-9099.00",
+      "Alternate Title": "Deputy United States Marshal",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "33-9099.00",
+      "Alternate Title": "Federal Agent",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "33-9099.00",
+      "Alternate Title": "Gamewell Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "33-9099.00",
+      "Alternate Title": "Hall Monitor",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "33-9099.00",
+      "Alternate Title": "Park Ranger",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "33-9099.00",
+      "Alternate Title": "Playground Monitor",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "33-9099.00",
+      "Alternate Title": "Polygraph Examiner",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "33-9099.00",
+      "Alternate Title": "Ranger",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "33-9099.00",
+      "Alternate Title": "School Bus Monitor",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "33-9099.00",
+      "Alternate Title": "Shopper",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "33-9099.00",
+      "Alternate Title": "Ski Patrol",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "33-9099.00",
+      "Alternate Title": "Surveillance System Monitor",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "33-9099.00",
+      "Alternate Title": "Tipstaff",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "33-9099.00",
+      "Alternate Title": "Victims Advocate Clerk/Specialist",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "33-9099.00",
+      "Alternate Title": "Warrant Server",
+      "Short Title": null,
+      "Source(s)": "04"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "19-2099.00",
+    "Title": "Physical Scientists, All Other",
+    "Description": "All physical scientists not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "19-2099.00",
+      "Alternate Title": "Inventor",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-2099.00",
+      "Alternate Title": "Physical Scientist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "19-2099.00",
+      "Alternate Title": "Research Scientist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-2099.00",
+      "Alternate Title": "Wood Technologist",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    }
+  ]
+}

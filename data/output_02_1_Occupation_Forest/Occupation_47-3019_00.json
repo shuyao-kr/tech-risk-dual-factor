@@ -1,0 +1,435 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "47-3019.00",
+    "Title": "Helpers, Construction Trades, All Other",
+    "Description": "All construction trades helpers not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Asbestos Worker Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Awning Hanger Helper",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Axman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Boiler Coverer Helper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Bridge Ironworker Helper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Carpet Layer Helper",
+      "Short Title": null,
+      "Source(s)": "04,08"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Carpet or Rug Layer Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Cellulose Insulation Helper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Cement Finisher Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Cement Mixer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Cement Sprayer Helper",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Concrete Mixer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Construction Flagger",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Construction Helper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Construction Ironworker Helper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Core Drill Operator Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Core Driller Helper",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Core-Drill Operator Helper",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Cork Insulator Helper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Cupola Liner Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Cupola Patcher Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Diver Helper",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Door Liner Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Drill Runner Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Drywall Hanger Helper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Drywall Stripper Helper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Drywall Taper Helper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Elevator Constructor Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Elevator Repairer Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Glazier Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Heat and Frost Insulator Helper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Horizontal Earth Boring Machine Operator Helper",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "House Mover Helper",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "HVAC Sheet Metal Installer Helper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Insulator Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Line Puller",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Lineman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Linoleum Layer Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Maintenance Construction Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Metalsmith Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Note Keeper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Noteman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Ornamental Ironworker Helper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Pile Driver Operator Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Pipe Insulator Helper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Plate Glass Installer Helper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Pool Finisher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Post Tensioning Ironworker Helper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Recorder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Rig Builder Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Rod Buster Helper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Sheet Metal Duct Installer Helper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Sheet Metal Worker Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Sheet Rock Installation Helper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Sheet Rock Taper Helper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Sounder",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Stained Glass Glazier Helper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Structural Steel Worker Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Surveyor Helper",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Tapeman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Taper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Terrazzo Finisher Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Terrazzo Layer Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Terrazzo Polisher Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Terrazzo Worker Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Tinner Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Trench Digger",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Trench Digger Helper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Tuck Pointer Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Wall Taper Helper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-3019.00",
+      "Alternate Title": "Window Glazier Helper",
+      "Short Title": null,
+      "Source(s)": "04"
+    }
+  ]
+}

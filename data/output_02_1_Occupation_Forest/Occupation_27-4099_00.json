@@ -1,0 +1,45 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "27-4099.00",
+    "Title": "Media and Communication Equipment Workers, All Other",
+    "Description": "All media and communication equipment workers not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "27-4099.00",
+      "Alternate Title": "Best Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-4099.00",
+      "Alternate Title": "Densitometer Reader",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-4099.00",
+      "Alternate Title": "Dimmer Board Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-4099.00",
+      "Alternate Title": "Radar Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-4099.00",
+      "Alternate Title": "Satellite Communications Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-4099.00",
+      "Alternate Title": "Spotlight Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    }
+  ]
+}

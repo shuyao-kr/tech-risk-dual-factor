@@ -1,0 +1,369 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "21-1019.00",
+    "Title": "Counselors, All Other",
+    "Description": "All counselors not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Adoption Counselor",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "AIDS Counselor",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Anger Control Counselor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Behavior Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Business Representative",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Career Development Specialist",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Career Manager",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Career Specialist",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Case Consultant",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Case Investigator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Case Manager",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Case Reviewer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Case Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Children's Counselor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Christian Counselor",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Community Center Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Community Chest Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Community Organization Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Community Organizer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Corrections Counselor",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Debt Counselor",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Delegate",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Domestic Violence Counselor",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Ecclesiastical Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Employment Coach",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Executive Coach",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Faith Doctor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Faith Healer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Field Reporter",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Field Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Gospel Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Grand Scribe",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Grief Counselor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Group Counselor",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "HIV Counselor",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Housing Counselor",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Licensed Professional Counselor (LPC)",
+      "Short Title": "LPC",
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Life Coach",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Mental Health Consultant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Mental Hygiene Consultant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Mental Hygienist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Mission Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Missionary",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Offender Employment Specialist (OES)",
+      "Short Title": "OES",
+      "Source(s)": "01"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Offender Job Retention Specialist",
+      "Short Title": null,
+      "Source(s)": "01"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Offender Workforce Development Program Manager (OWDPM)",
+      "Short Title": "OWDPM",
+      "Source(s)": "01"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Offender Workforce Development Specialist (OWDS)",
+      "Short Title": "OWDS",
+      "Source(s)": "01"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Pastoral Counselor",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Peer Counselor",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Race Relations Adviser",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Relocation Counselor",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Service Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Settlement Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Sexual Assault Counselor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Social Insurance Adviser",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Social Insurance Analyst",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Solicitor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Spiritual Advisor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Wellness Coach",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "21-1019.00",
+      "Alternate Title": "Youth Counselor",
+      "Short Title": null,
+      "Source(s)": "08"
+    }
+  ]
+}

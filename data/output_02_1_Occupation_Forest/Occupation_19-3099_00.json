@@ -1,0 +1,195 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "19-3099.00",
+    "Title": "Social Scientists and Related Workers, All Other",
+    "Description": "All social scientists and related workers not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "19-3099.00",
+      "Alternate Title": "Behavioral Scientist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-3099.00",
+      "Alternate Title": "Computational Linguist",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "19-3099.00",
+      "Alternate Title": "Demographer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-3099.00",
+      "Alternate Title": "Developmental Psychologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "19-3099.00",
+      "Alternate Title": "Director of Research",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "19-3099.00",
+      "Alternate Title": "Ethnologist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-3099.00",
+      "Alternate Title": "Etymologist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-3099.00",
+      "Alternate Title": "Experimental Psychologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "19-3099.00",
+      "Alternate Title": "Forensic Psychologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "19-3099.00",
+      "Alternate Title": "Group Tester",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "19-3099.00",
+      "Alternate Title": "Health Psychologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "19-3099.00",
+      "Alternate Title": "Human Factors Scientist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "19-3099.00",
+      "Alternate Title": "Intelligence Research Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "19-3099.00",
+      "Alternate Title": "Intelligence Specialist",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "19-3099.00",
+      "Alternate Title": "Jury Consultant",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "19-3099.00",
+      "Alternate Title": "Linguist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-3099.00",
+      "Alternate Title": "Mental Tester",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "19-3099.00",
+      "Alternate Title": "Metaphysicist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-3099.00",
+      "Alternate Title": "Paleologist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-3099.00",
+      "Alternate Title": "Philologist",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "19-3099.00",
+      "Alternate Title": "Psychometric Examiner",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "19-3099.00",
+      "Alternate Title": "Psychometrician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "19-3099.00",
+      "Alternate Title": "Psychometrist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "19-3099.00",
+      "Alternate Title": "Psychotherapist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "19-3099.00",
+      "Alternate Title": "Public Health Policy Analyst",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "19-3099.00",
+      "Alternate Title": "Research Director",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-3099.00",
+      "Alternate Title": "Scientific Linguist",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "19-3099.00",
+      "Alternate Title": "Social Psychologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "19-3099.00",
+      "Alternate Title": "Social Sciences Research Scientist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "19-3099.00",
+      "Alternate Title": "Social Scientist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "19-3099.00",
+      "Alternate Title": "Sports Psychologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    }
+  ]
+}

@@ -1,0 +1,315 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "31-9099.00",
+    "Title": "Healthcare Support Workers, All Other",
+    "Description": "All healthcare support workers not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Baby Formula Mixer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Baby Formula Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Birth Attendant",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Blood Bank Assistant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Blood Bank Attendant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Blood Bank Custodian",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Blood Bank Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Blood Donor Unit Assistant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Caster",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Certified Phlebotomy Technician",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Child Health Associate",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Child Life Therapist",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Closed Circuit Screen Watcher",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Corrective Therapy Aide",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Dental, Mental, and School Community Health Aide",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Dietitian Assistant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Environmental Health Aide",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Formula Technician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Health Care Assistant",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Health Education Aide",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Health Information Provider",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Health Promoter",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Health Type Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Hospital Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Mental Health Assistant",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Morgue Attendant",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Nurse Liaison",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Nutrition Aide",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Ortho/Prosthetic Aide",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Orthotic Aide",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Orthotic Assistant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Patients Transporter",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Pediatric Associate",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Phlebotomist",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Phlebotomy Technician",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Prosthetic Aide",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Prosthetic Assistant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Public Health Aide",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Public Health Assistant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Recreation Therapy Aide",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Recreational Assistant",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Reducing Salon Attendant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Reducing System Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Seating and Mobility Technologist",
+      "Short Title": null,
+      "Source(s)": "03"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Speech Correction Assistant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Speech Therapy Assistant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Therapy Aide",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Transfusion Aide",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Vein Access Technician",
+      "Short Title": null,
+      "Source(s)": "03"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Weight Reducing Technician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "31-9099.00",
+      "Alternate Title": "Weight Reduction Specialist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    }
+  ]
+}

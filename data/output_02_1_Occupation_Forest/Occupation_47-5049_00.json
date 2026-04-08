@@ -1,0 +1,327 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "47-5049.00",
+    "Title": "Underground Mining Machine Operators, All Other",
+    "Description": "All underground mining machine operators not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Belt Operator",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Clay Mine Cutting Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Coal Miner",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Coal Trimmer Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Copper Miner",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Digging Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Drilling Machine Operator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Dry Placer Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Duck Bill Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Duck Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Efficiency Miner",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Equipment Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Excavating Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Excavator Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Extraction Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Face Man",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Face Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Gang Miner",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Gold Miner",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Hard Rock Miner",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Harvester Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Hydraulic Miner",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Hydraulic Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Iron Miner",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Lead Miner",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Lode Miner",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Longwall Mining Machine Tender",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Longwall Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Longwall Plow Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Longwall Shear Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Longwall Shearer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Metal Miner",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Mica Miner",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Mine Channeling Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Mine Cutting Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Miner",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Muck Miner",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Operator",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Ore Miner",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Quartz Miner",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Rock Dust Sprayer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Rock Duster",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Shale Planer Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Shearer Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Shield Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Shield Runner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Silver Miner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Skip Miner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Tailer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Topman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Underground Jumbo Driller",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-5049.00",
+      "Alternate Title": "Zinc Miner",
+      "Short Title": null,
+      "Source(s)": "04"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "55-3013.00",
+    "Title": "Armored Assault Vehicle Crew Members",
+    "Description": "Operate tanks, light armor, and amphibious assault vehicles during combat situations on land or in aquatic environments. Duties include driving armored vehicles that require specialized training; operating and maintaining targeting and firing systems; operating and maintaining advanced onboard communications and navigation equipment; transporting personnel and equipment in a combat environment; and operating and maintaining auxiliary weapons, including machine guns and grenade launchers."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "55-3013.00",
+      "Alternate Title": "Armor Reconnaissance Vehicle Crewman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3013.00",
+      "Alternate Title": "Armor Reconnaissance Vehicle Driver",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3013.00",
+      "Alternate Title": "Assault Amphibious Vehicle (AAV) Crewman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3013.00",
+      "Alternate Title": "Assault Boat Coxswain",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3013.00",
+      "Alternate Title": "BRADLEY LINEBACKER Crewmember",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3013.00",
+      "Alternate Title": "Cavalry Scout",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3013.00",
+      "Alternate Title": "Expeditionary Fighting Vehicle (EFV) Crewman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3013.00",
+      "Alternate Title": "LAV Crewman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3013.00",
+      "Alternate Title": "LCAC Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3013.00",
+      "Alternate Title": "M1 Armor Crewman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3013.00",
+      "Alternate Title": "M1A1 Tank Crewman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3013.00",
+      "Alternate Title": "M48-M60 Armor Crewman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3013.00",
+      "Alternate Title": "M48/M60 Tank Driver",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3013.00",
+      "Alternate Title": "M60A2 Armor Crewman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3013.00",
+      "Alternate Title": "Tank Crewmember",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "55-3013.00",
+      "Alternate Title": "XM1 Tank Driver",
+      "Short Title": null,
+      "Source(s)": "04"
+    }
+  ]
+}

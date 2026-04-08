@@ -1,0 +1,1047 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "11-9199.00",
+    "Title": "Managers, All Other",
+    "Description": "All managers not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Animal Ride Manager",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Aquatic Facility Manager",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Area Development Manager",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Area Supervisor",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Armored Transport Service Manager",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Art Coordinator",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Arts Administrator",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Association Executive",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Auto Repair Shop Manager",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Barber or Beauty Shop Manager",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Billiard Parlor Manager",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Billing Manager",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Board of Education Secretary",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Body Shop Manager",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Bowling Alley Manager",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Box Office Manager",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Branch Chief",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Branch Office Manager",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Cable Supervisor",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Call Center Manager",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Call Center Supervisor",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Camp Director",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Camp Manager",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Car Wash Manager",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Chamber of Commerce Division Manager",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Chamber of Commerce Executive Vice President",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Chancery Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Chief Clerk",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Clerk of Court",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Commercial Attache",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Communications Manager",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Communications Station Manager",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Communications Superintendent",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Concert Manager",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Consul",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Contracts Director",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Corporation Secretary",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Craft Center Director",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Dance Studio Manager",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Dental Office Manager",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Dental Services Director",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Digital Project Manager",
+      "Short Title": null,
+      "Source(s)": "01"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Director of Consumer Affairs",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Director of Entertainment",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Director of Extension Work",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Director of Health Education",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Director of in Service Education",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Director of Professional Services",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Director of Research",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Director of Vocational Training",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Distribution Superintendent",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Division Chief",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Dog Races Manager",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Dude Ranch Manager",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Education Supervisor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Electric Power Superintendent",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Entertainment Director",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Entertainment Manager",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Environmental Control Administrator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Extension Service Specialist-in-Charge",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Extension Work Director",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Extermination Supervisor",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Field Director",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Field Services Director",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Field Supervisor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Fish and Game Club Manager",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Gas Well Drilling Manager",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "General Road Production Manager",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Generating Plant Superintendent",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Geophysical Prospecting Field Party Manager",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Golf Club Manager",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Group Manager",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Gun Club Manager",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Gym Manager",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Handicraft or Hobby Shop Manager",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Health Club Manager",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Health Information Manager",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Highway Patrol Commander",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Home Service Director",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Horse Racetrack Manager",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Horse Racing Manager",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Horse Show Manager",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Hospitality House Supervisor",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Hotel Recreational Facilities Manager",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "House Manager",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Irrigation District Manager",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Labor Union Business Representative",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Laboratory Manager",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Laundry Superintendent",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Leased Machinery and Equipment Service Supervisor",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Lottery Manager",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Magazine Publisher",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Management Trainee",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Manufacturer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Marina Dry Dock Manager",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Media Traffic Manager",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Membership Director",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Mining Manager",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Modeling Agency Manager",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Music Publisher",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Newspaper Publisher",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Night Club Manager",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Nurses' Association Executive Director",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Off Track Betting Manager",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Oil Well Drilling Manager",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Operations Coordinator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Pharmacy Manager",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Planning Coordinator",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Plant Assigner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Plant Protection Superintendent",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Pool Manager",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Poolroom/Poolhall Manager",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Power Superintendent",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Program Manager",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Project Administrator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Project Coordinator",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Project Director",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Project Leader",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Project Manager",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Property Utilization Officer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Protective Signal Operations Supervisor",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Publication Director",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Publisher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Quality Assurance Director",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Quality Control Coordinator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Quarrying Manager",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Racing Manager",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Radio Communications Superintendent",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Recreation Establishment Manager",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Recreation Facility Manager",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Register in Chancery",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Register of Wills",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Registrar",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Registration Officer",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Relocation Director",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Research and Development Director",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Research Development Director",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Research Director",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Revenue Settlements Administrator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Safety Coordinator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Safety Director",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Safety Manager",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Safety Supervisor",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Service Director",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Shift Manager",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Show Operations Supervisor",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Skating Rink Manager",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Social Science Manager",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Software Publisher",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Solid Waste Disposal Manager",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "State Board of Nursing Educational Consultant",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Station Manager",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Stations Relations Contact Representative",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Superintendent of Generation",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Supervisor of Communications",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Supervisor, Road, Administrator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "System Operation Superintendent",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Team Leader",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Telegraph Office Manager",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Testing and Regulating Chief",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Testing Director",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Tests Superintendent",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Theater Manager",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Title Search Manager",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Traffic Chief",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Transcription Manager",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Transmission Superintendent",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Travel Agency Manager",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Utilities Manager",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Water Control Supervisor",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Water Registrar",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Watermaster",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-9199.00",
+      "Alternate Title": "Winter Sports Manager",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    }
+  ]
+}

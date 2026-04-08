@@ -1,0 +1,1739 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "29-2042.00",
+    "Title": "Emergency Medical Technicians",
+    "Description": "Assess injuries and illnesses and administer basic emergency medical care. May transport injured or sick persons to medical facilities."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Alternate Title": "Advanced Emergency Medical Technician (AEMT)",
+      "Short Title": "AEMT",
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Alternate Title": "Ambulance Driver",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Alternate Title": "Dispatcher",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Alternate Title": "Emergency Department Technician (ED Technician)",
+      "Short Title": "ED Technician",
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Alternate Title": "Emergency Medical Driver",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Alternate Title": "Emergency Medical Responder",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Alternate Title": "Emergency Medical Technician (EMT)",
+      "Short Title": "EMT",
+      "Source(s)": "02,04,08"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Alternate Title": "Emergency Medical Technician - Basic (EMT-B)",
+      "Short Title": "EMT-B",
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Alternate Title": "Emergency Room Technician",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Alternate Title": "EMT Paramedic (Emergency Medical Technician Paramedic)",
+      "Short Title": "EMT Paramedic",
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Alternate Title": "EMT-B (Emergency Medical Technician- Basic)",
+      "Short Title": "EMT-B",
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Alternate Title": "EMT-I/85",
+      "Short Title": null,
+      "Source(s)": "04,08"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Alternate Title": "EMT-I/99",
+      "Short Title": null,
+      "Source(s)": "04,08"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Alternate Title": "EMT-P",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Alternate Title": "First Responder",
+      "Short Title": null,
+      "Source(s)": "02"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Alternate Title": "Health Care Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Alternate Title": "Healthcare Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Alternate Title": "Medical Driver",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Alternate Title": "Medical Equipment Delivery Driver",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Alternate Title": "Medical Technician",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Alternate Title": "Non-Emergency Medical Transportation Driver",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Alternate Title": "Onsite Medical Representative (Onsite Medical Rep)",
+      "Short Title": "Onsite Medical Rep",
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Alternate Title": "Paramedic",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Alternate Title": "Rescue Technician (Rescue Tech)",
+      "Short Title": "Rescue Tech",
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Alternate Title": "Rescue Worker",
+      "Short Title": null,
+      "Source(s)": "08"
+    }
+  ],
+  "Interests": [
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.B.1.a",
+      "Element Name": "Realistic",
+      "Scale ID": "OI",
+      "Data Value": "5.46",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.B.1.b",
+      "Element Name": "Investigative",
+      "Scale ID": "OI",
+      "Data Value": "4.57",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.B.1.c",
+      "Element Name": "Artistic",
+      "Scale ID": "OI",
+      "Data Value": "1.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.B.1.d",
+      "Element Name": "Social",
+      "Scale ID": "OI",
+      "Data Value": "5.56",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.B.1.e",
+      "Element Name": "Enterprising",
+      "Scale ID": "OI",
+      "Data Value": "1.56",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.B.1.f",
+      "Element Name": "Conventional",
+      "Scale ID": "OI",
+      "Data Value": "3.76",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.B.1.g",
+      "Element Name": "First Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "4.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.B.1.h",
+      "Element Name": "Second Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "1.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.B.1.i",
+      "Element Name": "Third Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "2.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    }
+  ],
+  "Job_Zones": [
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Job Zone": "3",
+      "Date": "11/2021",
+      "Domain Source": "Analyst - Preliminary"
+    }
+  ],
+  "Related_Occupations": [
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Related O*NET-SOC Code": "29-2043.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "1"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Related O*NET-SOC Code": "53-3011.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "2"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Related O*NET-SOC Code": "29-9093.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "3"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Related O*NET-SOC Code": "29-1141.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "4"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Related O*NET-SOC Code": "29-2061.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "5"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Related O*NET-SOC Code": "29-2031.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "6"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Related O*NET-SOC Code": "29-1141.01",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "7"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Related O*NET-SOC Code": "31-1131.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "8"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Related O*NET-SOC Code": "29-1126.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "9"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Related O*NET-SOC Code": "29-2053.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Related O*NET-SOC Code": "29-1214.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "11"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Related O*NET-SOC Code": "29-1071.01",
+      "Relatedness Tier": "Supplemental",
+      "Index": "12"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Related O*NET-SOC Code": "29-1211.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "13"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Related O*NET-SOC Code": "29-1151.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "14"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Related O*NET-SOC Code": "29-1171.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "15"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Related O*NET-SOC Code": "29-1071.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "16"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Related O*NET-SOC Code": "29-1141.03",
+      "Relatedness Tier": "Supplemental",
+      "Index": "17"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Related O*NET-SOC Code": "31-1121.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "18"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Related O*NET-SOC Code": "31-2022.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "19"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Related O*NET-SOC Code": "31-9092.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "20"
+    }
+  ],
+  "Sample_of_Reported_Titles": [
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Reported Job Title": "Emergency Medical Technician (EMT)",
+      "Shown in My Next Move": "Y"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Reported Job Title": "First Responder",
+      "Shown in My Next Move": "Y"
+    }
+  ],
+  "Task_Statements": [
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Task ID": "22852",
+      "Task": "Administer first aid treatment or life support care to sick or injured persons in prehospital settings.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Task ID": "22853",
+      "Task": "Assess nature and extent of illness or injury to establish and prioritize medical procedures.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Task ID": "22854",
+      "Task": "Attend training classes to maintain certification licensure, keep abreast of new developments in the field, or maintain existing knowledge.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Task ID": "22855",
+      "Task": "Comfort and reassure patients.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Task ID": "22856",
+      "Task": "Communicate with dispatchers or treatment center personnel to provide information about situation, to arrange reception of survivors, or to receive instructions for further treatment.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Task ID": "22857",
+      "Task": "Coordinate work with other emergency medical team members or police or fire department personnel.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Task ID": "22858",
+      "Task": "Decontaminate ambulance interior following treatment of patient with infectious disease, and report case to proper authorities.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Task ID": "22859",
+      "Task": "Drive mobile intensive care unit to specified location, following instructions from emergency medical dispatcher.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Task ID": "22860",
+      "Task": "Immobilize patient for placement on stretcher and ambulance transport, using backboard or other spinal immobilization device.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Task ID": "22861",
+      "Task": "Maintain vehicles and medical and communication equipment, and replenish first aid equipment and supplies.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Task ID": "22862",
+      "Task": "Observe, record, and report to physician the patient's condition or injury, the treatment provided, and reactions to drugs or treatment.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Task ID": "22863",
+      "Task": "Perform emergency diagnostic and treatment procedures, such as stomach suction, airway management, or heart monitoring, during ambulance ride.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    }
+  ],
+  "Tasks_to_DWAs": [
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Task ID": "22852",
+      "DWA ID": "4.A.4.a.5.I07.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Task ID": "22853",
+      "DWA ID": "4.A.2.a.4.I06.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Task ID": "22854",
+      "DWA ID": "4.A.2.b.3.I01.D12",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Task ID": "22855",
+      "DWA ID": "4.A.4.b.5.I02.D04",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Task ID": "22856",
+      "DWA ID": "4.A.4.a.2.I05.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Task ID": "22857",
+      "DWA ID": "4.A.4.a.2.I05.D05",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Task ID": "22858",
+      "DWA ID": "4.A.3.a.1.I09.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Task ID": "22859",
+      "DWA ID": "4.A.3.a.4.I01.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Task ID": "22860",
+      "DWA ID": "4.A.4.a.5.I11.D04",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Task ID": "22861",
+      "DWA ID": "4.A.3.b.4.I09.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Task ID": "22861",
+      "DWA ID": "4.A.4.c.3.I01.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Task ID": "22862",
+      "DWA ID": "4.A.1.a.2.I05.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Task ID": "22862",
+      "DWA ID": "4.A.3.b.6.I11.D04",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Task ID": "22862",
+      "DWA ID": "4.A.4.a.2.I05.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Task ID": "22863",
+      "DWA ID": "4.A.4.a.5.I07.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    }
+  ],
+  "Technology_Skills": [
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Epocrates",
+      "Commodity Code": "43232309",
+      "Commodity Title": "Information retrieval or search software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "HyperTox",
+      "Commodity Code": "43232309",
+      "Commodity Title": "Information retrieval or search software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Informed EMS Field Guide",
+      "Commodity Code": "43232309",
+      "Commodity Title": "Information retrieval or search software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Iterum eMedic",
+      "Commodity Code": "43232309",
+      "Commodity Title": "Information retrieval or search software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "MedDataSolutions Regist*r",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Medical Wizards ER & ICU ToolBox",
+      "Commodity Code": "43232309",
+      "Commodity Title": "Information retrieval or search software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Medical Wizards ER Suite",
+      "Commodity Code": "43232309",
+      "Commodity Title": "Information retrieval or search software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Medical Wizards Paramedics ToolBox",
+      "Commodity Code": "43232309",
+      "Commodity Title": "Information retrieval or search software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "MEDITECH software",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Microsoft Excel",
+      "Commodity Code": "43232110",
+      "Commodity Title": "Spreadsheet software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Microsoft Office software",
+      "Commodity Code": "43231513",
+      "Commodity Title": "Office suite software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Microsoft PowerPoint",
+      "Commodity Code": "43232106",
+      "Commodity Title": "Presentation software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Microsoft Word",
+      "Commodity Code": "43232104",
+      "Commodity Title": "Word processing software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Mosby's Drug Consult",
+      "Commodity Code": "43232309",
+      "Commodity Title": "Information retrieval or search software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Palmtree EMS Field Reference Guide",
+      "Commodity Code": "43232309",
+      "Commodity Title": "Information retrieval or search software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Palmtree Pocket EKG",
+      "Commodity Code": "43232309",
+      "Commodity Title": "Information retrieval or search software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "PEPID EMS",
+      "Commodity Code": "43232309",
+      "Commodity Title": "Information retrieval or search software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Skyscape medical software",
+      "Commodity Code": "43232309",
+      "Commodity Title": "Information retrieval or search software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Skyscape Rosen and Barkin's 5-Minute Emergency Medicine Consult",
+      "Commodity Code": "43232309",
+      "Commodity Title": "Information retrieval or search software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "TechOnSoftware HazMatCE Pro",
+      "Commodity Code": "43232309",
+      "Commodity Title": "Information retrieval or search software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    }
+  ],
+  "Tools_Used": [
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Adult Magill forceps",
+      "Commodity Code": "42272005",
+      "Commodity Title": "Intubation forceps"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Adult non-rebreather oxygen masks",
+      "Commodity Code": "42271708",
+      "Commodity Title": "Medical oxygen masks or parts"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Adult stylets",
+      "Commodity Code": "42272004",
+      "Commodity Title": "Intubation stylets"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Airway suction units",
+      "Commodity Code": "42171809",
+      "Commodity Title": "Mobile medical services suction antichoke devices"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Ambulances",
+      "Commodity Code": "25101703",
+      "Commodity Title": "Ambulances"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Bag valve mask BVM resuscitators",
+      "Commodity Code": "42272303",
+      "Commodity Title": "Resuscitation masks"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Battery-powered portable suction units",
+      "Commodity Code": "42171809",
+      "Commodity Title": "Mobile medical services suction antichoke devices"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Blood pressure recorders",
+      "Commodity Code": "42181607",
+      "Commodity Title": "Blood pressure recording units"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Blood tubes",
+      "Commodity Code": "41104108",
+      "Commodity Title": "Non vacuum blood collection tubes or containers"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Bulb syringes",
+      "Commodity Code": "42142601",
+      "Commodity Title": "Medical aspiration or irrigation syringes"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Bulletproof vests",
+      "Commodity Code": "46181502",
+      "Commodity Title": "Bullet proof vests"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Cardboard splints",
+      "Commodity Code": "42241507",
+      "Commodity Title": "Orthopedic splint systems"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Catheters",
+      "Commodity Code": "42221504",
+      "Commodity Title": "Peripherally inserted central catheters PICC"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Center punches/glass hammers",
+      "Commodity Code": "27111514",
+      "Commodity Title": "Glass cutters"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Child oxygen masks",
+      "Commodity Code": "42271708",
+      "Commodity Title": "Medical oxygen masks or parts"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Chock blocks",
+      "Commodity Code": "24101808",
+      "Commodity Title": "Wheel chocks"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Cricothyrotomy kits",
+      "Commodity Code": "42171808",
+      "Commodity Title": "Mobile medical services non-suction antichoke devices"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Curved adult blades",
+      "Commodity Code": "42272001",
+      "Commodity Title": "Intubation laryngoscopes/ laryngoscope blades"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Curved pediatric blades",
+      "Commodity Code": "42272001",
+      "Commodity Title": "Intubation laryngoscopes/ laryngoscope blades"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Desktop computers",
+      "Commodity Code": "43211507",
+      "Commodity Title": "Desktop computer"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Electrocardiography EKG units",
+      "Commodity Code": "42181701",
+      "Commodity Title": "Electrocardiography EKG units"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Emergency medical services cervical collars",
+      "Commodity Code": "42171607",
+      "Commodity Title": "Mobile medical services cervical or extrication collars"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Endotracheal ET tube holddown devices",
+      "Commodity Code": "42271908",
+      "Commodity Title": "Artificial airway holders"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Endotracheal ET tubes",
+      "Commodity Code": "42271903",
+      "Commodity Title": "Endotracheal tubes"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Epi-pens",
+      "Commodity Code": "42142614",
+      "Commodity Title": "Hypodermic injection apparatus"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Esophageal intubation detection devices",
+      "Commodity Code": "42272008",
+      "Commodity Title": "Intubation gauges or guides"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Esophageal tracheal airway devices",
+      "Commodity Code": "42271902",
+      "Commodity Title": "Esophageal tubes"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "External pacers",
+      "Commodity Code": "42203501",
+      "Commodity Title": "Cardiac pacemaker generators or cardiac resynchronization therapy pacemakers CRT-P"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Extrication devices",
+      "Commodity Code": "42171613",
+      "Commodity Title": "Mobile medical services spine boards"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Fixed-oxygen equipment",
+      "Commodity Code": "42271701",
+      "Commodity Title": "Medical gas cylinders or related devices"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Fixed-suction equipment",
+      "Commodity Code": "42171809",
+      "Commodity Title": "Mobile medical services suction antichoke devices"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Full-spine immobilization devices",
+      "Commodity Code": "42171613",
+      "Commodity Title": "Mobile medical services spine boards"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Glucometers",
+      "Commodity Code": "41116201",
+      "Commodity Title": "Glucose monitors or meters"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Hacksaws",
+      "Commodity Code": "27111559",
+      "Commodity Title": "Hacksaw"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Half-spine immobilization devices",
+      "Commodity Code": "42171613",
+      "Commodity Title": "Mobile medical services spine boards"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Head immobilization devices",
+      "Commodity Code": "42171608",
+      "Commodity Title": "Mobile medical services head immobilizers"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Infant oxygen masks",
+      "Commodity Code": "42271708",
+      "Commodity Title": "Medical oxygen masks or parts"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Infusion sets",
+      "Commodity Code": "42221707",
+      "Commodity Title": "Analgesic infusion sets or kits"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Interlink syringe cannulas",
+      "Commodity Code": "42222201",
+      "Commodity Title": "Needleless intravenous injection syringe sets or injection cannulas"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Intraosseous kits",
+      "Commodity Code": "42172003",
+      "Commodity Title": "Mobile medical service intravenous IV kits"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Intravenous IV cannulas",
+      "Commodity Code": "42221512",
+      "Commodity Title": "Intravenous catheters"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Intravenous IV pressure infusers",
+      "Commodity Code": "42222001",
+      "Commodity Title": "Intravenous infusion pumps for general use"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Intravenous IV pumps",
+      "Commodity Code": "42222001",
+      "Commodity Title": "Intravenous infusion pumps for general use"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Laryngoscopes",
+      "Commodity Code": "42272001",
+      "Commodity Title": "Intubation laryngoscopes/ laryngoscope blades"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Limb restraints",
+      "Commodity Code": "42143603",
+      "Commodity Title": "Extremity restraints"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Long arm boards",
+      "Commodity Code": "42221802",
+      "Commodity Title": "Intravenous or arterial arm boards"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Lower extremity traction devices with ankle hitches",
+      "Commodity Code": "42241511",
+      "Commodity Title": "Traction splint sets"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Mechanical stethoscopes",
+      "Commodity Code": "42182103",
+      "Commodity Title": "Medical acoustic stethoscopes"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Meconium aspirators",
+      "Commodity Code": "42271907",
+      "Commodity Title": "Respiratory aspirator products"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Medical anti-shock trousers MAST",
+      "Commodity Code": "42171603",
+      "Commodity Title": "Mobile medical service anti shock garments"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Medical suction catheters",
+      "Commodity Code": "42293501",
+      "Commodity Title": "Irrigation or suction handpieces or cannulas or tips or catheters"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Monitors",
+      "Commodity Code": "42181904",
+      "Commodity Title": "Multiparameter vital sign units"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Multi-level wheeled cots",
+      "Commodity Code": "42171611",
+      "Commodity Title": "Mobile medical services litter"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Nasopharyngeal airways",
+      "Commodity Code": "42271912",
+      "Commodity Title": "Nasopharyngeal tubes or airways"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Nebulizers",
+      "Commodity Code": "42271802",
+      "Commodity Title": "Nebulizers"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Needles",
+      "Commodity Code": "42142523",
+      "Commodity Title": "Hypodermic needle"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Notebook computers",
+      "Commodity Code": "43211503",
+      "Commodity Title": "Notebook computer"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Obstetrical OB kits",
+      "Commodity Code": "42172006",
+      "Commodity Title": "Mobile medical services obstetrics kits"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Oropharyngeal airways",
+      "Commodity Code": "42271913",
+      "Commodity Title": "Pharyngeal airways or airways kits"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Oximeters",
+      "Commodity Code": "42181801",
+      "Commodity Title": "Pulse oximeter units"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Oxygen nasal cannulae",
+      "Commodity Code": "42271709",
+      "Commodity Title": "Medical nasal cannulas"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Patient CO2 monitors",
+      "Commodity Code": "42272009",
+      "Commodity Title": "Patient carbon dioxide detectors"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Patient restraints",
+      "Commodity Code": "42143608",
+      "Commodity Title": "Patient stabilization or fall prevention devices"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Pleural decompression kits",
+      "Commodity Code": "42144103",
+      "Commodity Title": "Chest tube kits"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Pneumatic anti-shock garments PASG",
+      "Commodity Code": "42171603",
+      "Commodity Title": "Mobile medical service anti shock garments"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Pocket masks with one-way valves",
+      "Commodity Code": "42172103",
+      "Commodity Title": "Mobile resuscitator or aspirator kits"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Portable cardiac monitors",
+      "Commodity Code": "42181903",
+      "Commodity Title": "Cardiac output CO monitoring units"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Portable oxygen equipment",
+      "Commodity Code": "42271701",
+      "Commodity Title": "Medical gas cylinders or related devices"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Preload syringes",
+      "Commodity Code": "42142614",
+      "Commodity Title": "Hypodermic injection apparatus"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Pry bars",
+      "Commodity Code": "27112502",
+      "Commodity Title": "Pry bars"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Restraint belts",
+      "Commodity Code": "42143602",
+      "Commodity Title": "Torso and belt restraints"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Resuscitation devices",
+      "Commodity Code": "42172103",
+      "Commodity Title": "Mobile resuscitator or aspirator kits"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Rigid splints",
+      "Commodity Code": "42241507",
+      "Commodity Title": "Orthopedic splint systems"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Ring cutters",
+      "Commodity Code": "42291621",
+      "Commodity Title": "Finger ring removers or cutters"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Saline locks",
+      "Commodity Code": "42221604",
+      "Commodity Title": "Intravenous or arterial tubing adapter or connector"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Scalp vein needles",
+      "Commodity Code": "42142547",
+      "Commodity Title": "Winged infusion needle set"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Scalpels",
+      "Commodity Code": "42291613",
+      "Commodity Title": "Surgical scalpels or knives or blades or trephines"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Semiautomated or automatic external defibrillators AED",
+      "Commodity Code": "42172101",
+      "Commodity Title": "Mobile medical services automated external defibrillators AED or hard paddles"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Short arm boards",
+      "Commodity Code": "42221802",
+      "Commodity Title": "Intravenous or arterial arm boards"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Sledgehammers",
+      "Commodity Code": "27111615",
+      "Commodity Title": "Sledge hammer"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Spinal immobilization equipment",
+      "Commodity Code": "42171613",
+      "Commodity Title": "Mobile medical services spine boards"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Splints",
+      "Commodity Code": "42241507",
+      "Commodity Title": "Orthopedic splint systems"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Stair chairs",
+      "Commodity Code": "42171611",
+      "Commodity Title": "Mobile medical services litter"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Straight adult blades",
+      "Commodity Code": "42272001",
+      "Commodity Title": "Intubation laryngoscopes/ laryngoscope blades"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Straight pediatric blades",
+      "Commodity Code": "42272001",
+      "Commodity Title": "Intubation laryngoscopes/ laryngoscope blades"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Straitjacket",
+      "Commodity Code": "42143601",
+      "Commodity Title": "Restraint vests and jackets"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Stretchers",
+      "Commodity Code": "42171611",
+      "Commodity Title": "Mobile medical services litter"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Suction tubing",
+      "Commodity Code": "42293515",
+      "Commodity Title": "Medical or surgical suction tubing and connectors"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Syringes",
+      "Commodity Code": "42142608",
+      "Commodity Title": "Medical syringes without needle"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Telemetry units",
+      "Commodity Code": "42181719",
+      "Commodity Title": "Electrocardiography EKG transmitters or telemetry devices"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Tourniquets",
+      "Commodity Code": "42171506",
+      "Commodity Title": "Mobile medical services tourniquet or clamp"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Traction splints",
+      "Commodity Code": "42241511",
+      "Commodity Title": "Traction splint sets"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Transtracheal jet insufflators",
+      "Commodity Code": "42271719",
+      "Commodity Title": "Oxygen insufflators"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Triage tags",
+      "Commodity Code": "42171502",
+      "Commodity Title": "Mobile medical services triage tags"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Two way radios",
+      "Commodity Code": "43191510",
+      "Commodity Title": "Two way radios"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Valve mask resuscitators",
+      "Commodity Code": "42272303",
+      "Commodity Title": "Resuscitation masks"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Venoject needles",
+      "Commodity Code": "42142521",
+      "Commodity Title": "Blood collection needles"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Vial access cannulas",
+      "Commodity Code": "42222202",
+      "Commodity Title": "Needleless vial or bag withdrawal cannulas or adapters or decanters"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Example": "Wall-mounted oxygen regulators",
+      "Commodity Code": "42271707",
+      "Commodity Title": "Flow sensors or regulators or components"
+    }
+  ],
+  "Work_Styles": [
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.1.a",
+      "Element Name": "Innovation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.1.a",
+      "Element Name": "Innovation",
+      "Scale ID": "WI",
+      "Data Value": "-0.16",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.1.b",
+      "Element Name": "Achievement Orientation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.1.b",
+      "Element Name": "Achievement Orientation",
+      "Scale ID": "WI",
+      "Data Value": "1.37",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.1.c",
+      "Element Name": "Intellectual Curiosity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.1.c",
+      "Element Name": "Intellectual Curiosity",
+      "Scale ID": "WI",
+      "Data Value": "1.23",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.1.d",
+      "Element Name": "Tolerance for Ambiguity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.1.d",
+      "Element Name": "Tolerance for Ambiguity",
+      "Scale ID": "WI",
+      "Data Value": "1.51",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.1.e",
+      "Element Name": "Initiative",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.1.e",
+      "Element Name": "Initiative",
+      "Scale ID": "WI",
+      "Data Value": "1.44",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.1.f",
+      "Element Name": "Adaptability",
+      "Scale ID": "DR",
+      "Data Value": "3.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.1.f",
+      "Element Name": "Adaptability",
+      "Scale ID": "WI",
+      "Data Value": "2.42",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.1.g",
+      "Element Name": "Self-Confidence",
+      "Scale ID": "DR",
+      "Data Value": "1.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.1.g",
+      "Element Name": "Self-Confidence",
+      "Scale ID": "WI",
+      "Data Value": "2.16",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.1.h",
+      "Element Name": "Perseverance",
+      "Scale ID": "DR",
+      "Data Value": "4.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.1.h",
+      "Element Name": "Perseverance",
+      "Scale ID": "WI",
+      "Data Value": "2.38",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.1.i",
+      "Element Name": "Leadership Orientation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.1.i",
+      "Element Name": "Leadership Orientation",
+      "Scale ID": "WI",
+      "Data Value": "1.45",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.2.a",
+      "Element Name": "Humility",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.2.a",
+      "Element Name": "Humility",
+      "Scale ID": "WI",
+      "Data Value": "0.90",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.2.b",
+      "Element Name": "Sincerity",
+      "Scale ID": "DR",
+      "Data Value": "2.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.2.b",
+      "Element Name": "Sincerity",
+      "Scale ID": "WI",
+      "Data Value": "2.03",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.2.c",
+      "Element Name": "Empathy",
+      "Scale ID": "DR",
+      "Data Value": "5.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.2.c",
+      "Element Name": "Empathy",
+      "Scale ID": "WI",
+      "Data Value": "2.30",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.2.d",
+      "Element Name": "Cooperation",
+      "Scale ID": "DR",
+      "Data Value": "8.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.2.d",
+      "Element Name": "Cooperation",
+      "Scale ID": "WI",
+      "Data Value": "2.30",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.2.e",
+      "Element Name": "Optimism",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.2.e",
+      "Element Name": "Optimism",
+      "Scale ID": "WI",
+      "Data Value": "1.32",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.2.f",
+      "Element Name": "Social Orientation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.2.f",
+      "Element Name": "Social Orientation",
+      "Scale ID": "WI",
+      "Data Value": "1.83",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.3.a",
+      "Element Name": "Cautiousness",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.3.a",
+      "Element Name": "Cautiousness",
+      "Scale ID": "WI",
+      "Data Value": "1.32",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.3.b",
+      "Element Name": "Attention to Detail",
+      "Scale ID": "DR",
+      "Data Value": "10.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.3.b",
+      "Element Name": "Attention to Detail",
+      "Scale ID": "WI",
+      "Data Value": "2.37",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.3.c",
+      "Element Name": "Dependability",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.3.c",
+      "Element Name": "Dependability",
+      "Scale ID": "WI",
+      "Data Value": "2.93",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.3.d",
+      "Element Name": "Integrity",
+      "Scale ID": "DR",
+      "Data Value": "9.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.3.d",
+      "Element Name": "Integrity",
+      "Scale ID": "WI",
+      "Data Value": "2.55",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.4.a",
+      "Element Name": "Stress Tolerance",
+      "Scale ID": "DR",
+      "Data Value": "6.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.4.a",
+      "Element Name": "Stress Tolerance",
+      "Scale ID": "WI",
+      "Data Value": "3.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.4.b",
+      "Element Name": "Self-Control",
+      "Scale ID": "DR",
+      "Data Value": "7.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2042.00",
+      "Element ID": "1.D.4.b",
+      "Element Name": "Self-Control",
+      "Scale ID": "WI",
+      "Data Value": "3.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    }
+  ]
+}

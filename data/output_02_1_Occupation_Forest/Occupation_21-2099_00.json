@@ -1,0 +1,339 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "21-2099.00",
+    "Title": "Religious Workers, All Other",
+    "Description": "All religious workers not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Bible Reader",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Bible Teacher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Bible Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Buddhist Monk",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Cantor",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Christian Science Healer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Christian Science Nurse",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Christian Science Practitioner",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Christian Science Reader",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Christian Science Reading Room Attendant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Church Official",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Church Warden",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Church Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Dianetic Counselor",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Divine Healer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Ecclesiastical Worker",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Faith Doctor",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Faith Healer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Field Worker",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Gospel Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Grand Scribe",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Home Mission Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Infirmarian",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Lay Brother",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Minister Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Mission Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Missionary",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Mohel",
+      "Short Title": null,
+      "Source(s)": "04,08"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Monk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Mother Superior",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Novice",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Nun",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Parish Visitor",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Parish Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Pastoral Assistant",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Pastoral Counselor",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Pastoral Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Postulant",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Prior",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Reader",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Religion Teacher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Religious Educator",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Religious Healer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Sacristan",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Salvationist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Shochet",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Shohet",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Sister",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Sister Superior",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Spiritual Advisor",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Sub Prior",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Sunday School Missionary",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Traveling Missionary",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Verger",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "21-2099.00",
+      "Alternate Title": "Youth Teacher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    }
+  ]
+}

@@ -1,0 +1,1645 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "11-1031.00",
+    "Title": "Legislators",
+    "Description": "Develop, introduce, or enact laws and statutes at the local, tribal, state, or federal level. Includes only workers in elected positions."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Alternate Title": "Alderman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Alternate Title": "Assembly Member",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Alternate Title": "Assembly Person",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Alternate Title": "Assemblyman",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Alternate Title": "Assemblywoman",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Alternate Title": "City Alderman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Alternate Title": "City Council Member",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Alternate Title": "City Councilman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Alternate Title": "Congress Member",
+      "Short Title": null,
+      "Source(s)": "04,06,07"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Alternate Title": "Congressional Representative",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Alternate Title": "Congressman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Alternate Title": "Congresswoman",
+      "Short Title": null,
+      "Source(s)": "01"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Alternate Title": "Council Member",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Alternate Title": "Councilman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Alternate Title": "Councilor",
+      "Short Title": null,
+      "Source(s)": "04,09"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Alternate Title": "Councilperson",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Alternate Title": "Councilwoman",
+      "Short Title": null,
+      "Source(s)": "01"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Alternate Title": "Delegate",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Alternate Title": "Legislator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Alternate Title": "Representative",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Alternate Title": "Selectman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Alternate Title": "Senator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Alternate Title": "Tribal Council Member",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Alternate Title": "Tribal Delegate",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Alternate Title": "U.S. Representative (United States Representative)",
+      "Short Title": "U.S. Representative",
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Alternate Title": "U.S. Senator (United States Senator)",
+      "Short Title": "U.S. Senator",
+      "Source(s)": "04,06"
+    }
+  ],
+  "Interests_Illustrative_Occupations": [
+    {
+      "Element ID": "1.B.3.an",
+      "Element Name": "Politics",
+      "Interest Type": "Basic",
+      "O*NET-SOC Code": "11-1031.00"
+    }
+  ],
+  "Interests": [
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.B.1.a",
+      "Element Name": "Realistic",
+      "Scale ID": "OI",
+      "Data Value": "1.54",
+      "Date": "11/2023",
+      "Domain Source": "Machine Learning"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.B.1.b",
+      "Element Name": "Investigative",
+      "Scale ID": "OI",
+      "Data Value": "3.35",
+      "Date": "11/2023",
+      "Domain Source": "Machine Learning"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.B.1.c",
+      "Element Name": "Artistic",
+      "Scale ID": "OI",
+      "Data Value": "2.70",
+      "Date": "11/2023",
+      "Domain Source": "Machine Learning"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.B.1.d",
+      "Element Name": "Social",
+      "Scale ID": "OI",
+      "Data Value": "3.69",
+      "Date": "11/2023",
+      "Domain Source": "Machine Learning"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.B.1.e",
+      "Element Name": "Enterprising",
+      "Scale ID": "OI",
+      "Data Value": "5.52",
+      "Date": "11/2023",
+      "Domain Source": "Machine Learning"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.B.1.f",
+      "Element Name": "Conventional",
+      "Scale ID": "OI",
+      "Data Value": "3.62",
+      "Date": "11/2023",
+      "Domain Source": "Machine Learning"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.B.1.g",
+      "Element Name": "First Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "5.00",
+      "Date": "11/2023",
+      "Domain Source": "Machine Learning"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.B.1.h",
+      "Element Name": "Second Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "4.00",
+      "Date": "11/2023",
+      "Domain Source": "Machine Learning"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.B.1.i",
+      "Element Name": "Third Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "6.00",
+      "Date": "11/2023",
+      "Domain Source": "Machine Learning"
+    }
+  ],
+  "Job_Zones": [
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Job Zone": "4",
+      "Date": "06/2008",
+      "Domain Source": "Analyst"
+    }
+  ],
+  "Related_Occupations": [
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Related O*NET-SOC Code": "11-1011.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "1"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Related O*NET-SOC Code": "19-3094.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "2"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Related O*NET-SOC Code": "23-1012.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "3"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Related O*NET-SOC Code": "11-3031.01",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "4"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Related O*NET-SOC Code": "23-1011.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "5"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Related O*NET-SOC Code": "13-1075.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "6"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Related O*NET-SOC Code": "11-9033.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "7"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Related O*NET-SOC Code": "27-3031.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "8"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Related O*NET-SOC Code": "23-1021.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "9"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Related O*NET-SOC Code": "13-1041.03",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "10"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Related O*NET-SOC Code": "43-6011.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "11"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Related O*NET-SOC Code": "29-2099.08",
+      "Relatedness Tier": "Supplemental",
+      "Index": "12"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Related O*NET-SOC Code": "23-1022.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "13"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Related O*NET-SOC Code": "11-9151.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "14"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Related O*NET-SOC Code": "21-1093.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "15"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Related O*NET-SOC Code": "25-1065.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "16"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Related O*NET-SOC Code": "11-9032.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "17"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Related O*NET-SOC Code": "11-1021.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "18"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Related O*NET-SOC Code": "21-2021.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "19"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Related O*NET-SOC Code": "43-4031.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "20"
+    }
+  ],
+  "Task_Statements": [
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15267",
+      "Task": "Analyze and understand the local and national implications of proposed legislation.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "06/2006",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15268",
+      "Task": "Appoint nominees to leadership posts, or approve such appointments.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "06/2006",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15269",
+      "Task": "Confer with colleagues to formulate positions and strategies pertaining to pending issues.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "06/2006",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15270",
+      "Task": "Debate the merits of proposals and bill amendments during floor sessions, following the appropriate rules of procedure.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "06/2006",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15271",
+      "Task": "Develop expertise in subject matters related to committee assignments.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "06/2006",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15272",
+      "Task": "Hear testimony from constituents, representatives of interest groups, board and commission members, and others with an interest in bills or issues under consideration.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "06/2006",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15273",
+      "Task": "Keep abreast of the issues affecting constituents by making personal visits and phone calls, reading local newspapers, and viewing or listening to local broadcasts.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "06/2006",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15274",
+      "Task": "Maintain knowledge of relevant national and international current events.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "06/2006",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15275",
+      "Task": "Make decisions that balance the perspectives of private citizens, public officials, and party leaders.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "06/2006",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15276",
+      "Task": "Negotiate with colleagues or members of other political parties in order to reconcile differing interests, and to create policies and agreements.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "06/2006",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15277",
+      "Task": "Prepare drafts of amendments, government policies, laws, rules, regulations, budgets, programs and procedures.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "06/2006",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15278",
+      "Task": "Read and review concerns of constituents or the general public and determine if governmental action is necessary.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "06/2006",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15279",
+      "Task": "Represent their parties in negotiations with political executives or members of other parties, and when speaking with the media.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "06/2006",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15280",
+      "Task": "Review bills in committee, and make recommendations about their future.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "06/2006",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15281",
+      "Task": "Seek federal funding for local projects and programs.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "06/2006",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15282",
+      "Task": "Serve on commissions, investigative panels, study groups, and committees in order to examine specialized areas and recommend action.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "06/2006",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15283",
+      "Task": "Vote on motions, amendments, and decisions on whether or not to report a bill out from committee to the assembly floor.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "06/2006",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15284",
+      "Task": "Write, prepare, and deliver statements for the Congressional Record.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "06/2006",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15285",
+      "Task": "Alert constituents of government actions and programs by way of newsletters, personal appearances at town meetings, phone calls, and individual meetings.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "06/2006",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15286",
+      "Task": "Attend receptions, dinners, and conferences to meet people, exchange views and information, and develop working relationships.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "06/2006",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15287",
+      "Task": "Conduct \"head counts\" to help predict the outcome of upcoming votes.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "06/2006",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15288",
+      "Task": "Determine campaign strategies for media advertising, positions on issues, and public appearances.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "06/2006",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15289",
+      "Task": "Encourage and support party candidates for political office.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "06/2006",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15290",
+      "Task": "Establish personal offices in local districts or states, and manage office staff.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "06/2006",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15291",
+      "Task": "Evaluate the structure, efficiency, activities, and performance of government agencies.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "06/2006",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15292",
+      "Task": "Organize and maintain campaign organizations and fundraisers, in order to raise money for election or re-election.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "06/2006",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15293",
+      "Task": "Oversee expense allowances, ensuring that accounts are balanced at the end of each fiscal year.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "06/2006",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15294",
+      "Task": "Promote the industries and products of their electoral districts.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "06/2006",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15295",
+      "Task": "Represent their government at local, national, and international meetings and conferences.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "06/2006",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15296",
+      "Task": "Speak to students to encourage and support the development of future political leaders.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "06/2006",
+      "Domain Source": "Analyst"
+    }
+  ],
+  "Tasks_to_DWAs": [
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15267",
+      "DWA ID": "4.A.2.a.4.I09.D03",
+      "Date": "03/2014",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15268",
+      "DWA ID": "4.A.4.c.2.I01.D03",
+      "Date": "03/2014",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15269",
+      "DWA ID": "4.A.4.a.2.I03.D14",
+      "Date": "03/2014",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15270",
+      "DWA ID": "4.A.1.a.1.I03.D06",
+      "Date": "08/2023",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15271",
+      "DWA ID": "4.A.2.b.3.I01.D08",
+      "Date": "03/2014",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15272",
+      "DWA ID": "4.A.1.a.1.I03.D06",
+      "Date": "08/2023",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15272",
+      "DWA ID": "4.A.1.a.1.I14.D02",
+      "Date": "08/2023",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15273",
+      "DWA ID": "4.A.2.b.3.I01.D08",
+      "Date": "03/2014",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15274",
+      "DWA ID": "4.A.2.b.3.I01.D08",
+      "Date": "03/2014",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15275",
+      "DWA ID": "4.A.1.a.1.I14.D05",
+      "Date": "08/2025",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15275",
+      "DWA ID": "4.A.2.a.4.I07.D12",
+      "Date": "08/2025",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15275",
+      "DWA ID": "4.A.2.b.1.I09.D01",
+      "Date": "08/2025",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15275",
+      "DWA ID": "4.A.2.b.1.I09.D06",
+      "Date": "08/2025",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15276",
+      "DWA ID": "4.A.4.a.2.I11.D06",
+      "Date": "03/2014",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15277",
+      "DWA ID": "4.A.2.b.4.I02.D01",
+      "Date": "03/2014",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15278",
+      "DWA ID": "4.A.4.a.8.I03.D05",
+      "Date": "03/2014",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15279",
+      "DWA ID": "4.A.4.a.2.I11.D09",
+      "Date": "03/2014",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15280",
+      "DWA ID": "4.A.4.b.6.I05.D07",
+      "Date": "03/2014",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15281",
+      "DWA ID": "4.A.3.b.6.I07.D04",
+      "Date": "03/2014",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15282",
+      "DWA ID": "4.A.4.a.2.I11.D09",
+      "Date": "03/2014",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15283",
+      "DWA ID": "4.A.4.b.4.I02.D01",
+      "Date": "08/2023",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15284",
+      "DWA ID": "4.A.4.a.3.I02.D03",
+      "Date": "03/2014",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15285",
+      "DWA ID": "4.A.4.a.3.I02.D03",
+      "Date": "03/2014",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15286",
+      "DWA ID": "4.A.4.a.4.I01.D04",
+      "Date": "03/2014",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15287",
+      "DWA ID": "4.A.2.a.2.I03.D03",
+      "Date": "08/2023",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15288",
+      "DWA ID": "4.A.2.b.2.I03.D03",
+      "Date": "03/2014",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15289",
+      "DWA ID": "4.A.4.b.5.I02.D05",
+      "Date": "03/2014",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15290",
+      "DWA ID": "4.A.4.b.4.I01.D13",
+      "Date": "03/2014",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15291",
+      "DWA ID": "4.A.2.a.1.I02.D01",
+      "Date": "03/2014",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15292",
+      "DWA ID": "4.A.4.b.4.I11.D06",
+      "Date": "03/2014",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15293",
+      "DWA ID": "4.A.2.b.1.I03.D04",
+      "Date": "03/2014",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15294",
+      "DWA ID": "4.A.4.a.6.I03.D12",
+      "Date": "03/2014",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15295",
+      "DWA ID": "4.A.4.a.2.I11.D09",
+      "Date": "03/2014",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Task ID": "15296",
+      "DWA ID": "4.A.4.b.5.I02.D05",
+      "Date": "03/2014",
+      "Domain Source": "Analyst"
+    }
+  ],
+  "Technology_Skills": [
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "Adobe Acrobat",
+      "Commodity Code": "43232202",
+      "Commodity Title": "Document management software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "Adobe FrameMaker",
+      "Commodity Code": "43232112",
+      "Commodity Title": "Desktop publishing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "Antenna House",
+      "Commodity Code": "43232112",
+      "Commodity Title": "Desktop publishing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "Apple iWork Keynote",
+      "Commodity Code": "43232106",
+      "Commodity Title": "Presentation software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "Apple iWork Pages",
+      "Commodity Code": "43232104",
+      "Commodity Title": "Word processing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "Apple Numbers for Mac",
+      "Commodity Code": "43232110",
+      "Commodity Title": "Spreadsheet software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "Cisco AnyConnect",
+      "Commodity Code": "43232901",
+      "Commodity Title": "Access software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "Cisco Webex",
+      "Commodity Code": "43233502",
+      "Commodity Title": "Video conferencing software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "Corel WordPerfect Office Suite",
+      "Commodity Code": "43231513",
+      "Commodity Title": "Office suite software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "GoodReader",
+      "Commodity Code": "43232104",
+      "Commodity Title": "Word processing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "iAnnotate",
+      "Commodity Code": "43232104",
+      "Commodity Title": "Word processing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "IBM Domino",
+      "Commodity Code": "43232902",
+      "Commodity Title": "Communications server software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "Legislative Automative Workflow System LAWS",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "LogMeIn GoToMeeting",
+      "Commodity Code": "43233502",
+      "Commodity Title": "Video conferencing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "Mapping software",
+      "Commodity Code": "43233506",
+      "Commodity Title": "Map creation software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "Meeting scheduling software",
+      "Commodity Code": "43232108",
+      "Commodity Title": "Calendar and scheduling software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "Microsoft Access",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "Microsoft Excel",
+      "Commodity Code": "43232110",
+      "Commodity Title": "Spreadsheet software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "Microsoft Exchange",
+      "Commodity Code": "43233501",
+      "Commodity Title": "Electronic mail software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "Microsoft Office software",
+      "Commodity Code": "43231513",
+      "Commodity Title": "Office suite software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "Microsoft Outlook",
+      "Commodity Code": "43233501",
+      "Commodity Title": "Electronic mail software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "Microsoft SharePoint",
+      "Commodity Code": "43232202",
+      "Commodity Title": "Document management software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "Microsoft SQL Server",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "Microsoft Visual Basic",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "Microsoft Word",
+      "Commodity Code": "43232104",
+      "Commodity Title": "Word processing software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "Penultimate",
+      "Commodity Code": "43232104",
+      "Commodity Title": "Word processing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "PTC Arbortext",
+      "Commodity Code": "43232112",
+      "Commodity Title": "Desktop publishing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "Rocket/Folio NXT",
+      "Commodity Code": "43232112",
+      "Commodity Title": "Desktop publishing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "Structured query language SQL",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "Web browser software",
+      "Commodity Code": "43232705",
+      "Commodity Title": "Internet browser software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "Windows Media Player",
+      "Commodity Code": "43232005",
+      "Commodity Title": "Music or sound editing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "XMetaL Author",
+      "Commodity Code": "43232104",
+      "Commodity Title": "Word processing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    }
+  ],
+  "Tools_Used": [
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "Computer laser printers",
+      "Commodity Code": "43212105",
+      "Commodity Title": "Laser printers"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "Laptop computers",
+      "Commodity Code": "43211503",
+      "Commodity Title": "Notebook computer"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "Tablet computers",
+      "Commodity Code": "43211509",
+      "Commodity Title": "Tablet computer"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Example": "Wireless desktop printers",
+      "Commodity Code": "43212105",
+      "Commodity Title": "Laser printers"
+    }
+  ],
+  "Work_Styles": [
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.1.a",
+      "Element Name": "Innovation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.1.a",
+      "Element Name": "Innovation",
+      "Scale ID": "WI",
+      "Data Value": "1.72",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.1.b",
+      "Element Name": "Achievement Orientation",
+      "Scale ID": "DR",
+      "Data Value": "10.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.1.b",
+      "Element Name": "Achievement Orientation",
+      "Scale ID": "WI",
+      "Data Value": "2.28",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.1.c",
+      "Element Name": "Intellectual Curiosity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.1.c",
+      "Element Name": "Intellectual Curiosity",
+      "Scale ID": "WI",
+      "Data Value": "2.41",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.1.d",
+      "Element Name": "Tolerance for Ambiguity",
+      "Scale ID": "DR",
+      "Data Value": "1.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.1.d",
+      "Element Name": "Tolerance for Ambiguity",
+      "Scale ID": "WI",
+      "Data Value": "2.03",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.1.e",
+      "Element Name": "Initiative",
+      "Scale ID": "DR",
+      "Data Value": "2.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.1.e",
+      "Element Name": "Initiative",
+      "Scale ID": "WI",
+      "Data Value": "2.22",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.1.f",
+      "Element Name": "Adaptability",
+      "Scale ID": "DR",
+      "Data Value": "5.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.1.f",
+      "Element Name": "Adaptability",
+      "Scale ID": "WI",
+      "Data Value": "2.38",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.1.g",
+      "Element Name": "Self-Confidence",
+      "Scale ID": "DR",
+      "Data Value": "3.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.1.g",
+      "Element Name": "Self-Confidence",
+      "Scale ID": "WI",
+      "Data Value": "2.44",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.1.h",
+      "Element Name": "Perseverance",
+      "Scale ID": "DR",
+      "Data Value": "6.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.1.h",
+      "Element Name": "Perseverance",
+      "Scale ID": "WI",
+      "Data Value": "2.34",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.1.i",
+      "Element Name": "Leadership Orientation",
+      "Scale ID": "DR",
+      "Data Value": "4.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.1.i",
+      "Element Name": "Leadership Orientation",
+      "Scale ID": "WI",
+      "Data Value": "3.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.2.a",
+      "Element Name": "Humility",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.2.a",
+      "Element Name": "Humility",
+      "Scale ID": "WI",
+      "Data Value": "-0.10",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.2.b",
+      "Element Name": "Sincerity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.2.b",
+      "Element Name": "Sincerity",
+      "Scale ID": "WI",
+      "Data Value": "1.07",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.2.c",
+      "Element Name": "Empathy",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.2.c",
+      "Element Name": "Empathy",
+      "Scale ID": "WI",
+      "Data Value": "1.77",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.2.d",
+      "Element Name": "Cooperation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.2.d",
+      "Element Name": "Cooperation",
+      "Scale ID": "WI",
+      "Data Value": "2.18",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.2.e",
+      "Element Name": "Optimism",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.2.e",
+      "Element Name": "Optimism",
+      "Scale ID": "WI",
+      "Data Value": "1.42",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.2.f",
+      "Element Name": "Social Orientation",
+      "Scale ID": "DR",
+      "Data Value": "9.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.2.f",
+      "Element Name": "Social Orientation",
+      "Scale ID": "WI",
+      "Data Value": "2.54",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.3.a",
+      "Element Name": "Cautiousness",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.3.a",
+      "Element Name": "Cautiousness",
+      "Scale ID": "WI",
+      "Data Value": "1.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.3.b",
+      "Element Name": "Attention to Detail",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.3.b",
+      "Element Name": "Attention to Detail",
+      "Scale ID": "WI",
+      "Data Value": "1.47",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.3.c",
+      "Element Name": "Dependability",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.3.c",
+      "Element Name": "Dependability",
+      "Scale ID": "WI",
+      "Data Value": "2.65",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.3.d",
+      "Element Name": "Integrity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.3.d",
+      "Element Name": "Integrity",
+      "Scale ID": "WI",
+      "Data Value": "2.93",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.4.a",
+      "Element Name": "Stress Tolerance",
+      "Scale ID": "DR",
+      "Data Value": "7.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.4.a",
+      "Element Name": "Stress Tolerance",
+      "Scale ID": "WI",
+      "Data Value": "2.43",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.4.b",
+      "Element Name": "Self-Control",
+      "Scale ID": "DR",
+      "Data Value": "8.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.D.4.b",
+      "Element Name": "Self-Control",
+      "Scale ID": "WI",
+      "Data Value": "2.30",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    }
+  ],
+  "Work_Values": [
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.B.2.a",
+      "Element Name": "Achievement",
+      "Scale ID": "EX",
+      "Data Value": "5.33",
+      "Date": "06/2008",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.B.2.b",
+      "Element Name": "Working Conditions",
+      "Scale ID": "EX",
+      "Data Value": "4.33",
+      "Date": "06/2008",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.B.2.c",
+      "Element Name": "Recognition",
+      "Scale ID": "EX",
+      "Data Value": "5.00",
+      "Date": "06/2008",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.B.2.d",
+      "Element Name": "Relationships",
+      "Scale ID": "EX",
+      "Data Value": "5.67",
+      "Date": "06/2008",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.B.2.e",
+      "Element Name": "Support",
+      "Scale ID": "EX",
+      "Data Value": "4.00",
+      "Date": "06/2008",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.B.2.f",
+      "Element Name": "Independence",
+      "Scale ID": "EX",
+      "Data Value": "5.00",
+      "Date": "06/2008",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.B.2.g",
+      "Element Name": "First Work Value High-Point",
+      "Scale ID": "VH",
+      "Data Value": "4.00",
+      "Date": "06/2008",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.B.2.h",
+      "Element Name": "Second Work Value High-Point",
+      "Scale ID": "VH",
+      "Data Value": "1.00",
+      "Date": "06/2008",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "11-1031.00",
+      "Element ID": "1.B.2.i",
+      "Element Name": "Third Work Value High-Point",
+      "Scale ID": "VH",
+      "Data Value": "3.00",
+      "Date": "06/2008",
+      "Domain Source": "Analyst"
+    }
+  ]
+}

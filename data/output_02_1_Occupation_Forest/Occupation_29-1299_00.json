@@ -1,0 +1,447 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "29-1299.00",
+    "Title": "Healthcare Diagnosing or Treating Practitioners, All Other",
+    "Description": "All healthcare diagnosing or treating practitioners not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Acupressurist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Acupuncturist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Aurist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Cardiologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Cardiovascular Disease Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Clinical Fellow",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Colon Therapist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Corrective and Manual Arts Therapist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Corrective Therapist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "County Health Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Diagnostician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Doctor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Doctor of Medicine",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Doctor of Naprapathic Medicine",
+      "Short Title": null,
+      "Source(s)": "03"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Doctor of Naprapathy",
+      "Short Title": null,
+      "Source(s)": "03"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Doctor of Osteopathy",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Drugless Doctor",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Drugless Physician",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Electrotherapist",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Emergency Medicine Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Flight Surgeon",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Gastroenterologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Health Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Health Therapist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Heart Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Heliotherapist",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Hematologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Herb Counselor",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Herb Doctor",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Herbalist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Herbologist",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Holistic Health Practitioner",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Homeopathic Doctor",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Hospice Fellow",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Hospital Fellow",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Hypnotherapist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Immunologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Intern",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Kinesiologist",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Lactation Consultant",
+      "Short Title": null,
+      "Source(s)": "03"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Laryngologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Magnetic Doctor",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Magnetic Healer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Manual Arts Therapist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Medical Doctor (MD)",
+      "Short Title": "MD",
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Medical Examiner",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Medical Resident",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Medical Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Medicine Man",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Medicine Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Naprapath",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Naturopath",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Naturopathic Doctor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Naturopathic Physician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Neonatologist",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Nephrologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Occupational Medicine Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Oculist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Orthopedist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Osteopath",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Osteopathic Resident",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Otolaryngologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Otorhinolaryngologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Physiatrist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Proctologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Public Health Doctor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Pulmonary Disease Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Reflexologist",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Rehabilitation Program Coordinator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Resident",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Resident Intern",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Sanipractic Physician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-1299.00",
+      "Alternate Title": "Tuberculosis Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    }
+  ]
+}

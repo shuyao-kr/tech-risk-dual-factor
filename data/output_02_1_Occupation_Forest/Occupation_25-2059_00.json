@@ -1,0 +1,39 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "25-2059.00",
+    "Title": "Special Education Teachers, All Other",
+    "Description": "All special education teachers not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "25-2059.00",
+      "Alternate Title": "Autism Tutor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "25-2059.00",
+      "Alternate Title": "Special Education Preschool Teacher",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "25-2059.00",
+      "Alternate Title": "Special Education Teacher",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "25-2059.00",
+      "Alternate Title": "Special Education Teacher for Adults with Disabilities",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "25-2059.00",
+      "Alternate Title": "Teacher of the Visually Impaired",
+      "Short Title": null,
+      "Source(s)": "10"
+    }
+  ]
+}

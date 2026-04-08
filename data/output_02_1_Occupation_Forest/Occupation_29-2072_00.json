@@ -1,0 +1,2332 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "29-2072.00",
+    "Title": "Medical Records Specialists",
+    "Description": "Compile, process, and maintain medical records of hospital and clinic patients in a manner consistent with medical, administrative, ethical, legal, and regulatory requirements of the healthcare system. Classify medical and healthcare concepts, including diagnosis, procedures, medical services, and equipment, into the healthcare industry's numerical coding system. Includes medical coders."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Certified Coding Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Certified Medical Coder",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Certified Professional Coder (CPC)",
+      "Short Title": "CPC",
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Clinical Documentation Specialist",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Clinical Office Technician (Clinical Office Tech)",
+      "Short Title": "Clinical Office Tech",
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Coder",
+      "Short Title": null,
+      "Source(s)": "02"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Coding Consultant",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Coding Specialist",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Disability Rater",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Electronic Health Records Specialist (EHR Specialist)",
+      "Short Title": "EHR Specialist",
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Fee Coder",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Health Informatics Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Health Information Clerk",
+      "Short Title": null,
+      "Source(s)": "02"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Health Information Coder",
+      "Short Title": null,
+      "Source(s)": "04,08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Health Information Management Hospital Coder (HIM Hospital Coder)",
+      "Short Title": "HIM Hospital Coder",
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Health Information Management Inpatient Coding Auditor (HIM Inpatient Coding Auditor)",
+      "Short Title": "HIM Inpatient Coding Auditor",
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Health Information Management Technician (HIM Tech)",
+      "Short Title": "HIM Tech",
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Health Information Specialist",
+      "Short Title": null,
+      "Source(s)": "02"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Health Information Systems Technician (Health Information Systems Tech)",
+      "Short Title": "Health Information Systems Tech",
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Health Information Technician (Health Information Tech)",
+      "Short Title": "Health Information Tech",
+      "Source(s)": "02"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Health Record Technician (Health Record Tech)",
+      "Short Title": "Health Record Tech",
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Health Records Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Health Services Information Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Inpatient Coder",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Insurance Coder",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Medical Administrative Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Medical Administrative Technician (Medical Administrative Tech)",
+      "Short Title": "Medical Administrative Tech",
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Medical Bill Coder",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Medical Biller",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Medical Biller Coder",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Medical Billing Coder",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Medical Billing Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Medical Claims Processor",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Medical Coder",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Medical Coding Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Medical Coding Technician (Medical Coding Tech)",
+      "Short Title": "Medical Coding Tech",
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Medical Front Office Specialist",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Medical Insurance Coder",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Medical Insurance Coding Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Medical Office Coordinator",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Medical Office Specialist",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Medical Office Technician (Medical Office Tech)",
+      "Short Title": "Medical Office Tech",
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Medical Record Assistant",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Medical Record Coder",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Medical Record Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Medical Records Assistant",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Medical Records Clerk",
+      "Short Title": null,
+      "Source(s)": "02"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Medical Records Coordinator",
+      "Short Title": null,
+      "Source(s)": "02"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Medical Records Custodian",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Medical Records Specialist",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Medical Records Technician (Medical Records Tech)",
+      "Short Title": "Medical Records Tech",
+      "Source(s)": "02"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Medical Reimbursement Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Medical Scribe",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Outpatient Coder",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Patient Administration Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Registered Health Information Technician (RHIT)",
+      "Short Title": "RHIT",
+      "Source(s)": "02"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "Release of Information Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Alternate Title": "ROI Medical Records Specialist (Release of Information Medical Records Specialist)",
+      "Short Title": "ROI Medical Records Specialist",
+      "Source(s)": "10"
+    }
+  ],
+  "Interests": [
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.B.1.a",
+      "Element Name": "Realistic",
+      "Scale ID": "OI",
+      "Data Value": "2.86",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.B.1.b",
+      "Element Name": "Investigative",
+      "Scale ID": "OI",
+      "Data Value": "4.33",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.B.1.c",
+      "Element Name": "Artistic",
+      "Scale ID": "OI",
+      "Data Value": "1.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.B.1.d",
+      "Element Name": "Social",
+      "Scale ID": "OI",
+      "Data Value": "3.41",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.B.1.e",
+      "Element Name": "Enterprising",
+      "Scale ID": "OI",
+      "Data Value": "1.88",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.B.1.f",
+      "Element Name": "Conventional",
+      "Scale ID": "OI",
+      "Data Value": "6.95",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.B.1.g",
+      "Element Name": "First Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "6.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.B.1.h",
+      "Element Name": "Second Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "2.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.B.1.i",
+      "Element Name": "Third Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "0.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    }
+  ],
+  "Job_Zones": [
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Job Zone": "3",
+      "Date": "11/2021",
+      "Domain Source": "Analyst - Preliminary"
+    }
+  ],
+  "Related_Occupations": [
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Related O*NET-SOC Code": "31-9094.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "1"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Related O*NET-SOC Code": "29-9021.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "2"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Related O*NET-SOC Code": "43-6013.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "3"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Related O*NET-SOC Code": "31-9092.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "4"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Related O*NET-SOC Code": "43-4071.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "5"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Related O*NET-SOC Code": "29-2099.08",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "6"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Related O*NET-SOC Code": "15-1299.03",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "7"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Related O*NET-SOC Code": "15-1211.01",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "8"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Related O*NET-SOC Code": "43-9111.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "9"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Related O*NET-SOC Code": "29-2052.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Related O*NET-SOC Code": "29-1071.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "11"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Related O*NET-SOC Code": "29-1214.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "12"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Related O*NET-SOC Code": "13-1111.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "13"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Related O*NET-SOC Code": "29-1215.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "14"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Related O*NET-SOC Code": "29-1171.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "15"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Related O*NET-SOC Code": "29-1141.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "16"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Related O*NET-SOC Code": "43-9061.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "17"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Related O*NET-SOC Code": "31-9097.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "18"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Related O*NET-SOC Code": "29-2031.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "19"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Related O*NET-SOC Code": "29-1141.04",
+      "Relatedness Tier": "Supplemental",
+      "Index": "20"
+    }
+  ],
+  "Sample_of_Reported_Titles": [
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Reported Job Title": "Coder",
+      "Shown in My Next Move": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Reported Job Title": "Health Information Clerk",
+      "Shown in My Next Move": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Reported Job Title": "Health Information Specialist",
+      "Shown in My Next Move": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Reported Job Title": "Health Information Technician (Health Information Tech)",
+      "Shown in My Next Move": "Y"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Reported Job Title": "Medical Records Clerk",
+      "Shown in My Next Move": "Y"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Reported Job Title": "Medical Records Coordinator",
+      "Shown in My Next Move": "Y"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Reported Job Title": "Medical Records Technician (Medical Records Tech)",
+      "Shown in My Next Move": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Reported Job Title": "Registered Health Information Technician (RHIT)",
+      "Shown in My Next Move": "Y"
+    }
+  ],
+  "Task_Statements": [
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22877",
+      "Task": "Assign the patient to diagnosis-related groups (DRGs), using appropriate computer software.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22878",
+      "Task": "Compile and maintain patients' medical records to document condition and treatment and to provide data for research or cost control and care improvement efforts.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22879",
+      "Task": "Consult classification manuals to locate information about disease processes.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22880",
+      "Task": "Enter data, such as demographic characteristics, history and extent of disease, diagnostic procedures, or treatment into computer.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22881",
+      "Task": "Identify, compile, abstract, and code patient data, using standard classification systems.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22882",
+      "Task": "Maintain or operate a variety of health record indexes or storage and retrieval systems to collect, classify, store, or analyze information.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22883",
+      "Task": "Post medical insurance billings.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22884",
+      "Task": "Process and prepare business or government forms.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22885",
+      "Task": "Process patient admission or discharge documents.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22886",
+      "Task": "Protect the security of medical records to ensure that confidentiality is maintained.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22887",
+      "Task": "Release information to persons or agencies according to regulations.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22888",
+      "Task": "Resolve or clarify codes or diagnoses with conflicting, missing, or unclear information by consulting with doctors or others or by participating in the coding team's regular meetings.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22889",
+      "Task": "Retrieve patient medical records for physicians, technicians, or other medical personnel.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22890",
+      "Task": "Review records for completeness, accuracy, and compliance with regulations.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22891",
+      "Task": "Scan patients' health records into electronic formats.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22892",
+      "Task": "Schedule medical appointments for patients.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22893",
+      "Task": "Transcribe medical reports.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    }
+  ],
+  "Tasks_to_DWAs": [
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22877",
+      "DWA ID": "4.A.4.c.1.I01.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22878",
+      "DWA ID": "4.A.3.b.6.I11.D04",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22879",
+      "DWA ID": "4.A.2.b.3.I01.D12",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22880",
+      "DWA ID": "4.A.3.b.1.I06.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22881",
+      "DWA ID": "4.A.1.a.1.I12.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22881",
+      "DWA ID": "4.A.3.b.1.I06.D08",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22882",
+      "DWA ID": "4.A.3.b.6.I11.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22883",
+      "DWA ID": "4.A.4.c.1.I03.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22884",
+      "DWA ID": "4.A.3.b.6.I06.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22884",
+      "DWA ID": "4.A.4.c.1.I01.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22885",
+      "DWA ID": "4.A.4.c.1.I01.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22886",
+      "DWA ID": "4.A.3.a.1.I11.D07",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22887",
+      "DWA ID": "4.A.4.c.1.I01.D06",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22888",
+      "DWA ID": "4.A.4.a.2.I04.D04",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22889",
+      "DWA ID": "4.A.4.c.1.I01.D06",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22890",
+      "DWA ID": "4.A.1.a.2.I11.D11",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22891",
+      "DWA ID": "4.A.4.c.1.I01.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22891",
+      "DWA ID": "4.A.4.c.1.I01.D06",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22892",
+      "DWA ID": "4.A.2.b.5.I03.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22892",
+      "DWA ID": "4.A.2.b.5.I03.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Task ID": "22893",
+      "DWA ID": "4.A.4.c.1.I01.D06",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    }
+  ],
+  "Technology_Skills": [
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "3M Encoder",
+      "Commodity Code": "43232301",
+      "Commodity Title": "Categorization or classification software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Allscripts EHR",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Amazing Charts",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "American Medical Association CodeManager",
+      "Commodity Code": "43232301",
+      "Commodity Title": "Categorization or classification software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Azalea Health Azalea EHR",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Billing software",
+      "Commodity Code": "43231607",
+      "Commodity Title": "Billing and invoicing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Coding database software",
+      "Commodity Code": "43232309",
+      "Commodity Title": "Information retrieval or search software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "ComChart EMR",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Computerized indexing systems",
+      "Commodity Code": "43232301",
+      "Commodity Title": "Categorization or classification software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Corel WordPerfect Office Suite",
+      "Commodity Code": "43231513",
+      "Commodity Title": "Office suite software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Cyber Records MediChart Express",
+      "Commodity Code": "43233413",
+      "Commodity Title": "Voice recognition software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Digital Imaging Communications in Medicine DICOM medical imaging software",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "DRG grouping software",
+      "Commodity Code": "43232301",
+      "Commodity Title": "Categorization or classification software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "e-MDs topsChart",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "eClinicalWorks EHR software",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "EHS CareRevolution",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Eko",
+      "Commodity Code": "43232702",
+      "Commodity Title": "Desktop communications software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Electronic medical record EMR software",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Electronic medical record EMR systems",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Email software",
+      "Commodity Code": "43233501",
+      "Commodity Title": "Electronic mail software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "eMDs Practice Partner",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Encoded archival system EAD",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Encoder software",
+      "Commodity Code": "43233205",
+      "Commodity Title": "Transaction security and virus protection software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "EndoSoft",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Entity Management Software",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Epic Systems",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Fox Meadows Accent Data Manager",
+      "Commodity Code": "43232202",
+      "Commodity Title": "Document management software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Fox Meadows ChartingPlus",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Fox Meadows EncounterManager",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "GE Healthcare Logician",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Graphics software",
+      "Commodity Code": "43232102",
+      "Commodity Title": "Graphics or photo imaging software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Greenway Medical Technologies PrimeChart",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Health Care Data HealthProbe",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Healthcare common procedure coding system HCPCS",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Henry Schein Dentrix",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "HMS",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Holt Systems eMedRec",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Hyland Software OnBase",
+      "Commodity Code": "43232202",
+      "Commodity Title": "Document management software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "IBM Cognos Impromptu",
+      "Commodity Code": "43232314",
+      "Commodity Title": "Business intelligence and data analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "IBM InfoSphere DataStage",
+      "Commodity Code": "43232403",
+      "Commodity Title": "Enterprise application integration software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "IBM Lotus 1-2-3",
+      "Commodity Code": "43232110",
+      "Commodity Title": "Spreadsheet software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "IBM SPSS Statistics",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "IDX Systems IDXtend",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "IDX Systems Patient Chart Tracking",
+      "Commodity Code": "43232202",
+      "Commodity Title": "Document management software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Information Resource Products Clinical Coding Expert",
+      "Commodity Code": "43231511",
+      "Commodity Title": "Expert system software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Laserfiche software",
+      "Commodity Code": "43232202",
+      "Commodity Title": "Document management software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "LeonardoMD Renaissance",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "MD Synergy Medical Appointment Scheduling",
+      "Commodity Code": "43232108",
+      "Commodity Title": "Calendar and scheduling software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Mediasoft mediOFFICE",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Medical condition coding software",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Medical procedure coding software",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "MedicWare EMR",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "MEDITECH software",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "MedStar Systems DrWorks",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Microsoft Access",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Microsoft Dynamics",
+      "Commodity Code": "43231602",
+      "Commodity Title": "Enterprise resource planning ERP software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Microsoft Excel",
+      "Commodity Code": "43232110",
+      "Commodity Title": "Spreadsheet software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Microsoft Exchange",
+      "Commodity Code": "43233501",
+      "Commodity Title": "Electronic mail software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Microsoft Office software",
+      "Commodity Code": "43231513",
+      "Commodity Title": "Office suite software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Microsoft Outlook",
+      "Commodity Code": "43233501",
+      "Commodity Title": "Electronic mail software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Microsoft PowerPoint",
+      "Commodity Code": "43232106",
+      "Commodity Title": "Presentation software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Microsoft Project",
+      "Commodity Code": "43231507",
+      "Commodity Title": "Project management software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Microsoft SharePoint",
+      "Commodity Code": "43232202",
+      "Commodity Title": "Document management software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Microsoft SQL Server",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Microsoft SQL Server Reporting Services SSRS",
+      "Commodity Code": "43232305",
+      "Commodity Title": "Data base reporting software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Microsoft Visio",
+      "Commodity Code": "43231518",
+      "Commodity Title": "Process mapping and design software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Microsoft Visual Basic",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Microsoft Visual Basic Scripting Edition VBScript",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Microsoft Windows",
+      "Commodity Code": "43233004",
+      "Commodity Title": "Operating system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Microsoft Word",
+      "Commodity Code": "43232104",
+      "Commodity Title": "Word processing software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "MicroStrategy",
+      "Commodity Code": "43232314",
+      "Commodity Title": "Business intelligence and data analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Minitab",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "NCG Medical Systems d-Chart",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "NDCMedisoft",
+      "Commodity Code": "43231601",
+      "Commodity Title": "Accounting software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "NextGen Healthcare Information Systems EMR",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "PCC EHR",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "PCC Pediatric Partner",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "PowerMed",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Practice Partner Patient Records",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Presentation software",
+      "Commodity Code": "43232106",
+      "Commodity Title": "Presentation software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Purkinje Dossier",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Qlik Tech QlikView",
+      "Commodity Code": "43232314",
+      "Commodity Title": "Business intelligence and data analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "QMSoftware Receivables Management",
+      "Commodity Code": "43231601",
+      "Commodity Title": "Accounting software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Quest Erwin Data Modeler",
+      "Commodity Code": "43232310",
+      "Commodity Title": "Metadata management software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "R",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "SAP Business Objects",
+      "Commodity Code": "43231602",
+      "Commodity Title": "Enterprise resource planning ERP software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "SAP Crystal Reports",
+      "Commodity Code": "43232305",
+      "Commodity Title": "Data base reporting software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "SAS",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "ScanSoft Naturally Speaking",
+      "Commodity Code": "43233413",
+      "Commodity Title": "Voice recognition software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Scantron imaging software",
+      "Commodity Code": "43232111",
+      "Commodity Title": "Optical character reader OCR or scanning software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Scheduling software",
+      "Commodity Code": "43232108",
+      "Commodity Title": "Calendar and scheduling software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Siemens Soarian Financials",
+      "Commodity Code": "43231601",
+      "Commodity Title": "Accounting software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Siemens Soarian Scheduling",
+      "Commodity Code": "43232108",
+      "Commodity Title": "Calendar and scheduling software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "SOAPware EMR",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "SoftMed ChartLocater",
+      "Commodity Code": "43232202",
+      "Commodity Title": "Document management software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "SoftMed ChartRelease",
+      "Commodity Code": "43232305",
+      "Commodity Title": "Data base reporting software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "SoftMed ChartReserve",
+      "Commodity Code": "43232202",
+      "Commodity Title": "Document management software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Speech recognition software",
+      "Commodity Code": "43233413",
+      "Commodity Title": "Voice recognition software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "STAT! Systems QD Clinical",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "StataCorp Stata",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Structured query language SQL",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "SynaMed EMR",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Tableau",
+      "Commodity Code": "43232314",
+      "Commodity Title": "Business intelligence and data analysis software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Teradata Database",
+      "Commodity Code": "43232304",
+      "Commodity Title": "Data base management system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "VantageMed ChartKeeper",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Virtual private networking VPN software",
+      "Commodity Code": "43233204",
+      "Commodity Title": "Network security and virtual private network VPN equipment software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Visionary Medical Systems Visionary OFFICE PM",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Voice dictation software",
+      "Commodity Code": "43233413",
+      "Commodity Title": "Voice recognition software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Web browser software",
+      "Commodity Code": "43232705",
+      "Commodity Title": "Internet browser software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Welford Chart Notes",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Word processing software",
+      "Commodity Code": "43232104",
+      "Commodity Title": "Word processing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    }
+  ],
+  "Tools_Used": [
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "10-key calculators",
+      "Commodity Code": "44101809",
+      "Commodity Title": "Desktop calculator"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Barcode attachment equipment",
+      "Commodity Code": "42142302",
+      "Commodity Title": "Medical paper charting systems"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Barcode scanners",
+      "Commodity Code": "43211701",
+      "Commodity Title": "Bar code reader equipment"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Credit card processing machines",
+      "Commodity Code": "43211702",
+      "Commodity Title": "Magnetic stripe readers and encoders"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Desktop computers",
+      "Commodity Code": "43211507",
+      "Commodity Title": "Desktop computer"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Dictaphones",
+      "Commodity Code": "44102605",
+      "Commodity Title": "Dictation machines"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Encoders",
+      "Commodity Code": "43211608",
+      "Commodity Title": "Encoder decoder equipment"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Flat-top scanners",
+      "Commodity Code": "43211711",
+      "Commodity Title": "Scanners"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Label printers",
+      "Commodity Code": "43212113",
+      "Commodity Title": "Compact disc CD or labeling printers"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Laser facsimile machines",
+      "Commodity Code": "44101508",
+      "Commodity Title": "Laser fax machine"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Laser printers",
+      "Commodity Code": "43212105",
+      "Commodity Title": "Laser printers"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Light pens",
+      "Commodity Code": "43211707",
+      "Commodity Title": "Light stylus"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Microfiche viewing machines",
+      "Commodity Code": "45112003",
+      "Commodity Title": "Microfiche or microfilm viewer components or accessories"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Microfilm viewing machines",
+      "Commodity Code": "45112003",
+      "Commodity Title": "Microfiche or microfilm viewer components or accessories"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Multi-line telephone systems",
+      "Commodity Code": "43191507",
+      "Commodity Title": "Special purpose telephones"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Notebook computers",
+      "Commodity Code": "43211503",
+      "Commodity Title": "Notebook computer"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Optical readers and writers",
+      "Commodity Code": "43211717",
+      "Commodity Title": "Optical character recognition systems"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Paper shredders",
+      "Commodity Code": "44101603",
+      "Commodity Title": "Paper shredding machines or accessories"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Personal computers",
+      "Commodity Code": "43211508",
+      "Commodity Title": "Personal computer"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Postal scales",
+      "Commodity Code": "41111510",
+      "Commodity Title": "Postal scales"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Scanners",
+      "Commodity Code": "43211711",
+      "Commodity Title": "Scanners"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Switchboards",
+      "Commodity Code": "43221504",
+      "Commodity Title": "Premise branch exchange PBX systems"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Tablet computers",
+      "Commodity Code": "43211509",
+      "Commodity Title": "Tablet computer"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Example": "Touch screen monitors",
+      "Commodity Code": "43211903",
+      "Commodity Title": "Touch screen monitors"
+    }
+  ],
+  "Work_Styles": [
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.1.a",
+      "Element Name": "Innovation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.1.a",
+      "Element Name": "Innovation",
+      "Scale ID": "WI",
+      "Data Value": "-0.45",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.1.b",
+      "Element Name": "Achievement Orientation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.1.b",
+      "Element Name": "Achievement Orientation",
+      "Scale ID": "WI",
+      "Data Value": "1.07",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.1.c",
+      "Element Name": "Intellectual Curiosity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.1.c",
+      "Element Name": "Intellectual Curiosity",
+      "Scale ID": "WI",
+      "Data Value": "0.79",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.1.d",
+      "Element Name": "Tolerance for Ambiguity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.1.d",
+      "Element Name": "Tolerance for Ambiguity",
+      "Scale ID": "WI",
+      "Data Value": "0.08",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.1.e",
+      "Element Name": "Initiative",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.1.e",
+      "Element Name": "Initiative",
+      "Scale ID": "WI",
+      "Data Value": "0.59",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.1.f",
+      "Element Name": "Adaptability",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.1.f",
+      "Element Name": "Adaptability",
+      "Scale ID": "WI",
+      "Data Value": "0.99",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.1.g",
+      "Element Name": "Self-Confidence",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.1.g",
+      "Element Name": "Self-Confidence",
+      "Scale ID": "WI",
+      "Data Value": "0.34",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.1.h",
+      "Element Name": "Perseverance",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.1.h",
+      "Element Name": "Perseverance",
+      "Scale ID": "WI",
+      "Data Value": "0.93",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.1.i",
+      "Element Name": "Leadership Orientation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.1.i",
+      "Element Name": "Leadership Orientation",
+      "Scale ID": "WI",
+      "Data Value": "-0.54",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.2.a",
+      "Element Name": "Humility",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.2.a",
+      "Element Name": "Humility",
+      "Scale ID": "WI",
+      "Data Value": "0.64",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.2.b",
+      "Element Name": "Sincerity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.2.b",
+      "Element Name": "Sincerity",
+      "Scale ID": "WI",
+      "Data Value": "0.84",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.2.c",
+      "Element Name": "Empathy",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.2.c",
+      "Element Name": "Empathy",
+      "Scale ID": "WI",
+      "Data Value": "0.32",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.2.d",
+      "Element Name": "Cooperation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.2.d",
+      "Element Name": "Cooperation",
+      "Scale ID": "WI",
+      "Data Value": "1.63",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.2.e",
+      "Element Name": "Optimism",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.2.e",
+      "Element Name": "Optimism",
+      "Scale ID": "WI",
+      "Data Value": "0.22",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.2.f",
+      "Element Name": "Social Orientation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.2.f",
+      "Element Name": "Social Orientation",
+      "Scale ID": "WI",
+      "Data Value": "0.18",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.3.a",
+      "Element Name": "Cautiousness",
+      "Scale ID": "DR",
+      "Data Value": "1.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.3.a",
+      "Element Name": "Cautiousness",
+      "Scale ID": "WI",
+      "Data Value": "2.17",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.3.b",
+      "Element Name": "Attention to Detail",
+      "Scale ID": "DR",
+      "Data Value": "3.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.3.b",
+      "Element Name": "Attention to Detail",
+      "Scale ID": "WI",
+      "Data Value": "3.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.3.c",
+      "Element Name": "Dependability",
+      "Scale ID": "DR",
+      "Data Value": "4.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.3.c",
+      "Element Name": "Dependability",
+      "Scale ID": "WI",
+      "Data Value": "2.65",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.3.d",
+      "Element Name": "Integrity",
+      "Scale ID": "DR",
+      "Data Value": "2.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.3.d",
+      "Element Name": "Integrity",
+      "Scale ID": "WI",
+      "Data Value": "2.32",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.4.a",
+      "Element Name": "Stress Tolerance",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.4.a",
+      "Element Name": "Stress Tolerance",
+      "Scale ID": "WI",
+      "Data Value": "1.16",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.4.b",
+      "Element Name": "Self-Control",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-2072.00",
+      "Element ID": "1.D.4.b",
+      "Element Name": "Self-Control",
+      "Scale ID": "WI",
+      "Data Value": "1.08",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    }
+  ]
+}

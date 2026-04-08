@@ -1,0 +1,99 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "55-3016.00",
+    "Title": "Infantry",
+    "Description": "Operate weapons and equipment in ground combat operations. Duties include operating and maintaining weapons, such as rifles, machine guns, mortars, and hand grenades; locating, constructing, and camouflaging infantry positions and equipment; evaluating terrain and recording topographical information; operating and maintaining field communications equipment; assessing need for and directing supporting fire; placing explosives and performing minesweeping activities on land; and participating in basic reconnaissance operations."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "55-3016.00",
+      "Alternate Title": "Combat Rifle Crewmember",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "55-3016.00",
+      "Alternate Title": "Expeditionary Force - Combat Skills",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3016.00",
+      "Alternate Title": "Fighting Vehicle Infantryman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3016.00",
+      "Alternate Title": "GWOT IA/ILO Multi-National Force, Not Deployed",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3016.00",
+      "Alternate Title": "GWOT Support Assignment-Basic Combat Unit Member",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3016.00",
+      "Alternate Title": "Heavy Antiarmor Weapons Infantryman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3016.00",
+      "Alternate Title": "Indirect Fire Infantryman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3016.00",
+      "Alternate Title": "Individual GWOT IA/ILO Multi-National Force",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3016.00",
+      "Alternate Title": "Infantry Assaultman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3016.00",
+      "Alternate Title": "Infantryman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3016.00",
+      "Alternate Title": "Machine Gunner",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3016.00",
+      "Alternate Title": "Mortarman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3016.00",
+      "Alternate Title": "Rifleman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3016.00",
+      "Alternate Title": "Scout Sniper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3016.00",
+      "Alternate Title": "Scout-Sniper",
+      "Short Title": null,
+      "Source(s)": "04"
+    }
+  ]
+}

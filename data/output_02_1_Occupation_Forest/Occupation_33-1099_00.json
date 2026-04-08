@@ -1,0 +1,111 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "33-1099.00",
+    "Title": "First-Line Supervisors of Protective Service Workers, All Other",
+    "Description": "All protective service supervisors not listed separately above."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "33-1099.00",
+      "Alternate Title": "Animal Control Supervisor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "33-1099.00",
+      "Alternate Title": "Animal Cruelty Investigation Supervisor",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "33-1099.00",
+      "Alternate Title": "Captain of Guards",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "33-1099.00",
+      "Alternate Title": "Dog License Officer Supervisor",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "33-1099.00",
+      "Alternate Title": "Guard Chief",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "33-1099.00",
+      "Alternate Title": "Guard Supervisor",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "33-1099.00",
+      "Alternate Title": "Head of Loss Prevention",
+      "Short Title": null,
+      "Source(s)": "01"
+    },
+    {
+      "O*NET-SOC Code": "33-1099.00",
+      "Alternate Title": "Internal Security Manager",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "33-1099.00",
+      "Alternate Title": "Loss Prevention Officer",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "33-1099.00",
+      "Alternate Title": "Museum Security Chief",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "33-1099.00",
+      "Alternate Title": "Plant Protection Supervisor",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "33-1099.00",
+      "Alternate Title": "Security Director",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "33-1099.00",
+      "Alternate Title": "Security Guard Supervisor",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "33-1099.00",
+      "Alternate Title": "Security Manager",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "33-1099.00",
+      "Alternate Title": "Store Loss Prevention Manager",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "33-1099.00",
+      "Alternate Title": "Transportation Security Administration (TSA) Screener Supervisor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "33-1099.00",
+      "Alternate Title": "Transportation Security Administration Screener Supervisor",
+      "Short Title": null,
+      "Source(s)": "04"
+    }
+  ]
+}

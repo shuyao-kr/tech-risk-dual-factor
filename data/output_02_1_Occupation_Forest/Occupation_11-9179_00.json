@@ -1,0 +1,15 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "11-9179.00",
+    "Title": "Personal Service Managers, All Other",
+    "Description": "All personal service managers not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "11-9179.00",
+      "Alternate Title": "Travel Agency Manager",
+      "Short Title": null,
+      "Source(s)": "04"
+    }
+  ]
+}

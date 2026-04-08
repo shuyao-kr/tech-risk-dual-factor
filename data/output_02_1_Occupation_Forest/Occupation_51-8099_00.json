@@ -1,0 +1,183 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "51-8099.00",
+    "Title": "Plant and System Operators, All Other",
+    "Description": "All plant and system operators not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "51-8099.00",
+      "Alternate Title": "Asphalt Plant Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-8099.00",
+      "Alternate Title": "Batch and Furnace Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-8099.00",
+      "Alternate Title": "Batch Plant Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-8099.00",
+      "Alternate Title": "Batcher Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-8099.00",
+      "Alternate Title": "Bulk Plant Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-8099.00",
+      "Alternate Title": "Cement Boat and Barge Loader",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "51-8099.00",
+      "Alternate Title": "Charge Machine Operator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "51-8099.00",
+      "Alternate Title": "Chief Lock Tender Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-8099.00",
+      "Alternate Title": "Coal Pipeline Operator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "51-8099.00",
+      "Alternate Title": "Concrete Batch Plant Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-8099.00",
+      "Alternate Title": "Control Board Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-8099.00",
+      "Alternate Title": "Fire Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-8099.00",
+      "Alternate Title": "Forming Process Worker",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "51-8099.00",
+      "Alternate Title": "Garbage Stoker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-8099.00",
+      "Alternate Title": "High Pressure Firer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-8099.00",
+      "Alternate Title": "Incinerator Attendant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-8099.00",
+      "Alternate Title": "Incinerator Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-8099.00",
+      "Alternate Title": "Irrigation System Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-8099.00",
+      "Alternate Title": "Lime Filter Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-8099.00",
+      "Alternate Title": "Lock Tender",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "51-8099.00",
+      "Alternate Title": "Panelboard Operator",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "51-8099.00",
+      "Alternate Title": "Pressure Controller",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-8099.00",
+      "Alternate Title": "Recovery Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-8099.00",
+      "Alternate Title": "Rolley",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "51-8099.00",
+      "Alternate Title": "Rolling Attendant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-8099.00",
+      "Alternate Title": "Sand Plant Attendant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-8099.00",
+      "Alternate Title": "Ventilation Equipment Tender",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "51-8099.00",
+      "Alternate Title": "Wastewater Treatment Plant Attendant",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "51-8099.00",
+      "Alternate Title": "Watershed Tender",
+      "Short Title": null,
+      "Source(s)": "08"
+    }
+  ]
+}

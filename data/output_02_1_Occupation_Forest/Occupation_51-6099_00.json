@@ -1,0 +1,3531 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "51-6099.00",
+    "Title": "Textile, Apparel, and Furnishings Workers, All Other",
+    "Description": "All textile, apparel, and furnishings workers not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Airplane Cover Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Airplane Coverer",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Apparel Embroidery Digitizer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Attenuator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Awning Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Batcher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Batt Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Battery Filler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Battery Hand",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Battery Loader",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Bead Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Blower",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Blower Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Board Finisher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Boarder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Boarding Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Boarding Room Fixer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Boat Canvas Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Boat Canvas Maker and Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Bobbin Cleaner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Bobbin Drier",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Bobbin Dumper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Bobbin Fixer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Bobbin Marker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Bobbin Painter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Bobbin Presser",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Bobbin Stripper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Bobbin Washer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Boil Off Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Bolt Labeler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Bonding Machine Setter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Bow Maker Machine Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Bow Making Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Bowker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Braid Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Breaker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Breaker Hand",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Breaker Up Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Brim Curler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Brim Molder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Brim Pouncer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Brim Pouncer Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Brim Stretching Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Brown Sourer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Brusher Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Brusher Warp",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Buffer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Buffing Wheel Former Machine",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Buffing Wheel Raker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Burler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Burr Picker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Burrer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Button Breaker Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Button Puncher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Button Pusher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Button Station Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Button Tufter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Cake Wringer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Calender Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Calender Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Calender Runner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Calender Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Can Dryer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Can Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Can Runner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Can Slider",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Can Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Canvas Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Canvas Worker Apprentice",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Carbonizer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Card Brusher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Card Cleaner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Card Clothier",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Card Cutter",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Card Feeder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Card Fixer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Card Grinder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Card Hand",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Card Lacer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Card Runner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Card Scraper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Card Setter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Card Stripper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Card Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Carding Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Cardroom Drawing Runner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Cardroom Hand",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Cardroom Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Carpet Binder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Carpet Repairer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Carroter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Carroting Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Chain Builder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Chain Splitter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Chainer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Change Over",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Chemic Mangler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Chinchilla Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Chrome Tanner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Clammer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Cloth Baler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Cloth Edge Singer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Cloth Hand",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Cloth Mercerizer Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Cloth Piecer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Cloth Reeler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Cloth Sander",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Cloth Sponger",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Cloth Spreader",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Clothier",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Collar Turner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Colloid Mill Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Comb Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Comber Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Comber Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Conditioner Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Cone Cleaner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Cone Marker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Cop Breaker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Copyist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Corduroy Brusher Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Corset Fitter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Corsetier",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Cotton Ball Machine Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Cotton Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Cotton Opener",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Crabber",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Crabbing Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Creasing Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Crepe Box Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Crusher and Binder Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Cuff Matcher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Curer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Cylinder Batcher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Dandy Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Dandy Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Decatizer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Decator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Decator Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Designer",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Desizing Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Detacher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Devil Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Dewer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Die Turner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Dielectric Embossing Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Dielectric Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Doubler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Doubler Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Doubling Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Douper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Draper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Draw End Hand",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Draw String Knotter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Drawstring Knotter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Dress Draper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Drier Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Drop Wire Aliner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Drop Wire Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Drop Wirer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Drosophere Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Drum Attendant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Drum Printer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Drum Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Drummer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Dry Box Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Dry Can Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Dry Drug Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Dry Finisher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Dry Roller",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Drying Can Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Drying Frame Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Drying Room Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Dumper Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Dunger",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Duster",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Edge Stainer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Electrifier Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Emblem Drawer In",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Embosser",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "English Drawer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Enterer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Extracting Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Eyelet Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Eyelet Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Eyelet Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Eyelet Punch Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Eyeletter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Face Burler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Feather Washer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Felt Carbonizer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Felt Hooker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Felt Strip Finisher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Felting Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Feltmaker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Fiber Drier Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Filling Layer Up",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Fish Net Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Fixer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Flesher",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Flyer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Flyer Builder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Flyer Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Folder",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Folder Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Folder Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Folding Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Foundation Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Frame Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "French Comber",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "French Weaver",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Fuller",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Fulling Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Fulling Mill Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Fur Blower Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Fur Cleaner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Fur Comber",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Fur Cutter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Fur Dresser",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Fur Drummer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Fur Feeder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Fur Finisher",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Fur Glazer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Fur Glosser",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Fur Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Fur Matcher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Fur Nailer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Fur Plucker",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Fur Pointer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Fur Polisher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Fur Puller",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Fur Tanner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Furrier",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Furrier Apprentice",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Fusing Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Fusion Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Garnett Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Garnett Room Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Garnetter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Gas Singer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Gasser",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Gasser Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Gig Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Gigger",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Gill Box Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Gill Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Gin Feeder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Glove Brusher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Gold Tooler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Greaser Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Grey Percher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Grey Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Grey Washer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Gripper Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Gripper Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Grommet Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Guide Changer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Gum Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Hair Boiler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Hair Boiler Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Hair Dryer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Hair Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Hand Lacer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Hand Picker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Hand Sizer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Hander In",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Harness Cutter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Harness Mender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Hat Blocking Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Hat Copyist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Hat Finisher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Hat Former",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Hat Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Hat Sizer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Hat Trimmer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Hatter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Heddler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Helmet Coverer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Hide Tanner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Hooker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Hooker Machine Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Hosiery Mater",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Hosiery Pairer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Hot Frame Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Hydraulic Blocker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Impregnator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Inker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Jack Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Jacker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Jacquard Card Cutter",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Jacquard Plate Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Jacquard Twine Polisher Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Kapok Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Kettle Hand",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Kettler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Kicking Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Knife Finisher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Knife Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Knit Goods Washer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Lace Finisher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Laceworker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Laminating Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Laminator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Lamp Shade Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Lap Layer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Lap Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Lap Runner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Lapper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Layout Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Lease Picker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Leasing Machine Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Lime Boiler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Lusterer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Lye Boiler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Mangle Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Marking Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Matcher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Mater",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Material Spreader",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Measuring Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Mellowing Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Mender",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Mercerizer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Mercerizer Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Middle Card Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Mill Turner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Milliner",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Millinery Copyist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Millinery Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Mixing Picker Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Napper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Napper Fixer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Napper Runner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Napper Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Napping Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Needle Control Cheniller",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Needle Felt Making Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Needle Loom Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Needle Loom Setter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Needle Loom Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Needle Punch Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Net Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Neutralizer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Nub Card Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Open Developer Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Open Soaper Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Opener Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Oriental Rug Repairer",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Pad Extraction Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Pad Extractor Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Pad Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Pad Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Pad Making Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Padder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Padding Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Pairer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Panelboard Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Patch Washer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Pattern Chain Builder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Pattern Changer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Pattern Stamper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Percher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Perforating Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Pick Out Hand",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Pick Pulling Machine Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Picker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Picker Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Picker Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Pickling Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Piecer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Piler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Pin Drafter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Pin Drafter Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Pin Drafting Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Pin Drafting Machine Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Pin Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Piper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Plush Brusher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Plush Dresser",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Plush Finisher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Pointer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Pouncer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Pouncing Lathe Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Preboarder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Preparing Box Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Process Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Processor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Puller",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Punch Box Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Quill Layer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Rail Filler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Rail Setter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Railway Head Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Range Feeder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Raveler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Reacher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Reed Fixer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Reed Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Reel Stripper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Reeling Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Reweaver",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Ribbon Blockmaker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Ribbon Lapper Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Rider Ticket Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Rippler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Roll Coverer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Roll Press Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Roll Turner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Roller Coverer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Roller Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Roller Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Roller Painter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Roller Setter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Roller Turner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Roller Varnisher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Rolling Down Machine Operator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Room Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Rope Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Rope Silica Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Rover",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Rover Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Roving Can Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Roving Marker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Rug Cleaner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Rug Repairer",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Runner On",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Sail Lay Out Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Sail Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Sampler",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Sanforizer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Sanforizing Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Scouring Machine Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Screen Printing Cloth Spreader",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Scutcher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Scutcher Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Second Baller",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Second Hand",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Second Time Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Setter Out",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Shade Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Shaker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Shell Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Shoddy Mill Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Shuttle Filler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Silk Hanger",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Silk Snapper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Silk Soaker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Silk Spreader",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Silk Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Singe Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Size Roller Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Size Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Sizer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Skein Bander",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Skein Drier",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Skein Straightener",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Skein Tier",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Skein Yard Drier",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Skin Drier",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Slash Trimmer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Slasher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Slasher Hand",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Slasher Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Slasher Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Slasher Runner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Slasher Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Sliver Lap Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Sliver Lapper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Snagger",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Soaker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Soaking Tank Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Soap Boiler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Soap Mixer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Soap Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Soaper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Sock Boarder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Sock Turner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Soft Boarder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Softener",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Sourer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Spanner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Spare Hand",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Speck Dyer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Specker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Spindle Setter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Splicing Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Sponger",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Spool Cleaner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Spool Fixer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Spot Cleaner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Spray Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Sprinkler Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Starcher",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Starter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Stayer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Steam Drier Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Steam Finisher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Steam Gigger",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Steamer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Steamer Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Steel Turner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Steeler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Stoner",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Stoner Out",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Strike Out Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Striker Out",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Stripper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Sumac Tanner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Swatch Folder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Swatch Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Swatcher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Sweat Band Separator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Tabber",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Tailing Hand",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Tangled Yarn Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Tarring Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Tassel Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Tassel Making Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Tawer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Teasel Gig Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Teasel Setter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Teaseler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Temperer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Tenter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Tenter Feeder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Tenter Frame Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Tenterer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Tentering Machine Feeder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Tentmaker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Textile Coating Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Textile Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Textile Pin Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Textile Screen Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Textile Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Third Hand",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Throwster",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Tieing Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Tier Over",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Tiger Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Tin Whiz Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Tinner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Tip Stretcher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Towel Folder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Towel Stretcher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Traveler Changer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Trawl Net Maker",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Trimmer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Tube Coverer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Tuft Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Tufter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Tufting Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Turner Off",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Umbrella Finisher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Vacuum Drier Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Vacuum Drier Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Vacuum Tank Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Washer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Waste Machine Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Waste Picker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Waste Reclaimer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Watcher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Weaver",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Weigh Box Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Weighter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Welt Drawer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Wet Silk Hanger",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Wet Wheeler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Wheel Blocker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "White Sourer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Whiting Can Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Whizzer Hand",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Whizzer Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Wire Dropper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Wool Carder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Wool Cleaner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Wool Hanker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Wool Mixer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Wool Scourer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Wringer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Yarder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Yarn Conditioner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Yarn Finisher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Yarn Mercerizer Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Yarn Polishing Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Yarn Sizer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Yarn Sorter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "51-6099.00",
+      "Alternate Title": "Yarn Washer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    }
+  ]
+}

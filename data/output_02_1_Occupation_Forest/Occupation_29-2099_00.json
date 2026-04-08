@@ -1,0 +1,315 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "29-2099.00",
+    "Title": "Health Technologists and Technicians, All Other",
+    "Description": "All health technologists and technicians not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Audiometrist",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Brain Wave Technician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Central Supply Technician",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Cephalometric Analyst",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Certified Medical Technician (CMT)",
+      "Short Title": "CMT",
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Certified Respiratory Therapy Technician (CRTT)",
+      "Short Title": "CRTT",
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Child Health Associate",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Closed Circuit Screen Watcher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Dialysis Patient Care Technician",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Dialysis Technician",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Drug Coordinator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "EEG Technician (Electroencephalographic Technician)",
+      "Short Title": "EEG Technician",
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "EEG Technologist (Electroencephalographic Technologist)",
+      "Short Title": "EEG Technologist",
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Electroencephalogram (EEG) Technologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Electroencephalograph Technician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Electromyographic Technician",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Electroneurodiagnostic Technologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Emergency Department Technician",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Emergency Room Technician",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Encephalographer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Environmental Health Technician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Extracorporeal Circulation Specialist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Extracorporeal Technician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "First-Aid Attendant",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Health Care Sanitary Technician",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Health Type Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Hospital Technician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Life Support Technician",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Medical Consultant",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Medical Service Technician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Medical Technician",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Medical Technologist",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Medtronics Technician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Obstetrics Technician (OB Technician)",
+      "Short Title": "OB Technician",
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Optometric Assistant",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Oxygen Therapy Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Patient Care Technician",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Pediatric Associate",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Perfusionist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Podiatric Technician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Polysomnograph Tech",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Polysomnographic Technician",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Polysomnographic Technologist",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Rehabilitation Technician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Renal Dialysis Technician",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Respiratory Therapy Technician (RTT)",
+      "Short Title": "RTT",
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Sleep Technician",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Sleep Technologist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Surgical Technician",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Technician, Biological, Health",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "29-2099.00",
+      "Alternate Title": "Vascular Technician",
+      "Short Title": null,
+      "Source(s)": "09"
+    }
+  ]
+}

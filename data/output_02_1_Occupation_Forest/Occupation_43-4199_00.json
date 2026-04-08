@@ -1,0 +1,327 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "43-4199.00",
+    "Title": "Information and Record Clerks, All Other",
+    "Description": "All information and record clerks not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Admissions Evaluator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Attendance Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Auction Assistant",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Clerical Investigator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Code Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Codifier",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Coding Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Creel Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Crew Clerk",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Dealer Accounts Investigator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Dictaphone Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Dictaphone Transcriber",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Dictating Machine Transcriber",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Diet Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Dietary Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Election Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Elementary School Registrar",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Flight Crew Scheduler",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Flight Operations Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Hand Clerical Verifier",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Import Export Clerk",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Mercantile Reporter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Pedigree Tracer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Probate Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Property Technician",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Racing Board Marker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Record Keeper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Recorder",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Recorder of Deeds",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Register of Deeds",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Register of Wills",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Registrar",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Reporter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Representative",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Safe Deposit Attendant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Safe Deposit Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Safety Deposit Boxes Custodian",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Safety Deposit Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Secondary School Registrar",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Student Admissions Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Suggestion Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Tariff Inspector",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Telephone Recorder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Train Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Trust Vault Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Trust Vault Custodian",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Vault Attendant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Vault Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Vault Custodian",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Vault Keeper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Vault Person",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Vault Teller",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-4199.00",
+      "Alternate Title": "Weather Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    }
+  ]
+}

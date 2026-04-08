@@ -1,0 +1,483 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "17-3029.00",
+    "Title": "Engineering Technologists and Technicians, Except Drafters, All Other",
+    "Description": "All engineering technologists and technicians, except drafters, not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Agricultural Engineering Technician",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Agricultural Engineering Technicians",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Agricultural Engineering Technologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Air Analyst",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Air Tester",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Biomedical Engineering Aide",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Biomedical Engineering Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Biomedical Engineering Technologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Blueprint Engineer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Chemical Engineering Technician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Chemical Engineering Technologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Drawing Checker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Drawing Tracer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Echometer Engineer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Engineering Aide",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Engineering Assistant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Engineering Technician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Film Color Tester",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Fire Protection Engineering Technician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Form Designer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Foundry Technician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Gun Tester",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Hardness Tester",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Heating Technician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Industrial X-Ray Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Job Captain",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Laboratory Assistant",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Laboratory Supervisor",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Laboratory Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Laboratory Worker",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Laser Specialist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Marine Engineering Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Marine Engineering Technicians",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Marine Engineering Technologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Marine Surveyor",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Material Stress Tester",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Materials Engineering Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Materials Engineering Technologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Metal Tester",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Metallurgical Engineering Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Metallurgical Engineering Technologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Metallurgical Inspector",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Metallurgical Laboratory Assistant",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Metallurgical Technician",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Metallurgical Tester",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Metallurgist Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Nondestructive Tester",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Nuclear Engineering Technician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Nuclear Engineering Technologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Optical Engineering Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Optical Engineering Technologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Ordnance Engineering Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Ordnance Engineering Technologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Radar Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Remotely Piloted Vehicle Controller (RPV Controller)",
+      "Short Title": "RPV Controller",
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Research Assistant",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Salvage Engineering Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Salvage Engineering Technologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Sand Technician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Scanner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Scleroscope Tester",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Sheet Tester",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Sonar Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Spectrograph Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Spectrographer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Spectroscopist",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Steel Analyst",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Steel Tester",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Stress Analyst",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Sulphate Tester",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Tape Duplicator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Tape Transferrer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Tensile Tester",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Test Technician",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Tester",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "Welding Technician",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "X Ray Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3029.00",
+      "Alternate Title": "X Ray Technician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    }
+  ]
+}

@@ -1,0 +1,441 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "27-2099.00",
+    "Title": "Entertainers and Performers, Sports and Related Workers, All Other",
+    "Description": "All entertainers and performers, sports and related workers not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Acrobat",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Aerialist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Amusement Park Entertainer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Aquatic Performer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Astrologer",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Bareback Rider",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Baton Twirler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Cheerleader",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Circus Performer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Circus Rider",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Clairvoyant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Clown",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Comedian",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Comic",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Continuity Director",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Contortionist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Cowboy",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Craniologist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Fortune Teller",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Freak",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Handicapper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Hypnotist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Impersonator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Juggler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Magician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Marionette Performer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Mascot",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Medium",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Mental Telepathist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Mesmerist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Metaphysician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Mind Reader",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Movie Stunt Performer",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Numerologist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Orator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Organ Grinder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Palmist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Pen Tender",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Penman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Performer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Phrenologist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Prestidigitator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Professional Poker Player",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Prompter",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Psychic Reader",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Puppet Master",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Puppeteer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Pyrotechnician",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Ringmaster",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Rodeo Clown",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Rodeo Performer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Rodeo Rider",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Rope Walker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Show Girl",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Show Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Showman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Sky Diver",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Skydiver",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Spiritualist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Square Dance Caller",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Stand Up Comedian",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Story Teller",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Stunt Man",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Stunt Performer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Stunt Person",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Stunt Woman",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Stuntman",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Trapeze Performer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Tumbler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Variety Performer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Ventriloquist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-2099.00",
+      "Alternate Title": "Wire Walker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "49-9069.00",
+    "Title": "Precision Instrument and Equipment Repairers, All Other",
+    "Description": "All precision instrument and equipment repairers not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "49-9069.00",
+      "Alternate Title": "Apprentice Instrument Technician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9069.00",
+      "Alternate Title": "Electrical Instrument Repairer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9069.00",
+      "Alternate Title": "Gauge Checker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9069.00",
+      "Alternate Title": "Gauge Controller",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9069.00",
+      "Alternate Title": "Gyro Compass Tester",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9069.00",
+      "Alternate Title": "Gyro Mechanic",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9069.00",
+      "Alternate Title": "Gyroscope Repairer",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "49-9069.00",
+      "Alternate Title": "Gyroscopic Instrument Mechanic",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9069.00",
+      "Alternate Title": "Gyroscopic Instrument Tester",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9069.00",
+      "Alternate Title": "Hydrometer Calibrator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9069.00",
+      "Alternate Title": "Instrument Man",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "49-9069.00",
+      "Alternate Title": "Instrument Mechanic",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "49-9069.00",
+      "Alternate Title": "Instrument Technician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9069.00",
+      "Alternate Title": "Instrument Technician Apprentice",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9069.00",
+      "Alternate Title": "Instrument Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "49-9069.00",
+      "Alternate Title": "Laboratory Equipment Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9069.00",
+      "Alternate Title": "Meteorological Equipment Repairer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9069.00",
+      "Alternate Title": "Music Box Mechanic",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9069.00",
+      "Alternate Title": "Nautical Instrument Mechanic",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9069.00",
+      "Alternate Title": "Optical Instrument Repairer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9069.00",
+      "Alternate Title": "Radioactivity Instrument Maintenance Technician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9069.00",
+      "Alternate Title": "Repairing Calibrator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9069.00",
+      "Alternate Title": "Scale Adjuster",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9069.00",
+      "Alternate Title": "Scale Expert",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9069.00",
+      "Alternate Title": "Scale Mechanic",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9069.00",
+      "Alternate Title": "Scale Tester",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9069.00",
+      "Alternate Title": "Taximeter Repairer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9069.00",
+      "Alternate Title": "Telescope Maintenance",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9069.00",
+      "Alternate Title": "Telescope Repairer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "49-9069.00",
+      "Alternate Title": "Weapons System Instrument Mechanic",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    }
+  ]
+}

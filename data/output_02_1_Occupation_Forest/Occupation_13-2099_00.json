@@ -1,0 +1,141 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "13-2099.00",
+    "Title": "Financial Specialists, All Other",
+    "Description": "All financial specialists not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "13-2099.00",
+      "Alternate Title": "Adjuster",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-2099.00",
+      "Alternate Title": "Bail Agent",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "13-2099.00",
+      "Alternate Title": "Bail Bond Agent",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "13-2099.00",
+      "Alternate Title": "Bail Bondsman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "13-2099.00",
+      "Alternate Title": "Bank and Savings Securities Trader",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "13-2099.00",
+      "Alternate Title": "Bondsman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "13-2099.00",
+      "Alternate Title": "Escrow Agent",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "13-2099.00",
+      "Alternate Title": "Escrow Closer",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "13-2099.00",
+      "Alternate Title": "Estate Administrator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "13-2099.00",
+      "Alternate Title": "Executor of Estate",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "13-2099.00",
+      "Alternate Title": "Financial Aid Coordinator",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "13-2099.00",
+      "Alternate Title": "Financial Aid Officer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "13-2099.00",
+      "Alternate Title": "Futures Trader",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "13-2099.00",
+      "Alternate Title": "Installment Dealer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "13-2099.00",
+      "Alternate Title": "Letter-of-Credit Document Examiner",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2099.00",
+      "Alternate Title": "Licensed Bondsman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "13-2099.00",
+      "Alternate Title": "Operations Officer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "13-2099.00",
+      "Alternate Title": "Professional Bondsman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "13-2099.00",
+      "Alternate Title": "Purser",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-2099.00",
+      "Alternate Title": "Rate Analyst",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "13-2099.00",
+      "Alternate Title": "Rate Engineer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "13-2099.00",
+      "Alternate Title": "Ship Purser",
+      "Short Title": null,
+      "Source(s)": "04"
+    }
+  ]
+}

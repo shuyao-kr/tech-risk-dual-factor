@@ -1,0 +1,87 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "37-2019.00",
+    "Title": "Building Cleaning Workers, All Other",
+    "Description": "All building cleaning workers not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "37-2019.00",
+      "Alternate Title": "Air Purifier Servicer",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "37-2019.00",
+      "Alternate Title": "Building Pressure Washer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "37-2019.00",
+      "Alternate Title": "Campground Attendant",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "37-2019.00",
+      "Alternate Title": "Chimney Sweep",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "37-2019.00",
+      "Alternate Title": "Chimney Sweeper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "37-2019.00",
+      "Alternate Title": "Disease Control Inspector",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "37-2019.00",
+      "Alternate Title": "Duct Cleaner",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "37-2019.00",
+      "Alternate Title": "Hand Rug Cleaner",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "37-2019.00",
+      "Alternate Title": "Insect Control Inspector",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "37-2019.00",
+      "Alternate Title": "Light Fixture Servicer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "37-2019.00",
+      "Alternate Title": "Rug Cleaner",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "37-2019.00",
+      "Alternate Title": "Tree Trimmer Helper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "37-2019.00",
+      "Alternate Title": "Weed Control Inspector",
+      "Short Title": null,
+      "Source(s)": "04"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "29-1249.00",
+    "Title": "Surgeons, All Other",
+    "Description": "All surgeons not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "29-1249.00",
+      "Alternate Title": "Brain Surgeon",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1249.00",
+      "Alternate Title": "Cardiac Surgeon",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1249.00",
+      "Alternate Title": "Cardiovascular Surgeon",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1249.00",
+      "Alternate Title": "Colorectal Surgeon",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1249.00",
+      "Alternate Title": "Neurological Surgeon",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1249.00",
+      "Alternate Title": "Neurosurgeon",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1249.00",
+      "Alternate Title": "Plastic Surgeon",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1249.00",
+      "Alternate Title": "Reconstructive Surgeon",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1249.00",
+      "Alternate Title": "Surgical Oncologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1249.00",
+      "Alternate Title": "Thoracic Surgeon",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-1249.00",
+      "Alternate Title": "Vascular Surgeon",
+      "Short Title": null,
+      "Source(s)": "04"
+    }
+  ]
+}

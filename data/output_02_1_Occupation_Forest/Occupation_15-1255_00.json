@@ -1,0 +1,3455 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "15-1255.00",
+    "Title": "Web and Digital Interface Designers",
+    "Description": "Design digital user interfaces or websites. Develop and test layouts, interfaces, functionality, and navigation menus to ensure compatibility and usability across browsers or devices. May use web framework applications as well as client-side code and processes. May evaluate web design following web and accessibility standards, and may analyze web use metrics and optimize websites for marketability and search engine ranking. May design and test interfaces that facilitate the human-computer interaction and maximize the usability of digital devices, websites, and software with a focus on aesthetics and design. May create graphics used in websites and manage website content and links."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Computer Graphic Artist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Computer Graphic Designer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Content Manager",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Digital Designer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Experience Designer",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Front End Developer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Front End Web Developer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Graphics Designer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "HTML Developer (HyperText Markup Language Developer)",
+      "Short Title": "HTML Developer",
+      "Source(s)": "01"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Interface Designer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Internet Application Developer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Internet Architect",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Internet Developer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Internet Site Designer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Internet Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Intranet Developer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Multimedia Developer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "PHP Developer (Personal Home Page Developer)",
+      "Short Title": "PHP Developer",
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "PHP Web Developer (Personal Home Page Web Developer)",
+      "Short Title": "PHP Web Developer",
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "PHP Website Developer (Personal Home Page Website Developer)",
+      "Short Title": "PHP Website Developer",
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Product Designer",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "React.js Developer",
+      "Short Title": null,
+      "Source(s)": "01"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Technology Applications Engineer",
+      "Short Title": null,
+      "Source(s)": "02"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Usability Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "User Experience Designer (UX Designer)",
+      "Short Title": "UX Designer",
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "User Interface and User Experience Architect (UI/UX Architect)",
+      "Short Title": "UI/UX Architect",
+      "Source(s)": "01"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "User Interface and User Experience Designer (UI/UX Designer)",
+      "Short Title": "UI/UX Designer",
+      "Source(s)": "01"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "User Interface Designer (UI Designer)",
+      "Short Title": "UI Designer",
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "User Interface Developer (UI Developer)",
+      "Short Title": "UI Developer",
+      "Source(s)": "08,10"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "User Interface Engineer (UI Engineer)",
+      "Short Title": "UI Engineer",
+      "Source(s)": "01"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "UX Developer (User Experience Developer)",
+      "Short Title": "UX Developer",
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "UX Researcher (User Experience Researcher)",
+      "Short Title": "UX Researcher",
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Web Application Developer",
+      "Short Title": null,
+      "Source(s)": "01"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Web Applications Developer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Web Architect",
+      "Short Title": null,
+      "Source(s)": "02"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Web Consultant",
+      "Short Title": null,
+      "Source(s)": "01"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Web Content Developer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Web Content Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Web Design Specialist",
+      "Short Title": null,
+      "Source(s)": "02"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Web Designer",
+      "Short Title": null,
+      "Source(s)": "02,04"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Web Engineer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Web Page Developer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Web Producer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Web Programmer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Web Site Designer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Web Site Developer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Web Site Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Web Software Engineer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Web Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Web Technician",
+      "Short Title": null,
+      "Source(s)": "01"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Webmaster",
+      "Short Title": null,
+      "Source(s)": "02"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Webmaster Analyst",
+      "Short Title": null,
+      "Source(s)": "01"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Website Manager",
+      "Short Title": null,
+      "Source(s)": "01"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Alternate Title": "Websphere Administrator",
+      "Short Title": null,
+      "Source(s)": "01"
+    }
+  ],
+  "Interests": [
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.B.1.a",
+      "Element Name": "Realistic",
+      "Scale ID": "OI",
+      "Data Value": "2.59",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.B.1.b",
+      "Element Name": "Investigative",
+      "Scale ID": "OI",
+      "Data Value": "4.88",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.B.1.c",
+      "Element Name": "Artistic",
+      "Scale ID": "OI",
+      "Data Value": "4.48",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.B.1.d",
+      "Element Name": "Social",
+      "Scale ID": "OI",
+      "Data Value": "2.20",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.B.1.e",
+      "Element Name": "Enterprising",
+      "Scale ID": "OI",
+      "Data Value": "3.13",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.B.1.f",
+      "Element Name": "Conventional",
+      "Scale ID": "OI",
+      "Data Value": "4.40",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.B.1.g",
+      "Element Name": "First Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "2.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.B.1.h",
+      "Element Name": "Second Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "3.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.B.1.i",
+      "Element Name": "Third Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "6.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    }
+  ],
+  "Job_Zones": [
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Job Zone": "4",
+      "Date": "11/2021",
+      "Domain Source": "Analyst - Preliminary"
+    }
+  ],
+  "Related_Occupations": [
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Related O*NET-SOC Code": "15-1254.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "1"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Related O*NET-SOC Code": "15-1299.01",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "2"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Related O*NET-SOC Code": "15-1252.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "3"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Related O*NET-SOC Code": "15-1251.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "4"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Related O*NET-SOC Code": "15-1299.08",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "5"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Related O*NET-SOC Code": "15-1242.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "6"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Related O*NET-SOC Code": "15-1243.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "7"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Related O*NET-SOC Code": "27-1024.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "8"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Related O*NET-SOC Code": "15-1211.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "9"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Related O*NET-SOC Code": "15-1255.01",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "10"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Related O*NET-SOC Code": "13-1161.01",
+      "Relatedness Tier": "Supplemental",
+      "Index": "11"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Related O*NET-SOC Code": "15-1253.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "12"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Related O*NET-SOC Code": "15-1244.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "13"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Related O*NET-SOC Code": "15-1299.07",
+      "Relatedness Tier": "Supplemental",
+      "Index": "14"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Related O*NET-SOC Code": "15-1299.03",
+      "Relatedness Tier": "Supplemental",
+      "Index": "15"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Related O*NET-SOC Code": "15-1232.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "16"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Related O*NET-SOC Code": "17-2061.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "17"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Related O*NET-SOC Code": "15-1243.01",
+      "Relatedness Tier": "Supplemental",
+      "Index": "18"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Related O*NET-SOC Code": "43-9031.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "19"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Related O*NET-SOC Code": "15-1241.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "20"
+    }
+  ],
+  "Sample_of_Reported_Titles": [
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Reported Job Title": "Technology Applications Engineer",
+      "Shown in My Next Move": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Reported Job Title": "Web Architect",
+      "Shown in My Next Move": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Reported Job Title": "Web Design Specialist",
+      "Shown in My Next Move": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Reported Job Title": "Web Designer",
+      "Shown in My Next Move": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Reported Job Title": "Webmaster",
+      "Shown in My Next Move": "Y"
+    }
+  ],
+  "Task_Statements": [
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21685",
+      "Task": "Collaborate with management or users to develop e-commerce strategies and to integrate these strategies with Web sites.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21686",
+      "Task": "Collaborate with web development professionals, such as front-end or back-end developers, to complete the full scope of Web development projects.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21687",
+      "Task": "Communicate with network personnel or Web site hosting agencies to address hardware or software issues affecting Web sites.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21688",
+      "Task": "Conduct user research to determine design requirements and analyze user feedback to improve design quality.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21689",
+      "Task": "Confer with management or development teams to prioritize needs, resolve conflicts, develop content criteria, or choose solutions.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21690",
+      "Task": "Create searchable indices for Web page content.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21691",
+      "Task": "Create Web models or prototypes that include physical, interface, logical, or data models.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21692",
+      "Task": "Design, build, or maintain Web sites, using authoring or scripting languages, content creation tools, management tools, and digital media.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21693",
+      "Task": "Develop and document style guidelines for Web site content.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21694",
+      "Task": "Develop new visual design concepts and modify concepts based on stakeholder feedback.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21695",
+      "Task": "Develop or implement procedures for ongoing Web site revision.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21696",
+      "Task": "Develop system interaction or sequence diagrams.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21697",
+      "Task": "Develop Web site maps, application models, image templates, or page templates that meet project goals, user needs, or industry standards.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21698",
+      "Task": "Develop, validate, and document test routines and schedules to ensure that test cases mimic external interfaces and address all browser and device types.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21699",
+      "Task": "Direct and execute pre-production activities, such as creating moodboards or storyboards and establishing a project timeline.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21700",
+      "Task": "Document technical factors such as server load, bandwidth, database performance, and browser and device types.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21701",
+      "Task": "Identify or maintain links to and from other Web sites and check links to ensure proper functioning.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21702",
+      "Task": "Identify problems uncovered by testing or customer feedback, and correct problems or refer problems to appropriate personnel for correction.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21703",
+      "Task": "Incorporate technical considerations into Web site design plans, such as budgets, equipment, performance requirements, or legal issues including accessibility and privacy.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21704",
+      "Task": "Maintain understanding of current Web technologies or programming practices through continuing education, reading, or participation in professional conferences, workshops, or groups.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21705",
+      "Task": "Perform or direct Web site updates.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21706",
+      "Task": "Perform Web site tests according to planned schedules, or after any Web site or product revision.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21707",
+      "Task": "Provide clear, detailed descriptions of Web site specifications, such as product features, activities, software, communication protocols, programming languages, and operating systems software and hardware.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21708",
+      "Task": "Register Web sites with search engines to increase Web site traffic.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21709",
+      "Task": "Research and apply innovative solutions for product design, visuals, and user experience to meet the needs of individual Web development projects.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21710",
+      "Task": "Research, document, rate, or select alternatives for Web architecture or technologies.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21711",
+      "Task": "Respond to user email inquiries, or set up automated systems to send responses.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21712",
+      "Task": "Select programming languages, design tools, or applications.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21713",
+      "Task": "Write and edit technical documentation for digital interface products and designs, such as user manuals, testing protocols, and reports.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21714",
+      "Task": "Write supporting code for Web applications or Web sites.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    }
+  ],
+  "Tasks_to_DWAs": [
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21685",
+      "DWA ID": "4.A.4.a.2.I06.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21686",
+      "DWA ID": "4.A.4.a.2.I09.D07",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21687",
+      "DWA ID": "4.A.4.a.2.I04.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21687",
+      "DWA ID": "4.A.4.b.6.I04.D05",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21688",
+      "DWA ID": "4.A.1.a.1.I14.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21688",
+      "DWA ID": "4.A.2.a.4.I07.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21689",
+      "DWA ID": "4.A.4.a.2.I04.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21690",
+      "DWA ID": "4.A.2.b.2.I02.D08",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21691",
+      "DWA ID": "4.A.2.b.2.I21.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21692",
+      "DWA ID": "4.A.2.b.2.I02.D08",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21692",
+      "DWA ID": "4.A.3.b.1.I06.D04",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21693",
+      "DWA ID": "4.A.2.b.2.I07.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21693",
+      "DWA ID": "4.A.3.b.6.I09.D05",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21694",
+      "DWA ID": "4.A.2.b.1.I09.D06",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21694",
+      "DWA ID": "4.A.2.b.2.I18.D14",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21695",
+      "DWA ID": "4.A.2.b.2.I07.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21696",
+      "DWA ID": "4.A.2.b.2.I18.D13",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21697",
+      "DWA ID": "4.A.2.b.2.I18.D14",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21697",
+      "DWA ID": "4.A.2.b.2.I21.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21698",
+      "DWA ID": "4.A.1.b.2.I08.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21698",
+      "DWA ID": "4.A.2.b.4.I03.D15",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21699",
+      "DWA ID": "4.A.2.b.2.I18.D20",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21699",
+      "DWA ID": "4.A.2.b.6.I02.D08",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21699",
+      "DWA ID": "4.A.4.b.4.I01.D07",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21700",
+      "DWA ID": "4.A.3.b.6.I09.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21701",
+      "DWA ID": "4.A.3.b.1.I06.D04",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21702",
+      "DWA ID": "4.A.3.b.1.I04.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21702",
+      "DWA ID": "4.A.3.b.1.I04.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21702",
+      "DWA ID": "4.A.4.a.2.I04.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21703",
+      "DWA ID": "4.A.2.b.2.I07.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21704",
+      "DWA ID": "4.A.2.b.3.I01.D07",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21705",
+      "DWA ID": "4.A.3.b.1.I06.D04",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21706",
+      "DWA ID": "4.A.1.b.2.I08.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21707",
+      "DWA ID": "4.A.2.b.2.I07.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21708",
+      "DWA ID": "4.A.3.b.1.I06.D04",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21709",
+      "DWA ID": "4.A.1.a.1.I20.D04",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21709",
+      "DWA ID": "4.A.2.b.2.I18.D20",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21710",
+      "DWA ID": "4.A.1.a.1.I20.D04",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21710",
+      "DWA ID": "4.A.3.b.6.I09.D05",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21711",
+      "DWA ID": "4.A.4.a.3.I03.D05",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21712",
+      "DWA ID": "4.A.2.b.2.I02.D08",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21713",
+      "DWA ID": "4.A.3.b.6.I03.D06",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21714",
+      "DWA ID": "4.A.2.b.2.I02.D08",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Task ID": "21714",
+      "DWA ID": "4.A.3.b.1.I01.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    }
+  ],
+  "Technology_Skills": [
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "3M Post-it App",
+      "Commodity Code": "43232104",
+      "Commodity Title": "Word processing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Adobe Acrobat",
+      "Commodity Code": "43232202",
+      "Commodity Title": "Document management software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Adobe ActionScript",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Adobe After Effects",
+      "Commodity Code": "43232103",
+      "Commodity Title": "Video creation and editing software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Adobe Creative Cloud software",
+      "Commodity Code": "43232102",
+      "Commodity Title": "Graphics or photo imaging software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Adobe Dreamweaver",
+      "Commodity Code": "43232107",
+      "Commodity Title": "Web page creation and editing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Adobe Flex",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Adobe Illustrator",
+      "Commodity Code": "43232102",
+      "Commodity Title": "Graphics or photo imaging software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Adobe InDesign",
+      "Commodity Code": "43232112",
+      "Commodity Title": "Desktop publishing software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Adobe Photoshop",
+      "Commodity Code": "43232102",
+      "Commodity Title": "Graphics or photo imaging software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Adobe XD",
+      "Commodity Code": "43232102",
+      "Commodity Title": "Graphics or photo imaging software",
+      "Hot Technology": "N",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Advanced business application programming ABAP",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Airtable",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "AJAX",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Amazon DynamoDB",
+      "Commodity Code": "43232304",
+      "Commodity Title": "Data base management system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Amazon Elastic Compute Cloud EC2",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Amazon Kinesis",
+      "Commodity Code": "43232304",
+      "Commodity Title": "Data base management system software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Amazon Redshift",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Amazon Simple Storage Service S3",
+      "Commodity Code": "43232907",
+      "Commodity Title": "Storage networking software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Amazon Web Services AWS CloudFormation",
+      "Commodity Code": "43232806",
+      "Commodity Title": "Cloud-based management software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Amazon Web Services AWS software",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Ansible software",
+      "Commodity Code": "43231511",
+      "Commodity Title": "Expert system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Apache Ant",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Apache Cassandra",
+      "Commodity Code": "43232304",
+      "Commodity Title": "Data base management system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Apache Groovy",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Apache Hadoop",
+      "Commodity Code": "43232304",
+      "Commodity Title": "Data base management system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Apache Hive",
+      "Commodity Code": "43232304",
+      "Commodity Title": "Data base management system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Apache HTTP Server",
+      "Commodity Code": "43232312",
+      "Commodity Title": "Portal server software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Apache Kafka",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Apache Maven",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Apache Pig",
+      "Commodity Code": "43232304",
+      "Commodity Title": "Data base management system software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Apache Solr",
+      "Commodity Code": "43232304",
+      "Commodity Title": "Data base management system software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Apache Spark",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Apache Struts",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Apache Subversion SVN",
+      "Commodity Code": "43232203",
+      "Commodity Title": "File versioning software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Apache Tomcat",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Apple Cocoa",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Apple iOS",
+      "Commodity Code": "43233004",
+      "Commodity Title": "Operating system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Apple Keynote",
+      "Commodity Code": "43232106",
+      "Commodity Title": "Presentation software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Apple macOS",
+      "Commodity Code": "43233004",
+      "Commodity Title": "Operating system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Atlassian Bamboo",
+      "Commodity Code": "43232403",
+      "Commodity Title": "Enterprise application integration software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Atlassian Confluence",
+      "Commodity Code": "43231507",
+      "Commodity Title": "Project management software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Atlassian JIRA",
+      "Commodity Code": "43232201",
+      "Commodity Title": "Content workflow software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Axure RP",
+      "Commodity Code": "43232107",
+      "Commodity Title": "Web page creation and editing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Backbone.js",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Bash",
+      "Commodity Code": "43233004",
+      "Commodity Title": "Operating system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Blackboard software",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Blink",
+      "Commodity Code": "43233504",
+      "Commodity Title": "Instant messaging software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Bootstrap",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "C",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "C#",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "C++",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Cascading style sheets CSS",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Chatbot software",
+      "Commodity Code": "43232608",
+      "Commodity Title": "Industrial control software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Chef",
+      "Commodity Code": "43232401",
+      "Commodity Title": "Configuration management software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Cisco Webex",
+      "Commodity Code": "43233502",
+      "Commodity Title": "Video conferencing software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Common business oriented language COBOL",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Common gateway interface CGI",
+      "Commodity Code": "43232403",
+      "Commodity Title": "Enterprise application integration software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Customer information control system CICS",
+      "Commodity Code": "43232313",
+      "Commodity Title": "Transaction server software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Delphi Technology",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Django",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Docker",
+      "Commodity Code": "43232701",
+      "Commodity Title": "Application server software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Dropbox",
+      "Commodity Code": "43233513",
+      "Commodity Title": "Cloud-based data access and sharing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Drupal",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Dynamic hypertext markup language DHTML",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Eclipse IDE",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Elasticsearch",
+      "Commodity Code": "43232304",
+      "Commodity Title": "Data base management system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Enterprise JavaBeans",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Evernote",
+      "Commodity Code": "43232104",
+      "Commodity Title": "Word processing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Ext JS",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Extensible hypertext markup language XHTML",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Extensible markup language XML",
+      "Commodity Code": "43232403",
+      "Commodity Title": "Enterprise application integration software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Extensible stylesheet language transformations XSLT",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Extensible stylesheet language XSL",
+      "Commodity Code": "43232403",
+      "Commodity Title": "Enterprise application integration software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Figma",
+      "Commodity Code": "43232404",
+      "Commodity Title": "Graphical user interface development software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "FileMaker Pro",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "FlexBox",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Flipgrid",
+      "Commodity Code": "43232103",
+      "Commodity Title": "Video creation and editing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Git",
+      "Commodity Code": "43232203",
+      "Commodity Title": "File versioning software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "GitHub",
+      "Commodity Code": "43232701",
+      "Commodity Title": "Application server software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Go",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Google Ads",
+      "Commodity Code": "43231514",
+      "Commodity Title": "Sales and marketing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Google Analytics",
+      "Commodity Code": "43232307",
+      "Commodity Title": "Data mining software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Google Android",
+      "Commodity Code": "43233004",
+      "Commodity Title": "Operating system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Google Angular",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Google Docs",
+      "Commodity Code": "43232104",
+      "Commodity Title": "Word processing software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Google Drive",
+      "Commodity Code": "43233513",
+      "Commodity Title": "Cloud-based data access and sharing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Google Meet",
+      "Commodity Code": "43233502",
+      "Commodity Title": "Video conferencing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Google Sites",
+      "Commodity Code": "43232107",
+      "Commodity Title": "Web page creation and editing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Google Slides",
+      "Commodity Code": "43232106",
+      "Commodity Title": "Presentation software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "HashiCorp Vagrant",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Hewlett Packard HP-UX",
+      "Commodity Code": "43233004",
+      "Commodity Title": "Operating system software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Hewlett Packard LoadRunner",
+      "Commodity Code": "43232406",
+      "Commodity Title": "Program testing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Hibernate ORM",
+      "Commodity Code": "43232311",
+      "Commodity Title": "Object oriented data base management software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "HubSpot software",
+      "Commodity Code": "43231514",
+      "Commodity Title": "Sales and marketing software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Hypertext markup language HTML",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "IBM Cognos Impromptu",
+      "Commodity Code": "43232314",
+      "Commodity Title": "Business intelligence and data analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "IBM Domino",
+      "Commodity Code": "43232902",
+      "Commodity Title": "Communications server software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "IBM Informix",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "IBM InfoSphere DataStage",
+      "Commodity Code": "43232403",
+      "Commodity Title": "Enterprise application integration software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "IBM Notes",
+      "Commodity Code": "43233501",
+      "Commodity Title": "Electronic mail software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "IBM Power Systems software",
+      "Commodity Code": "43233701",
+      "Commodity Title": "Enterprise system management software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "IBM Rational Rose XDE",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "IBM SPSS Statistics",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "IBM WebSphere",
+      "Commodity Code": "43232806",
+      "Commodity Title": "Cloud-based management software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Integrated development environment IDE software",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "InVision software",
+      "Commodity Code": "43231518",
+      "Commodity Title": "Process mapping and design software",
+      "Hot Technology": "N",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "JamBoard",
+      "Commodity Code": "43232102",
+      "Commodity Title": "Graphics or photo imaging software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "JavaScript",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "JavaScript Object Notation JSON",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Jekyll",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "JetBrains PhpStorm",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Job control language JCL",
+      "Commodity Code": "43233004",
+      "Commodity Title": "Operating system software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "jQuery",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "JUnit",
+      "Commodity Code": "43232406",
+      "Commodity Title": "Program testing software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Jupyter Notebook",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Kapwing",
+      "Commodity Code": "43232103",
+      "Commodity Title": "Video creation and editing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "KornShell",
+      "Commodity Code": "43233004",
+      "Commodity Title": "Operating system software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "LAMP Stack",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Linux",
+      "Commodity Code": "43233004",
+      "Commodity Title": "Operating system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "MarkLogic",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "MeteorJS",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Microsoft .NET Framework",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Microsoft Access",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Microsoft Active Server Pages ASP",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Microsoft ActiveX",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Microsoft ASP.NET",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Microsoft ASP.NET Core MVC",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Microsoft Azure software",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Microsoft Commerce Server",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Microsoft Dynamics",
+      "Commodity Code": "43231602",
+      "Commodity Title": "Enterprise resource planning ERP software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Microsoft Excel",
+      "Commodity Code": "43232110",
+      "Commodity Title": "Spreadsheet software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Microsoft Internet Information Services (IIS)",
+      "Commodity Code": "43232313",
+      "Commodity Title": "Transaction server software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Microsoft Office software",
+      "Commodity Code": "43231513",
+      "Commodity Title": "Office suite software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Microsoft PowerShell",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Microsoft Project",
+      "Commodity Code": "43231507",
+      "Commodity Title": "Project management software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Microsoft Publisher",
+      "Commodity Code": "43232112",
+      "Commodity Title": "Desktop publishing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Microsoft SharePoint",
+      "Commodity Code": "43232202",
+      "Commodity Title": "Document management software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Microsoft SQL Server",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Microsoft SQL Server Integration Services SSIS",
+      "Commodity Code": "43232403",
+      "Commodity Title": "Enterprise application integration software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Microsoft SQL Server Reporting Services SSRS",
+      "Commodity Code": "43232305",
+      "Commodity Title": "Data base reporting software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Microsoft Visio",
+      "Commodity Code": "43231518",
+      "Commodity Title": "Process mapping and design software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Microsoft Visual Basic",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Microsoft Visual Basic for Applications VBA",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Microsoft Visual Basic Scripting Edition VBScript",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Microsoft Visual Basic.NET",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Microsoft Visual C# .NET",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Microsoft Visual InterDev",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Microsoft Visual SourceSafe",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Microsoft Visual Studio",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Microsoft Windows",
+      "Commodity Code": "43233004",
+      "Commodity Title": "Operating system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Microsoft Windows Server",
+      "Commodity Code": "43233004",
+      "Commodity Title": "Operating system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "MicroStrategy",
+      "Commodity Code": "43232314",
+      "Commodity Title": "Business intelligence and data analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "MongoDB",
+      "Commodity Code": "43232304",
+      "Commodity Title": "Data base management system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Moodle",
+      "Commodity Code": "43232502",
+      "Commodity Title": "Computer based training software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "MySQL",
+      "Commodity Code": "43232304",
+      "Commodity Title": "Data base management system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Nagios",
+      "Commodity Code": "43232801",
+      "Commodity Title": "Network monitoring software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Nearpod",
+      "Commodity Code": "43232505",
+      "Commodity Title": "Multi-media educational software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "NetSuite ERP",
+      "Commodity Code": "43231602",
+      "Commodity Title": "Enterprise resource planning ERP software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Node.js",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "NortonLifeLock cybersecurity software",
+      "Commodity Code": "43233205",
+      "Commodity Title": "Transaction security and virus protection software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "NoSQL",
+      "Commodity Code": "43232304",
+      "Commodity Title": "Data base management system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Nunjucks",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Objective C",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Oracle Business Intelligence Enterprise Edition",
+      "Commodity Code": "43232314",
+      "Commodity Title": "Business intelligence and data analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Oracle Database",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Oracle Eloqua",
+      "Commodity Code": "43232303",
+      "Commodity Title": "Customer relationship management CRM software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Oracle Fusion Applications",
+      "Commodity Code": "43231602",
+      "Commodity Title": "Enterprise resource planning ERP software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Oracle Fusion Middleware",
+      "Commodity Code": "43232403",
+      "Commodity Title": "Enterprise application integration software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Oracle Hyperion",
+      "Commodity Code": "43231602",
+      "Commodity Title": "Enterprise resource planning ERP software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Oracle Java",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Oracle Java 2 Platform Enterprise Edition J2EE",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Oracle JavaServer Pages JSP",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Oracle JD Edwards EnterpriseOne",
+      "Commodity Code": "43231602",
+      "Commodity Title": "Enterprise resource planning ERP software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Oracle JDBC",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Oracle PeopleSoft",
+      "Commodity Code": "43231602",
+      "Commodity Title": "Enterprise resource planning ERP software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Oracle PL/SQL",
+      "Commodity Code": "43232304",
+      "Commodity Title": "Data base management system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Oracle Primavera Enterprise Project Portfolio Management",
+      "Commodity Code": "43231507",
+      "Commodity Title": "Project management software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Oracle Solaris",
+      "Commodity Code": "43233004",
+      "Commodity Title": "Operating system software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Oracle WebLogic Server",
+      "Commodity Code": "43232701",
+      "Commodity Title": "Application server software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Perforce Helix software",
+      "Commodity Code": "43232401",
+      "Commodity Title": "Configuration management software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Perl",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "PhantomJS",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "PHP",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "PostgreSQL",
+      "Commodity Code": "43232311",
+      "Commodity Title": "Object oriented data base management software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Puppet",
+      "Commodity Code": "43232401",
+      "Commodity Title": "Configuration management software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Python",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Qlik Tech QlikView",
+      "Commodity Code": "43232314",
+      "Commodity Title": "Business intelligence and data analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Quest Erwin Data Modeler",
+      "Commodity Code": "43232310",
+      "Commodity Title": "Metadata management software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "R",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "React",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Red Hat Enterprise Linux",
+      "Commodity Code": "43233004",
+      "Commodity Title": "Operating system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Red Hat OpenShift",
+      "Commodity Code": "43232701",
+      "Commodity Title": "Application server software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Red Hat WildFly",
+      "Commodity Code": "43232701",
+      "Commodity Title": "Application server software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Relational database management software",
+      "Commodity Code": "43232304",
+      "Commodity Title": "Data base management system software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "RequireJS",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Ruby",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Ruby on Rails",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Salesforce software",
+      "Commodity Code": "43232303",
+      "Commodity Title": "Customer relationship management CRM software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Salesforce Visualforce",
+      "Commodity Code": "43232404",
+      "Commodity Title": "Graphical user interface development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "SAP Business Objects",
+      "Commodity Code": "43231602",
+      "Commodity Title": "Enterprise resource planning ERP software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "SAP Crystal Reports",
+      "Commodity Code": "43232305",
+      "Commodity Title": "Data base reporting software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "SAP software",
+      "Commodity Code": "43231602",
+      "Commodity Title": "Enterprise resource planning ERP software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "SAS",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Scala",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Screencast-O-Matic",
+      "Commodity Code": "43232103",
+      "Commodity Title": "Video creation and editing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Screencastify",
+      "Commodity Code": "43232103",
+      "Commodity Title": "Video creation and editing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Selenium",
+      "Commodity Code": "43232406",
+      "Commodity Title": "Program testing software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Shell script",
+      "Commodity Code": "43233004",
+      "Commodity Title": "Operating system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Sitecore CMS",
+      "Commodity Code": "43232201",
+      "Commodity Title": "Content workflow software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Skype",
+      "Commodity Code": "43232702",
+      "Commodity Title": "Desktop communications software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Slack",
+      "Commodity Code": "43233513",
+      "Commodity Title": "Cloud-based data access and sharing software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "SmugMug Flickr",
+      "Commodity Code": "43232102",
+      "Commodity Title": "Graphics or photo imaging software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Social media sites",
+      "Commodity Code": "43232107",
+      "Commodity Title": "Web page creation and editing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Splunk Enterprise",
+      "Commodity Code": "43232806",
+      "Commodity Title": "Cloud-based management software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Spring Boot",
+      "Commodity Code": "43232701",
+      "Commodity Title": "Application server software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Spring Framework",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Structured query language SQL",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Swift",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Tableau",
+      "Commodity Code": "43232314",
+      "Commodity Title": "Business intelligence and data analysis software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Teradata Database",
+      "Commodity Code": "43232304",
+      "Commodity Title": "Data base management system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "The MathWorks MATLAB",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Transact-SQL",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Travis",
+      "Commodity Code": "43232406",
+      "Commodity Title": "Program testing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Trimble SketchUp Pro",
+      "Commodity Code": "43232102",
+      "Commodity Title": "Graphics or photo imaging software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Ubuntu",
+      "Commodity Code": "43233004",
+      "Commodity Title": "Operating system software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Unified modeling language UML",
+      "Commodity Code": "43232407",
+      "Commodity Title": "Requirements analysis and system architecture software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "UNIX",
+      "Commodity Code": "43233004",
+      "Commodity Title": "Operating system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "UNIX Shell",
+      "Commodity Code": "43233004",
+      "Commodity Title": "Operating system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "UserZoom",
+      "Commodity Code": "43232406",
+      "Commodity Title": "Program testing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Vue.js",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "WeVideo",
+      "Commodity Code": "43232103",
+      "Commodity Title": "Video creation and editing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Wireshark",
+      "Commodity Code": "43232801",
+      "Commodity Title": "Network monitoring software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "YouTube",
+      "Commodity Code": "43232103",
+      "Commodity Title": "Video creation and editing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Zend Framework",
+      "Commodity Code": "43232408",
+      "Commodity Title": "Web platform development software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    }
+  ],
+  "Tools_Used": [
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Application servers",
+      "Commodity Code": "43211501",
+      "Commodity Title": "Computer server"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Desktop computers",
+      "Commodity Code": "43211507",
+      "Commodity Title": "Desktop computer"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Laptop computers",
+      "Commodity Code": "43211503",
+      "Commodity Title": "Notebook computer"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Personal computers",
+      "Commodity Code": "43211508",
+      "Commodity Title": "Personal computer"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Universal serial bus USB flash drives",
+      "Commodity Code": "43201813",
+      "Commodity Title": "High capacity removable media drives"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Example": "Web servers",
+      "Commodity Code": "43211501",
+      "Commodity Title": "Computer server"
+    }
+  ],
+  "Work_Styles": [
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.1.a",
+      "Element Name": "Innovation",
+      "Scale ID": "DR",
+      "Data Value": "1.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.1.a",
+      "Element Name": "Innovation",
+      "Scale ID": "WI",
+      "Data Value": "2.51",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.1.b",
+      "Element Name": "Achievement Orientation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.1.b",
+      "Element Name": "Achievement Orientation",
+      "Scale ID": "WI",
+      "Data Value": "1.71",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.1.c",
+      "Element Name": "Intellectual Curiosity",
+      "Scale ID": "DR",
+      "Data Value": "3.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.1.c",
+      "Element Name": "Intellectual Curiosity",
+      "Scale ID": "WI",
+      "Data Value": "2.08",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.1.d",
+      "Element Name": "Tolerance for Ambiguity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.1.d",
+      "Element Name": "Tolerance for Ambiguity",
+      "Scale ID": "WI",
+      "Data Value": "1.56",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.1.e",
+      "Element Name": "Initiative",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.1.e",
+      "Element Name": "Initiative",
+      "Scale ID": "WI",
+      "Data Value": "1.50",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.1.f",
+      "Element Name": "Adaptability",
+      "Scale ID": "DR",
+      "Data Value": "2.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.1.f",
+      "Element Name": "Adaptability",
+      "Scale ID": "WI",
+      "Data Value": "2.30",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.1.g",
+      "Element Name": "Self-Confidence",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.1.g",
+      "Element Name": "Self-Confidence",
+      "Scale ID": "WI",
+      "Data Value": "1.41",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.1.h",
+      "Element Name": "Perseverance",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.1.h",
+      "Element Name": "Perseverance",
+      "Scale ID": "WI",
+      "Data Value": "1.61",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.1.i",
+      "Element Name": "Leadership Orientation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.1.i",
+      "Element Name": "Leadership Orientation",
+      "Scale ID": "WI",
+      "Data Value": "0.64",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.2.a",
+      "Element Name": "Humility",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.2.a",
+      "Element Name": "Humility",
+      "Scale ID": "WI",
+      "Data Value": "0.32",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.2.b",
+      "Element Name": "Sincerity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.2.b",
+      "Element Name": "Sincerity",
+      "Scale ID": "WI",
+      "Data Value": "0.72",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.2.c",
+      "Element Name": "Empathy",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.2.c",
+      "Element Name": "Empathy",
+      "Scale ID": "WI",
+      "Data Value": "0.84",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.2.d",
+      "Element Name": "Cooperation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.2.d",
+      "Element Name": "Cooperation",
+      "Scale ID": "WI",
+      "Data Value": "1.88",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.2.e",
+      "Element Name": "Optimism",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.2.e",
+      "Element Name": "Optimism",
+      "Scale ID": "WI",
+      "Data Value": "0.59",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.2.f",
+      "Element Name": "Social Orientation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.2.f",
+      "Element Name": "Social Orientation",
+      "Scale ID": "WI",
+      "Data Value": "1.11",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.3.a",
+      "Element Name": "Cautiousness",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.3.a",
+      "Element Name": "Cautiousness",
+      "Scale ID": "WI",
+      "Data Value": "0.77",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.3.b",
+      "Element Name": "Attention to Detail",
+      "Scale ID": "DR",
+      "Data Value": "4.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.3.b",
+      "Element Name": "Attention to Detail",
+      "Scale ID": "WI",
+      "Data Value": "2.57",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.3.c",
+      "Element Name": "Dependability",
+      "Scale ID": "DR",
+      "Data Value": "5.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.3.c",
+      "Element Name": "Dependability",
+      "Scale ID": "WI",
+      "Data Value": "2.03",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.3.d",
+      "Element Name": "Integrity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.3.d",
+      "Element Name": "Integrity",
+      "Scale ID": "WI",
+      "Data Value": "0.89",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.4.a",
+      "Element Name": "Stress Tolerance",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.4.a",
+      "Element Name": "Stress Tolerance",
+      "Scale ID": "WI",
+      "Data Value": "1.16",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.4.b",
+      "Element Name": "Self-Control",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "15-1255.00",
+      "Element ID": "1.D.4.b",
+      "Element Name": "Self-Control",
+      "Scale ID": "WI",
+      "Data Value": "0.85",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    }
+  ]
+}

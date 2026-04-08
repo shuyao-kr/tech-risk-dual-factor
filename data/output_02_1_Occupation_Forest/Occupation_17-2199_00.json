@@ -1,0 +1,207 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "17-2199.00",
+    "Title": "Engineers, All Other",
+    "Description": "All engineers not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "17-2199.00",
+      "Alternate Title": "Application Engineer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-2199.00",
+      "Alternate Title": "Bioengineer",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "17-2199.00",
+      "Alternate Title": "Biomedical Engineer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "17-2199.00",
+      "Alternate Title": "Coastal Engineer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-2199.00",
+      "Alternate Title": "Commercial Engineer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-2199.00",
+      "Alternate Title": "Consulting Engineer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-2199.00",
+      "Alternate Title": "Corrosion Control Engineer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-2199.00",
+      "Alternate Title": "Design Engineer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-2199.00",
+      "Alternate Title": "Director Engineering",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "17-2199.00",
+      "Alternate Title": "Distribution Engineer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-2199.00",
+      "Alternate Title": "Engineer",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "17-2199.00",
+      "Alternate Title": "Engineering Analyst",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-2199.00",
+      "Alternate Title": "Engineering Consultant",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "17-2199.00",
+      "Alternate Title": "Full Stack Engineer",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "17-2199.00",
+      "Alternate Title": "Hydrodynamicist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-2199.00",
+      "Alternate Title": "Maintainability Engineer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "17-2199.00",
+      "Alternate Title": "Mathematical Engineer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-2199.00",
+      "Alternate Title": "Metrologist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-2199.00",
+      "Alternate Title": "Nanotechnologist",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "17-2199.00",
+      "Alternate Title": "Ocean Engineer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-2199.00",
+      "Alternate Title": "Optical Engineer",
+      "Short Title": null,
+      "Source(s)": "04,08"
+    },
+    {
+      "O*NET-SOC Code": "17-2199.00",
+      "Alternate Title": "Ordnance Engineer",
+      "Short Title": null,
+      "Source(s)": "04,08"
+    },
+    {
+      "O*NET-SOC Code": "17-2199.00",
+      "Alternate Title": "Packaging Engineer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "17-2199.00",
+      "Alternate Title": "Photographic Engineer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "17-2199.00",
+      "Alternate Title": "Photonics Engineer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-2199.00",
+      "Alternate Title": "Reliability Engineer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "17-2199.00",
+      "Alternate Title": "Salvage Engineer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-2199.00",
+      "Alternate Title": "Service Engineer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-2199.00",
+      "Alternate Title": "Staff Field Engineer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-2199.00",
+      "Alternate Title": "Technical Engineer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-2199.00",
+      "Alternate Title": "Technical Testing Engineer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-2199.00",
+      "Alternate Title": "Testing Engineer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-2199.00",
+      "Alternate Title": "Traffic Engineer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    }
+  ]
+}

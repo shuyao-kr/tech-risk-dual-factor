@@ -1,0 +1,543 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "47-4099.00",
+    "Title": "Construction and Related Workers, All Other",
+    "Description": "All construction and related workers not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Aluminum Pool Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Architectural and Ornamental Ironworker",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Asphalt Dauber",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Asphalt Heater Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Asphalt Heater Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Awning Erector",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Awning Hanger",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Awning Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Blind Hanger",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Blind Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Building Dismantler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Building Mover",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Building Wrecker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Burner Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Clay House Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Clay Structure Builder and Servicer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Concrete Buildings Assembler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Concrete Fence Builder",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Conduit Mechanic",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Cradle Placer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Cribber",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Cribbing Setter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Derrick Builder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Drapery Hanger",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Drapery Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Firestop/Containment Worker",
+      "Short Title": null,
+      "Source(s)": "03"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Grade Setter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Hanging Flags Decorator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Hazardous Waste Material Technician",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Hazardous Waste Materials Technician",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Home Builder",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "House Builder",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "House Mover",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "House Shorer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "House Wrecker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Hydraulic-Jack Adjuster",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Inflatable Buildings Laminator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Joint Runner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Joint Yarner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Laminating Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Laminator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Leadite Man",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Leadite Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Leadman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Lift-Slab Operator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Ornamental Iron Worker",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Ornamental Iron Worker Apprentice",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Ornamental Ironworker",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Pipe Cleaning and Priming Machine Operator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Pipe Wrapping Machine Operator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Pipeliner",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Pool Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Poured Concrete Wall Technician",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Refractory Specialist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Reinforcing Steel Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Shade Hanger",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Shorer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Sign Erector",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Sign Maintenance",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Slip Mixer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Sloper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Slurry Blender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Slurry Man",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Slurry Tank Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Slurry Tank Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Slurry Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Solar Panel Technician",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Steamblaster",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Steel Post Installer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Steeple Jack",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Stone Repairer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Streets and Buildings Decorator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Tar Boiler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Tar Heater",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Tele-Grout Sewer Line Repairer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Tie Man",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Tie Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Tile Layer Drainage",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Tradeshow Worker",
+      "Short Title": null,
+      "Source(s)": "03,08"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Tuck Pointer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Venetian Blind Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Venetian Blind Mechanic",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Venetian Blind Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Wall Man",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Wall Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Waterproofer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Window Shade Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Workgroup Leader",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "47-4099.00",
+      "Alternate Title": "Wrecker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    }
+  ]
+}

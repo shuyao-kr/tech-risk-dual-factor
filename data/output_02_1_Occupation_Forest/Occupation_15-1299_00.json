@@ -1,0 +1,117 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "15-1299.00",
+    "Title": "Computer Occupations, All Other",
+    "Description": "All computer occupations not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "15-1299.00",
+      "Alternate Title": "Artificial Intelligence Specialist",
+      "Short Title": null,
+      "Source(s)": "04,06,07"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.00",
+      "Alternate Title": "Business Consultant",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.00",
+      "Alternate Title": "Computer Console Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.00",
+      "Alternate Title": "Computer Laboratory Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.00",
+      "Alternate Title": "Computer Operator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.00",
+      "Alternate Title": "Computer or Computer Laboratory Technician",
+      "Short Title": null,
+      "Source(s)": "04,06,07"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.00",
+      "Alternate Title": "Computer Peripheral Equipment Operator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.00",
+      "Alternate Title": "Computer Systems Hardware Analyst",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.00",
+      "Alternate Title": "Content Manager",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.00",
+      "Alternate Title": "Data Center Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.00",
+      "Alternate Title": "Data Center Technician",
+      "Short Title": null,
+      "Source(s)": "01"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.00",
+      "Alternate Title": "E-Commerce Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.00",
+      "Alternate Title": "General Information Technology Specialist",
+      "Short Title": null,
+      "Source(s)": "07"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.00",
+      "Alternate Title": "Information Systems Technician",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.00",
+      "Alternate Title": "Information Technology Consultant",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.00",
+      "Alternate Title": "Multimedia Developer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.00",
+      "Alternate Title": "Security Consultant",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "15-1299.00",
+      "Alternate Title": "Technology Consultant",
+      "Short Title": null,
+      "Source(s)": "10"
+    }
+  ]
+}

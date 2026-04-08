@@ -1,0 +1,105 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "53-3099.00",
+    "Title": "Motor Vehicle Operators, All Other",
+    "Description": "All motor vehicle operators not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "53-3099.00",
+      "Alternate Title": "Assembly Line Driver",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-3099.00",
+      "Alternate Title": "Car Deliverer",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "53-3099.00",
+      "Alternate Title": "Car Driver",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "53-3099.00",
+      "Alternate Title": "Delivery Motorcycle Driver",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-3099.00",
+      "Alternate Title": "Ice-Resurfacing Machine Operators",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "53-3099.00",
+      "Alternate Title": "Leaf Sucker Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-3099.00",
+      "Alternate Title": "Motorcycle Deliverer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-3099.00",
+      "Alternate Title": "Motorcycle Delivery Driver",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-3099.00",
+      "Alternate Title": "New Autos Delivery Driver",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-3099.00",
+      "Alternate Title": "Power Sweeper Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-3099.00",
+      "Alternate Title": "Roads and Parking Lots Sweeper-Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-3099.00",
+      "Alternate Title": "Starting Gate Driver",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "53-3099.00",
+      "Alternate Title": "Street Cleaning Equipment Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-3099.00",
+      "Alternate Title": "Street Sweeper Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-3099.00",
+      "Alternate Title": "Sweeper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "53-3099.00",
+      "Alternate Title": "Tractor Sweeper Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    }
+  ]
+}

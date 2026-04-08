@@ -1,0 +1,1059 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "53-7199.00",
+    "Title": "Material Moving Workers, All Other",
+    "Description": "All material moving workers not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Barge Loader",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Board Stacker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Boat Hoist Operator Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Boat Loader",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Boat Loader Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Bobbin Hauler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Bobbin Trucker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Brick Setter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Brick Wheeler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Bucket Operator",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Bull Chain Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Cage Loader",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Cage Unloader",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Cager Operator",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Canal Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Car Dropper",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Car Dumper Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Car Mover",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Car Runner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Car Shifter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Car Trimmer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Carrier",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Cat Wagon Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Cement Boat and Barge Loader",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Chain Hooker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Charge Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Chip Unloader",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Chute Loader",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Clay Carman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Clay Transporter",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Cloth Carrier",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Cloth Hauler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Coal Carrier",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Coal Equipment Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Coal Handler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Coal Screener",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Coal Whipper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Coke Wheeler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Collector",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Cone Trucker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Cooker Loader",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Crane Chaser",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Crane Follower",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Crane Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Crane Hooker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Derrick Follower",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Distributor",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Ditch Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Dock Hand",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Dope Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Dragline Operator Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Dragman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Drayman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Dredge or Barge Shore Hand",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Dropper",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Drum Carrier",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Dry House Wheeler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Dump Operator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Dumpcart Driver",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Dumper",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Dumping-Machine Operator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Elevator Attendant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Elevator Conductor",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Elevator Dispatcher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Elevator Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Elevator Pilot",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Elevator Runner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Elevator Starter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Elevator Supervisor",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Ferryboat Operator Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Fish Bailer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Flumer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Freight Elevator Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Freight Trucker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Gravel Wheeler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Hack Driver",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Hand Trucker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Hauler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Headman",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Heavy Equipment Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Heavy Truck Driver",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Hitcher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Hogshead Dumper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Hoisting Laborer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Horses or Mules Teamster",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Inspector of Dredging",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Kiln Transfer Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Lander",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Lead Cargo Mover",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Lead Cargoman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Line Mover",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Load Dropper",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Loader Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Loading Machine Operator Helper",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Log Hooker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Log Snaker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Logger, Driving Horses",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Longshore Equipment Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Lowerator Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Machine Stacker",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Malt House Loader",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Malthouse Laborer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Manganese Wheeler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Manipulator Operator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Material Handling Equipment Longshoreman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Material Handling Equipment Stevedore",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Material Movers",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Metal Buggy Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Monorail Car Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Monorail Hooker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Moveman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Mule Driver",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Mule Packer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Pack Master",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Package Pick Up",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Packer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Palletizer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Passenger Elevator Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Pick Up",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Pigment Pusher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Production Supply Equipment Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Rack Carrier",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Rackman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Rail Tractor Operator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Rider",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Roll Handler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Roll Hauler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Roll Scale Man",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Roll Scale Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Roll Trucker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Routing Equipment Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Ship Loader",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Shovel Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Silo Man",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Silo Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Silo Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Silo Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Skip Loader",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Skip Operator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Skip Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Slab Depiler Operator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Slag Wheeler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Snaker, Driving Horses",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Spool Carrier",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Spool Hauler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Spool Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Stacker and Sorter Operator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Staker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Storer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Stower",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Suction Worker",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Teamster",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Tipple Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Tipple Tender",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Tipple Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Top Carrier",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Transfer Car Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Transfer Man",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Transfer Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Trolley Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Truckman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Utility Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Wagon Person",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Waste Disposal Attendant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Water Carter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Water Hauler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Water Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Wharf Tender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Wharf Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Wheeler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Windlasser",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Wire Wheeler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Yarn Man",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Yarn Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "53-7199.00",
+      "Alternate Title": "Zanjero",
+      "Short Title": null,
+      "Source(s)": "06"
+    }
+  ]
+}

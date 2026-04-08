@@ -1,0 +1,81 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "29-9099.00",
+    "Title": "Healthcare Practitioners and Technical Workers, All Other",
+    "Description": "All healthcare practitioners and technical workers not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "29-9099.00",
+      "Alternate Title": "Central Supply Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-9099.00",
+      "Alternate Title": "Child Health Associate",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-9099.00",
+      "Alternate Title": "Drug Coordinator",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "29-9099.00",
+      "Alternate Title": "Extracorporeal Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-9099.00",
+      "Alternate Title": "Health Service Coordinator",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "29-9099.00",
+      "Alternate Title": "Kinesiologist",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "29-9099.00",
+      "Alternate Title": "Medical Consultant",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-9099.00",
+      "Alternate Title": "Pheresis Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-9099.00",
+      "Alternate Title": "Podiatric Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-9099.00",
+      "Alternate Title": "Traditional Chinese Herbalist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "29-9099.00",
+      "Alternate Title": "Transplant Coordinator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-9099.00",
+      "Alternate Title": "Utilization Review Coordinator",
+      "Short Title": null,
+      "Source(s)": "08"
+    }
+  ]
+}

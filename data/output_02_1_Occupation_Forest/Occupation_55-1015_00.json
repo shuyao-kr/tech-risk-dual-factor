@@ -1,0 +1,441 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "55-1015.00",
+    "Title": "Command and Control Center Officers",
+    "Description": "Manage the operation of communications, detection, and weapons systems essential for controlling air, ground, and naval operations. Duties include managing critical communication links between air, naval, and ground forces; formulating and implementing emergency plans for natural and wartime disasters; coordinating emergency response teams and agencies; evaluating command center information and need for high-level military and government reporting; managing the operation of surveillance and detection systems; providing technical information and advice on capabilities and operational readiness; and directing operation of weapons targeting, firing, and launch computer systems."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "AADC Plans Staff Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Advisor to Command in Combat",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Air Battle Manager",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Air Control/Anti-Air Warfare Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Air Defense Control Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Air Intercept Controller Supervisor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Air Liaison and Special Staff",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Air Support Control Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Anti-Air Warfare Operations Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Antisubmarine Classification and Analysis Officer, Aviation",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "AOC AADC Chief of Operations Staff Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "AOC AADC Director and Chief of Plans Staff Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "AOC AADC Operations Staff Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Aoc Airspace Control Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Aoc Director Combat Operations Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Aoc Director Combat Plans Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "AOC Director Intelligence Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Aoc Information Operations Staff Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Aoc Operations - Air Mobility / Logistics Chief",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Aoc Operations - Air Mobility / Logistics Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Aoc Operations - Combat Search And Rescue Chief",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Aoc Operations - Combat Search And Rescue Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Aoc Operations - Defensive Operations Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Aoc Operations - Intelligence Chief",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Aoc Operations - Intelligence Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Aoc Operations - Naval And Amphibious Liaison Element Afloat Planning Liaison",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Aoc Operations - Naval And Amphibious Liaison Element Member",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Aoc Operations - Offensive Operations Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Aoc Operations - Special Operations Chief",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Aoc Operations - Special Operations Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Aoc Operations - Time Sensitive / Critical Targeting Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Aoc Operations - Time Sensitive / Critical Targeting Officer Chief",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Aoc Plans - Air Task Order / Air Control Order Production Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Aoc Plans - Guidance Apportionment And Targeting Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Aoc Plans - Guidance Apportionment And Targeting Officer Chief",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "AOC Plans - Intelligence Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "AOC Plans - Intelligence Officer Chief",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "AOC Plans - Master Air Attack Planning Assistant Chief",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Aoc Plans - Master Air Attack Planning Chief",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Aoc Plans - Master Air Attack Planning Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Aoc Strategy Plans And Operational Assessment Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Aoc Strategy Plans And Operational Assessment Officer Chief",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "C4 Planner",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Carrier Airborne Combat Information Center Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Combat Control Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Combat Information Center Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Combat Systems Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Command and Control",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Command and Control Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Command and Control Systems Integrator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Command, Control, Communications, Computers and Intelligence (C4I) Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Force Deployment Planning and Execution Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Forward Air Controller/Air Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Information Management Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Joint Terminal Attack Controller Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Marine Air Ground Task Force (MAGTF) Planners",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Military Analyst",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Naval Tactical Data System--Combat Information Center Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Naval Tactical Data System--Combat Information Center Watch Officer, Carrier Controlled Approach Controller",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Naval Tactical Data System--Combat Information Center Watch Officer, General",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Offshore Control and Surveillance System Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Operations Control Center Briefing Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Operations Officer, Afloat (Naval Tactical Data Systems)",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Relocatable Over-the-Horizon Radar Watch Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Senior Air Director (SAD)",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Staff Combat Information Center Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Staff Command and Control Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Staff Electronic Warfare Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Staff Operations Command Center Watch Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Staff Readiness Officer (Combat Information Center)",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Strategist",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "55-1015.00",
+      "Alternate Title": "Surveillance Sensor Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    }
+  ]
+}

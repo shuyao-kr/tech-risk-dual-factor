@@ -1,0 +1,669 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "45-2099.00",
+    "Title": "Agricultural Workers, All Other",
+    "Description": "All agricultural workers not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Agriculture Worker",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Bark Spudder",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Billet Cutter",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Brush Clearing Laborer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Brush Cutter",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Brusher",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Cant Hooker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Canter",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Carbider",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Cat Swamper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Catcher",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Chainer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Choke Setter",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Choker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Choker Hooker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Chopper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Chore Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Chute Feeder",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Chute Greaser",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Climber",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Crane Chaser",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Crane Follower",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Crane Hooker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Cream Dumper",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Crop Scout",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Cross Tie Cutter",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Crosscutter",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Cut Off Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Cutter",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Dam Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Dam Tender",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Delivery Driver",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Derrick Follower",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Disease and Insect Control Field Inspector",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Dogger",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Driver",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Drum Puller",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Expedition Supervisor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Feed Mixer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Feeder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Forestry Hunter",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Forestry Workers",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Gopher",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Gopherman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Grab Driver",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Grab Hooker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Grab Jack Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Grab Setter",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Grappler",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Ground Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Gutterman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Irrigation Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Laborer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Landscape and Yardwork Laborer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Lint Cleaner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Livestock Exhibitor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Livestock Showman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Mule Rider",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Predatory Animal Exterminator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Predatory Animal Hunter",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Predatory Animal Trapper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Predatory Game Hunter",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Predatory Hunter",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Puller",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Pulp Piler",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Rider",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "River Driver",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "River Rat",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Riverman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Road Builder",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Road Monkey",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Scalper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Scout",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Seafood Harvester",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Shake Cutter",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Signaler",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Skid Adzer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Skid Road Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Skidder",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Skidway Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Skinner",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Slackman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Slipper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Sniper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Snubber",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Splitter",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Spool Tender",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Spudder",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Squirrel Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Stave Block Roller",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Stave Block Splitter",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Stock Cutter",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Straw Boss",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Stull Hewer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Stumper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Swamper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Tailer In",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Tanbark Laborer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Tie Bucker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Tie Carrier",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Tie Cutter",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Tie Hacker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Tie Sawyer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Trailer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Waterman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Weed Inspector",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Whistler",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Worm Picker",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Yard Laborer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "45-2099.00",
+      "Alternate Title": "Yardman",
+      "Short Title": null,
+      "Source(s)": "04"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "37-3019.00",
+    "Title": "Grounds Maintenance Workers, All Other",
+    "Description": "All grounds maintenance workers not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "37-3019.00",
+      "Alternate Title": "Campground Attendant",
+      "Short Title": null,
+      "Source(s)": "04,08"
+    },
+    {
+      "O*NET-SOC Code": "37-3019.00",
+      "Alternate Title": "Cemetery Worker",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "37-3019.00",
+      "Alternate Title": "Chimney Sweeper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "37-3019.00",
+      "Alternate Title": "Disease Control Inspector",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "37-3019.00",
+      "Alternate Title": "Garden Worker",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "37-3019.00",
+      "Alternate Title": "Insect Control Inspector",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "37-3019.00",
+      "Alternate Title": "Special Effects and Instruction Models Gardener",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "37-3019.00",
+      "Alternate Title": "Trail Construction Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "37-3019.00",
+      "Alternate Title": "Trail Maintenance Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "37-3019.00",
+      "Alternate Title": "Trailhead Construction Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "37-3019.00",
+      "Alternate Title": "Trailhead Maintenance Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "37-3019.00",
+      "Alternate Title": "Tree Trimmer Helper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "37-3019.00",
+      "Alternate Title": "Weed Control Inspector",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    }
+  ]
+}

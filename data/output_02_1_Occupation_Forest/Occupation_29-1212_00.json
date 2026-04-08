@@ -1,0 +1,1176 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "29-1212.00",
+    "Title": "Cardiologists",
+    "Description": "Diagnose, treat, manage, and prevent diseases or conditions of the cardiovascular system. May further subspecialize in interventional procedures (e.g., balloon angioplasty and stent placement), echocardiography, or electrophysiology."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Alternate Title": "APP (Advanced Practice Provider)",
+      "Short Title": "APP",
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Alternate Title": "Cardiac Specialist",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Alternate Title": "Cardiologist",
+      "Short Title": null,
+      "Source(s)": "08,10"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Alternate Title": "Cardiology Non-Invasive Physician",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Alternate Title": "Cardiology Physician",
+      "Short Title": null,
+      "Source(s)": "08,10"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Alternate Title": "DO Physician (Doctor of Osteopathic Medicine Physician)",
+      "Short Title": "DO Physician",
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Alternate Title": "Electrophysiology Cardiologist",
+      "Short Title": null,
+      "Source(s)": "04,08"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Alternate Title": "General Cardiologist",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Alternate Title": "Heart Failure Cardiologist",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Alternate Title": "Interventional Cardiologist",
+      "Short Title": null,
+      "Source(s)": "04,08"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Alternate Title": "Interventional Cardiology Physician",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Alternate Title": "Invasive Cardiologist",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Alternate Title": "Medical Doctor (MD)",
+      "Short Title": "MD",
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Alternate Title": "Non-Invasive Cardiologist",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Alternate Title": "Noninvasive Cardiologist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Alternate Title": "Pediatric Cardiologist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Alternate Title": "Physician",
+      "Short Title": null,
+      "Source(s)": "08"
+    }
+  ],
+  "Interests": [
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.B.1.a",
+      "Element Name": "Realistic",
+      "Scale ID": "OI",
+      "Data Value": "4.96",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.B.1.b",
+      "Element Name": "Investigative",
+      "Scale ID": "OI",
+      "Data Value": "6.87",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.B.1.c",
+      "Element Name": "Artistic",
+      "Scale ID": "OI",
+      "Data Value": "1.15",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.B.1.d",
+      "Element Name": "Social",
+      "Scale ID": "OI",
+      "Data Value": "4.73",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.B.1.e",
+      "Element Name": "Enterprising",
+      "Scale ID": "OI",
+      "Data Value": "2.28",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.B.1.f",
+      "Element Name": "Conventional",
+      "Scale ID": "OI",
+      "Data Value": "4.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.B.1.g",
+      "Element Name": "First Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "2.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.B.1.h",
+      "Element Name": "Second Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "1.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.B.1.i",
+      "Element Name": "Third Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "4.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    }
+  ],
+  "Job_Zones": [
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Job Zone": "5",
+      "Date": "11/2021",
+      "Domain Source": "Analyst - Preliminary"
+    }
+  ],
+  "Related_Occupations": [
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Related O*NET-SOC Code": "29-1243.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "1"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Related O*NET-SOC Code": "29-1216.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "2"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Related O*NET-SOC Code": "29-1211.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "3"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Related O*NET-SOC Code": "29-1229.03",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "4"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Related O*NET-SOC Code": "29-1214.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "5"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Related O*NET-SOC Code": "29-1224.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "6"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Related O*NET-SOC Code": "29-1217.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "7"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Related O*NET-SOC Code": "29-1241.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "8"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Related O*NET-SOC Code": "29-1242.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "9"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Related O*NET-SOC Code": "29-1215.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "10"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Related O*NET-SOC Code": "29-2031.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "11"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Related O*NET-SOC Code": "29-1229.04",
+      "Relatedness Tier": "Supplemental",
+      "Index": "12"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Related O*NET-SOC Code": "29-1218.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "13"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Related O*NET-SOC Code": "29-1229.01",
+      "Relatedness Tier": "Supplemental",
+      "Index": "14"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Related O*NET-SOC Code": "29-1221.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "15"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Related O*NET-SOC Code": "29-1213.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "16"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Related O*NET-SOC Code": "29-1071.01",
+      "Relatedness Tier": "Supplemental",
+      "Index": "17"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Related O*NET-SOC Code": "29-1071.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "18"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Related O*NET-SOC Code": "29-1141.01",
+      "Relatedness Tier": "Supplemental",
+      "Index": "19"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Related O*NET-SOC Code": "29-1171.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "20"
+    }
+  ],
+  "Task_Statements": [
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22689",
+      "Task": "Administer emergency cardiac care for life-threatening heart problems, such as cardiac arrest and heart attack.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "12/2025",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22690",
+      "Task": "Advise patients and community members concerning diet, activity, hygiene, or disease prevention.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "12/2025",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22691",
+      "Task": "Answer questions that patients have about their health and well-being.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "12/2025",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22692",
+      "Task": "Calculate valve areas from blood flow velocity measurements.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "12/2025",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22693",
+      "Task": "Compare measurements of heart wall thickness and chamber sizes to standards to identify abnormalities, using the results of an echocardiogram.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "12/2025",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22694",
+      "Task": "Conduct electrocardiogram (EKG), phonocardiogram, echocardiogram, or other cardiovascular tests to record patients' cardiac activity, using specialized electronic test equipment, recording devices, or laboratory instruments.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "12/2025",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22695",
+      "Task": "Conduct exercise electrocardiogram tests to monitor cardiovascular activity under stress.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "12/2025",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22696",
+      "Task": "Conduct research to develop or test medications, treatments, or procedures that prevent or control disease or injury.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "12/2025",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22697",
+      "Task": "Conduct tests of the pulmonary system, using a spirometer or other respiratory testing equipment.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "12/2025",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22698",
+      "Task": "Design and explain treatment plans, based on patient information such as medical history, reports, and examination results.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "12/2025",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22699",
+      "Task": "Diagnose cardiovascular conditions, using cardiac catheterization.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "12/2025",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22700",
+      "Task": "Diagnose medical conditions of patients, using records, reports, test results, or examination information.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "12/2025",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22701",
+      "Task": "Explain procedures and discuss test results or prescribed treatments with patients.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "12/2025",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22702",
+      "Task": "Inject contrast media into patients' blood vessels.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "12/2025",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22704",
+      "Task": "Monitor patients' conditions and progress, and reevaluate treatments, as necessary.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "12/2025",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22705",
+      "Task": "Observe ultrasound display screen, and listen to signals to record vascular information, such as blood pressure, limb volume changes, oxygen saturation, and cerebral circulation.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "12/2025",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22706",
+      "Task": "Obtain and record patient information, including patient identification, medical history, and examination results.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "12/2025",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22707",
+      "Task": "Operate diagnostic imaging equipment to produce contrast-enhanced radiographs of heart and cardiovascular system.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "12/2025",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22708",
+      "Task": "Order medical tests, such as echocardiograms, electrocardiograms, and angiograms.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "12/2025",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22709",
+      "Task": "Perform minimally invasive surgical procedures, such as implanting pacemakers and defibrillators.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "12/2025",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22710",
+      "Task": "Perform vascular procedures, such as balloon angioplasty and stents.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "12/2025",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22711",
+      "Task": "Prescribe heart medication to treat or prevent heart problems.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "12/2025",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22712",
+      "Task": "Recommend surgeons or surgical procedures.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "12/2025",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22713",
+      "Task": "Supervise or train cardiology technologists or students.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "12/2025",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22714",
+      "Task": "Talk to other physicians about patients to create a treatment plan.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "12/2025",
+      "Domain Source": "Analyst"
+    }
+  ],
+  "Tasks_to_DWAs": [
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22689",
+      "DWA ID": "4.A.4.a.5.I07.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22690",
+      "DWA ID": "4.A.4.b.6.I01.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22690",
+      "DWA ID": "4.A.4.b.6.I06.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22691",
+      "DWA ID": "4.A.4.b.6.I01.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22692",
+      "DWA ID": "4.A.2.a.4.I06.D05",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22693",
+      "DWA ID": "4.A.2.a.4.I06.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22694",
+      "DWA ID": "4.A.1.b.2.I01.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22694",
+      "DWA ID": "4.A.3.a.3.I04.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22695",
+      "DWA ID": "4.A.1.b.2.I01.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22696",
+      "DWA ID": "4.A.1.a.1.I19.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22697",
+      "DWA ID": "4.A.1.b.2.I01.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22697",
+      "DWA ID": "4.A.3.a.3.I04.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22698",
+      "DWA ID": "4.A.2.b.2.I01.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22698",
+      "DWA ID": "4.A.4.a.1.I05.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22699",
+      "DWA ID": "4.A.1.b.2.I01.D05",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22700",
+      "DWA ID": "4.A.2.a.4.I06.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22701",
+      "DWA ID": "4.A.4.a.1.I05.D05",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22702",
+      "DWA ID": "4.A.4.a.5.I03.D10",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22704",
+      "DWA ID": "4.A.1.a.2.I05.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22705",
+      "DWA ID": "4.A.2.a.1.I06.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22706",
+      "DWA ID": "4.A.1.a.1.I12.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22706",
+      "DWA ID": "4.A.3.b.6.I11.D04",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22707",
+      "DWA ID": "4.A.3.a.3.I04.D04",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22708",
+      "DWA ID": "4.A.4.c.3.I02.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22709",
+      "DWA ID": "4.A.4.a.5.I12.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22710",
+      "DWA ID": "4.A.4.a.5.I12.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22711",
+      "DWA ID": "4.A.4.c.3.I06.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22712",
+      "DWA ID": "4.A.4.a.5.I01.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22713",
+      "DWA ID": "4.A.4.b.3.I06.D08",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22713",
+      "DWA ID": "4.A.4.b.4.I01.D14",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Task ID": "22714",
+      "DWA ID": "4.A.4.a.2.I05.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    }
+  ],
+  "Technology_Skills": [
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Example": "Epic Systems",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Example": "MEDITECH software",
+      "Commodity Code": "43232610",
+      "Commodity Title": "Medical software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Example": "Watchman Monitoring",
+      "Commodity Code": "43233205",
+      "Commodity Title": "Transaction security and virus protection software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    }
+  ],
+  "Work_Styles": [
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.1.a",
+      "Element Name": "Innovation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.1.a",
+      "Element Name": "Innovation",
+      "Scale ID": "WI",
+      "Data Value": "1.63",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.1.b",
+      "Element Name": "Achievement Orientation",
+      "Scale ID": "DR",
+      "Data Value": "5.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.1.b",
+      "Element Name": "Achievement Orientation",
+      "Scale ID": "WI",
+      "Data Value": "2.42",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.1.c",
+      "Element Name": "Intellectual Curiosity",
+      "Scale ID": "DR",
+      "Data Value": "7.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.1.c",
+      "Element Name": "Intellectual Curiosity",
+      "Scale ID": "WI",
+      "Data Value": "2.63",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.1.d",
+      "Element Name": "Tolerance for Ambiguity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.1.d",
+      "Element Name": "Tolerance for Ambiguity",
+      "Scale ID": "WI",
+      "Data Value": "1.64",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.1.e",
+      "Element Name": "Initiative",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.1.e",
+      "Element Name": "Initiative",
+      "Scale ID": "WI",
+      "Data Value": "1.72",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.1.f",
+      "Element Name": "Adaptability",
+      "Scale ID": "DR",
+      "Data Value": "2.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.1.f",
+      "Element Name": "Adaptability",
+      "Scale ID": "WI",
+      "Data Value": "2.13",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.1.g",
+      "Element Name": "Self-Confidence",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.1.g",
+      "Element Name": "Self-Confidence",
+      "Scale ID": "WI",
+      "Data Value": "1.90",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.1.h",
+      "Element Name": "Perseverance",
+      "Scale ID": "DR",
+      "Data Value": "1.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.1.h",
+      "Element Name": "Perseverance",
+      "Scale ID": "WI",
+      "Data Value": "2.42",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.1.i",
+      "Element Name": "Leadership Orientation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.1.i",
+      "Element Name": "Leadership Orientation",
+      "Scale ID": "WI",
+      "Data Value": "1.70",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.2.a",
+      "Element Name": "Humility",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.2.a",
+      "Element Name": "Humility",
+      "Scale ID": "WI",
+      "Data Value": "0.50",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.2.b",
+      "Element Name": "Sincerity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.2.b",
+      "Element Name": "Sincerity",
+      "Scale ID": "WI",
+      "Data Value": "1.72",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.2.c",
+      "Element Name": "Empathy",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.2.c",
+      "Element Name": "Empathy",
+      "Scale ID": "WI",
+      "Data Value": "1.95",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.2.d",
+      "Element Name": "Cooperation",
+      "Scale ID": "DR",
+      "Data Value": "6.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.2.d",
+      "Element Name": "Cooperation",
+      "Scale ID": "WI",
+      "Data Value": "2.22",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.2.e",
+      "Element Name": "Optimism",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.2.e",
+      "Element Name": "Optimism",
+      "Scale ID": "WI",
+      "Data Value": "0.98",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.2.f",
+      "Element Name": "Social Orientation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.2.f",
+      "Element Name": "Social Orientation",
+      "Scale ID": "WI",
+      "Data Value": "1.70",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.3.a",
+      "Element Name": "Cautiousness",
+      "Scale ID": "DR",
+      "Data Value": "8.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.3.a",
+      "Element Name": "Cautiousness",
+      "Scale ID": "WI",
+      "Data Value": "2.62",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.3.b",
+      "Element Name": "Attention to Detail",
+      "Scale ID": "DR",
+      "Data Value": "10.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.3.b",
+      "Element Name": "Attention to Detail",
+      "Scale ID": "WI",
+      "Data Value": "3.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.3.c",
+      "Element Name": "Dependability",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.3.c",
+      "Element Name": "Dependability",
+      "Scale ID": "WI",
+      "Data Value": "2.93",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.3.d",
+      "Element Name": "Integrity",
+      "Scale ID": "DR",
+      "Data Value": "9.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.3.d",
+      "Element Name": "Integrity",
+      "Scale ID": "WI",
+      "Data Value": "2.55",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.4.a",
+      "Element Name": "Stress Tolerance",
+      "Scale ID": "DR",
+      "Data Value": "3.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.4.a",
+      "Element Name": "Stress Tolerance",
+      "Scale ID": "WI",
+      "Data Value": "2.67",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.4.b",
+      "Element Name": "Self-Control",
+      "Scale ID": "DR",
+      "Data Value": "4.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "29-1212.00",
+      "Element ID": "1.D.4.b",
+      "Element Name": "Self-Control",
+      "Scale ID": "WI",
+      "Data Value": "2.59",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    }
+  ]
+}

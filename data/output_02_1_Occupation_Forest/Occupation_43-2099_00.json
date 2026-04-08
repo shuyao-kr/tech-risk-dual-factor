@@ -1,0 +1,183 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "43-2099.00",
+    "Title": "Communications Equipment Operators, All Other",
+    "Description": "All communications equipment operators not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "43-2099.00",
+      "Alternate Title": "Communications Equipment Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-2099.00",
+      "Alternate Title": "Equipment Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-2099.00",
+      "Alternate Title": "Facsimile Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-2099.00",
+      "Alternate Title": "Fax Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-2099.00",
+      "Alternate Title": "Interceptor Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-2099.00",
+      "Alternate Title": "News Wire Photo Operator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "43-2099.00",
+      "Alternate Title": "Oil Dispatcher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-2099.00",
+      "Alternate Title": "Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-2099.00",
+      "Alternate Title": "Pay Station Attendant",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "43-2099.00",
+      "Alternate Title": "Protective Signal Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-2099.00",
+      "Alternate Title": "Radio Maintainer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "43-2099.00",
+      "Alternate Title": "Radio Operator",
+      "Short Title": null,
+      "Source(s)": "04,08"
+    },
+    {
+      "O*NET-SOC Code": "43-2099.00",
+      "Alternate Title": "Radio Station Operator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "43-2099.00",
+      "Alternate Title": "Receiver",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "43-2099.00",
+      "Alternate Title": "Relay Dispatcher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-2099.00",
+      "Alternate Title": "Relay Telegrapher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-2099.00",
+      "Alternate Title": "Route Clerk",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "43-2099.00",
+      "Alternate Title": "Service Observer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-2099.00",
+      "Alternate Title": "Telegraph and Teletype Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-2099.00",
+      "Alternate Title": "Telegraph Dispatcher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-2099.00",
+      "Alternate Title": "Telegraph Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-2099.00",
+      "Alternate Title": "Telegrapher",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "43-2099.00",
+      "Alternate Title": "Telegrapher Agent",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "43-2099.00",
+      "Alternate Title": "Telegraphic Typewriter Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-2099.00",
+      "Alternate Title": "Telex Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-2099.00",
+      "Alternate Title": "Wire Transfer Clerk",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "43-2099.00",
+      "Alternate Title": "Wireless Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-2099.00",
+      "Alternate Title": "Wireless Telegrapher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "43-2099.00",
+      "Alternate Title": "Wireless Watcher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    }
+  ]
+}

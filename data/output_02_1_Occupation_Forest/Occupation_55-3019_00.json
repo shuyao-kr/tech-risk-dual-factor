@@ -1,0 +1,573 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "55-3019.00",
+    "Title": "Military Enlisted Tactical Operations and Air/Weapons Specialists and Crew Members, All Other",
+    "Description": "All military enlisted tactical operations and air/weapons specialists and crewmembers not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Advanced Foreign Counterintelligence Specialist (AFCS)",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Advanced Military Source Operations Specialist (AMOS)",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Aerospace Physiological Technician",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Air Launch Weapons Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Air Support Operations Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Airborne Sensor Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Antitank Assault Gunner",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Armament Weapons Support Equipment Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Armor Reconnaissance Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Army Ranger",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Artillery or Naval Gunfire Observer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "ASW Operations Center Electronic Warfare Analyst",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "ASW Operations Center Equipment Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Aviation Survival Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Camouflage Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Chemical Operations Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Chemical, Biological, Radiological, and Nuclear (CBRN) Defense Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Chemical, Biological, Radiological, Nuclear (CBRN)Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Combat Direction Finding System (AN/SRS-1) Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Combat Surveillance and Target Acquisition Crewmember",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Combat Surveillance and Target Acquisition Noncommissioned Officer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Communication Signals Intelligence",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Counter Intelligence Agent",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Counterintelligence Agent",
+      "Short Title": null,
+      "Source(s)": "04,08"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Counterintelligence/Humint Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Cryptographic Center Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Cryptologic Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Cryptologic Technician Technical",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Cv/Cvn Cv-Tsc System Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Defensive Fire Control Systems Operator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Electronic Intelligence (ELINT) Intercept Operator/Analyst",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Electronic Intelligence Interceptor/Analyst",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Electronic Signals Intelligence Exploitation",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Electronic Warfare Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Electronics Warfare Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Expeditionary Warfare Intelligence Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Field Artillery Operations Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Flash Ranging Crewmember",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Flight Operations Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "GWOT IA/ILO Intelligence Support",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "GWOT IA/ILO Intelligence Support, Not Deployed",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "GWOT/IA Joint Special Operations Task Force Member-Deployed",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "In-Flight Refueling Operator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Infantry Indirect Fire Crewmember",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Infantry Operations Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Infantry Weapons Crewmember",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Infantryman",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Intelligence Analyst",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Intelligence Clerk",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Intelligence Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Intermediate Technical ELINT (TECHELINT) Analysis Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Joint Chemical, Biological, Radiological, Nuclear Reconnaissance System Operator (JCBRNRS) LAV Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Landing Support Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Light Air Defense Artillery Crewmember",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Marine",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Mercenary",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Military Source Operations Specialist (MSOS)",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Multi-Discipline Counter-Intelligence Operator/Analyst",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "National Guard Member",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Navy Tactical Human Intelligence (Humint) Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Network Intelligence Analyst",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Operational Intelligence (OPINTEL) Analyst",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Operations Intelligence",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "OUTBOARD System Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "P-3 Armament/Ordnance IMA Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Powered Bridge Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Presidential Support Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Psychological Operations Non-Commissioned Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Psychological Operations Noncommissioned Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Psychological Operations Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Recruit Instructor",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Riverine Assault Craft (RAC) Crewman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Rubber and Plastics Worker",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "S3B Multi-Sensor Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "SEAMARK Advanced Operator Maintainer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Shipboard Chemical, Biological and Radiological-Defense (CBR-D) Operations and Training Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Shipboard Intelligence Analyst",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Signalman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Signals Collector/Analyst",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Signals Intelligence Analyst",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Smoke and Flame Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Soldier",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Sound Ranging Crewmember",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Special Communication Signals Collection Operator/Analyst",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Special Intelligence System Administrator/Communicator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Strategic Debriefing Specialist (SDS)",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Strike Intermediate Armament Maintenanceman",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Subsurface Augmentee ELINT Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Subsurface Augmentee Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Tactical Debriefer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Tactical/Mobile (Tacmobile) Ashore Analysis Systems Operator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Target Aircraft Technician",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Technical Surveillance Countermeasures (TSCM) Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "55-3019.00",
+      "Alternate Title": "Unattended Ground Sensor Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    }
+  ]
+}

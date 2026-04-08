@@ -1,0 +1,2966 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "13-2051.00",
+    "Title": "Financial and Investment Analysts",
+    "Description": "Conduct quantitative analyses of information involving investment programs or financial data of public or private institutions, including valuation of businesses."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Accounting Analyst",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Acquisition Analyst",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Acquisition Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Acquisitions Analyst",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Acquisitions Consultant",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Alternative Financing Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Analyst",
+      "Short Title": null,
+      "Source(s)": "02"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Bank Analyst",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Banking Analyst",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Bond Analyst",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Brand Analyst",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Chartered Financial Analyst (CFA)",
+      "Short Title": "CFA",
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Commodity Analyst",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Corporate Financial Analyst",
+      "Short Title": null,
+      "Source(s)": "04,08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Corporate Securities Research Analyst",
+      "Short Title": null,
+      "Source(s)": "04,08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Corporate Statistical Financial Analyst",
+      "Short Title": null,
+      "Source(s)": "04,08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Credit Products Officer",
+      "Short Title": null,
+      "Source(s)": "02"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Equity Research Analyst",
+      "Short Title": null,
+      "Source(s)": "02"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Finance Analyst",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Financial Analyst",
+      "Short Title": null,
+      "Source(s)": "02,03"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Financial Planning and Analysis Analyst",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Financial Reporting Analyst",
+      "Short Title": null,
+      "Source(s)": "10"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Financial Systems Analyst",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Fiscal Analyst",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Government Incentives Alternative Financing Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Green Material Value-Added Assessor",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Institutional Commodity Analyst",
+      "Short Title": null,
+      "Source(s)": "04,08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Investment Analyst",
+      "Short Title": null,
+      "Source(s)": "02"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Investment Banker",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Investment Officer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Investment Underwriter",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Investor",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "M and A Banker (Mergers and Acquisitions Banker)",
+      "Short Title": "M and A Banker",
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Mergers and Acquisitions Associate (M and A Associate)",
+      "Short Title": "M and A Associate",
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Mergers and Acquisitions Consultant (M and A Consultant)",
+      "Short Title": "M and A Consultant",
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Money Manager",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Mutual Fund Accountant",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Organizational Investment Analyst",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Planning Analyst",
+      "Short Title": null,
+      "Source(s)": "02"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Portfolio Analyst",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Portfolio Manager",
+      "Short Title": null,
+      "Source(s)": "02"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Pricing Analyst",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Pricing Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Prime Broker",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Real Estate Analyst",
+      "Short Title": null,
+      "Source(s)": "02"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Real Estate Investor",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Renewable Energy System Finance Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Securities Analyst",
+      "Short Title": null,
+      "Source(s)": "02"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Securities Consultant",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Securities Research Analyst",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Securities Underwriter",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Statistical Financial Analyst",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Stock Analyst",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Treasury Analyst",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Alternate Title": "Trust Officer",
+      "Short Title": null,
+      "Source(s)": "02"
+    }
+  ],
+  "Interests_Illustrative_Occupations": [
+    {
+      "Element ID": "1.B.3.ah",
+      "Element Name": "Finance",
+      "Interest Type": "Basic",
+      "O*NET-SOC Code": "13-2051.00"
+    }
+  ],
+  "Interests": [
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.B.1.a",
+      "Element Name": "Realistic",
+      "Scale ID": "OI",
+      "Data Value": "1.00",
+      "Date": "11/2023",
+      "Domain Source": "Machine Learning"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.B.1.b",
+      "Element Name": "Investigative",
+      "Scale ID": "OI",
+      "Data Value": "5.06",
+      "Date": "11/2023",
+      "Domain Source": "Machine Learning"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.B.1.c",
+      "Element Name": "Artistic",
+      "Scale ID": "OI",
+      "Data Value": "1.78",
+      "Date": "11/2023",
+      "Domain Source": "Machine Learning"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.B.1.d",
+      "Element Name": "Social",
+      "Scale ID": "OI",
+      "Data Value": "2.25",
+      "Date": "11/2023",
+      "Domain Source": "Machine Learning"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.B.1.e",
+      "Element Name": "Enterprising",
+      "Scale ID": "OI",
+      "Data Value": "5.09",
+      "Date": "11/2023",
+      "Domain Source": "Machine Learning"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.B.1.f",
+      "Element Name": "Conventional",
+      "Scale ID": "OI",
+      "Data Value": "5.54",
+      "Date": "11/2023",
+      "Domain Source": "Machine Learning"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.B.1.g",
+      "Element Name": "First Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "6.00",
+      "Date": "11/2023",
+      "Domain Source": "Machine Learning"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.B.1.h",
+      "Element Name": "Second Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "5.00",
+      "Date": "11/2023",
+      "Domain Source": "Machine Learning"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.B.1.i",
+      "Element Name": "Third Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "2.00",
+      "Date": "11/2023",
+      "Domain Source": "Machine Learning"
+    }
+  ],
+  "Job_Zones": [
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Job Zone": "4",
+      "Date": "11/2021",
+      "Domain Source": "Analyst - Preliminary"
+    }
+  ],
+  "Related_Occupations": [
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Related O*NET-SOC Code": "13-2052.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "1"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Related O*NET-SOC Code": "41-3031.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "2"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Related O*NET-SOC Code": "11-3031.03",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "3"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Related O*NET-SOC Code": "13-2054.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "4"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Related O*NET-SOC Code": "13-2099.01",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "5"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Related O*NET-SOC Code": "13-2041.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "6"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Related O*NET-SOC Code": "11-3031.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "7"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Related O*NET-SOC Code": "13-2072.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "8"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Related O*NET-SOC Code": "43-4011.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "9"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Related O*NET-SOC Code": "15-2051.01",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "10"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Related O*NET-SOC Code": "13-2071.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "11"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Related O*NET-SOC Code": "13-1161.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "12"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Related O*NET-SOC Code": "13-2011.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "13"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Related O*NET-SOC Code": "13-2061.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "14"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Related O*NET-SOC Code": "19-3011.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "15"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Related O*NET-SOC Code": "13-1111.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "16"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Related O*NET-SOC Code": "41-9021.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "17"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Related O*NET-SOC Code": "11-2021.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "18"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Related O*NET-SOC Code": "11-2022.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "19"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Related O*NET-SOC Code": "41-3091.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "20"
+    }
+  ],
+  "Sample_of_Reported_Titles": [
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Reported Job Title": "Analyst",
+      "Shown in My Next Move": "Y"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Reported Job Title": "Credit Products Officer",
+      "Shown in My Next Move": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Reported Job Title": "Equity Research Analyst",
+      "Shown in My Next Move": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Reported Job Title": "Financial Analyst",
+      "Shown in My Next Move": "Y"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Reported Job Title": "Investment Analyst",
+      "Shown in My Next Move": "Y"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Reported Job Title": "Planning Analyst",
+      "Shown in My Next Move": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Reported Job Title": "Portfolio Manager",
+      "Shown in My Next Move": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Reported Job Title": "Real Estate Analyst",
+      "Shown in My Next Move": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Reported Job Title": "Securities Analyst",
+      "Shown in My Next Move": "Y"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Reported Job Title": "Trust Officer",
+      "Shown in My Next Move": "N"
+    }
+  ],
+  "Task_Statements": [
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21579",
+      "Task": "Advise clients on aspects of capitalization, such as amounts, sources, or timing.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21580",
+      "Task": "Analyze financial or operational performance of companies facing financial difficulties to identify or recommend remedies.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21581",
+      "Task": "Assess companies as investments for clients by examining company facilities.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21582",
+      "Task": "Collaborate on projects with other professionals, such as lawyers, accountants, or public relations experts.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21583",
+      "Task": "Collaborate with investment bankers to attract new corporate clients.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21584",
+      "Task": "Conduct financial analyses related to investments in green construction or green retrofitting projects.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21585",
+      "Task": "Confer with clients to restructure debt, refinance debt, or raise new debt.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21586",
+      "Task": "Create client presentations of plan details.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21587",
+      "Task": "Determine the prices at which securities should be syndicated and offered to the public.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21588",
+      "Task": "Develop and maintain client relationships.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21589",
+      "Task": "Draw charts and graphs, using computer spreadsheets, to illustrate technical reports.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21590",
+      "Task": "Employ financial models to develop solutions to financial problems or to assess the financial or capital impact of transactions.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21591",
+      "Task": "Evaluate and compare the relative quality of various securities in a given industry.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21592",
+      "Task": "Evaluate capital needs of clients and assess market conditions to inform structuring of financial packages.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21593",
+      "Task": "Inform investment decisions by analyzing financial information to forecast business, industry, or economic conditions.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21594",
+      "Task": "Interpret data on price, yield, stability, future investment-risk trends, economic influences, and other factors affecting investment programs.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21595",
+      "Task": "Monitor developments in the fields of industrial technology, business, finance, and economic theory.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21596",
+      "Task": "Monitor fundamental economic, industrial, and corporate developments by analyzing information from financial publications and services, investment banking firms, government agencies, trade publications, company sources, or personal interviews.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21597",
+      "Task": "Perform securities valuation or pricing.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21598",
+      "Task": "Prepare all materials for transactions or execution of deals.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21599",
+      "Task": "Prepare plans of action for investment, using financial analyses.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21600",
+      "Task": "Present oral or written reports on general economic trends, individual corporations, and entire industries.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21601",
+      "Task": "Purchase investments for companies in accordance with company policy.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21602",
+      "Task": "Recommend investments and investment timing to companies, investment firm staff, or the public.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21603",
+      "Task": "Specialize in green financial instruments, such as socially responsible mutual funds or exchange-traded funds (ETF) that are comprised of green companies.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21604",
+      "Task": "Supervise, train, or mentor junior team members.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    }
+  ],
+  "Tasks_to_DWAs": [
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21579",
+      "DWA ID": "4.A.4.b.6.I05.D10",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21580",
+      "DWA ID": "4.A.2.a.4.I11.D04",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21581",
+      "DWA ID": "4.A.1.b.1.I02.D04",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21581",
+      "DWA ID": "4.A.2.a.1.I09.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21582",
+      "DWA ID": "4.A.4.a.2.I11.D08",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21583",
+      "DWA ID": "4.A.4.a.2.I06.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21584",
+      "DWA ID": "4.A.2.a.4.I03.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21584",
+      "DWA ID": "4.A.2.a.4.I11.D04",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21585",
+      "DWA ID": "4.A.4.b.6.I11.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21586",
+      "DWA ID": "4.A.4.a.1.I01.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21587",
+      "DWA ID": "4.A.2.b.1.I01.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21588",
+      "DWA ID": "4.A.4.a.4.I01.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21589",
+      "DWA ID": "4.A.2.b.2.I18.D04",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21590",
+      "DWA ID": "4.A.2.a.4.I11.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21591",
+      "DWA ID": "4.A.2.b.1.I01.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21592",
+      "DWA ID": "4.A.2.a.1.I09.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21592",
+      "DWA ID": "4.A.2.a.4.I02.D04",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21593",
+      "DWA ID": "4.A.2.a.4.I11.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21593",
+      "DWA ID": "4.A.2.a.4.I11.D04",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21594",
+      "DWA ID": "4.A.2.a.4.I03.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21594",
+      "DWA ID": "4.A.2.a.4.I11.D04",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21595",
+      "DWA ID": "4.A.2.a.4.I02.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21596",
+      "DWA ID": "4.A.2.a.4.I02.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21597",
+      "DWA ID": "4.A.2.b.1.I01.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21598",
+      "DWA ID": "4.A.3.b.6.I13.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21599",
+      "DWA ID": "4.A.2.b.2.I09.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21600",
+      "DWA ID": "4.A.4.a.3.I03.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21601",
+      "DWA ID": "4.A.4.c.3.I05.D06",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21602",
+      "DWA ID": "4.A.4.b.6.I11.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21603",
+      "DWA ID": "4.A.2.b.3.I01.D21",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21604",
+      "DWA ID": "4.A.4.b.3.I04.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Task ID": "21604",
+      "DWA ID": "4.A.4.b.4.I01.D13",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    }
+  ],
+  "Technology_Skills": [
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Accounting software",
+      "Commodity Code": "43231601",
+      "Commodity Title": "Accounting software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "ADP Workforce Now",
+      "Commodity Code": "43231505",
+      "Commodity Title": "Human resources software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Advanced Portfolio Technologies Report Builder",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Advanced Portfolio Technologies Simulator",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Alteryx software",
+      "Commodity Code": "43232314",
+      "Commodity Title": "Business intelligence and data analysis software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Analyse-it",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "AnalyzerXL",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Annuities analysis software",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Apache Hive",
+      "Commodity Code": "43232304",
+      "Commodity Title": "Data base management system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Apache Pig",
+      "Commodity Code": "43232304",
+      "Commodity Title": "Data base management system software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Apple AppleWorks",
+      "Commodity Code": "43232110",
+      "Commodity Title": "Spreadsheet software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Apple Keynote",
+      "Commodity Code": "43232106",
+      "Commodity Title": "Presentation software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Aspen Graphics Technical Analysis Software",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "BizBench",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "BizPricer",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Bloomberg Professional",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Business Forecast Systems Forecast Pro",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Business intelligence software",
+      "Commodity Code": "43232314",
+      "Commodity Title": "Business intelligence and data analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Corel QuattroPro",
+      "Commodity Code": "43232110",
+      "Commodity Title": "Spreadsheet software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "dailyVest Investment Personalization Platform",
+      "Commodity Code": "43232309",
+      "Commodity Title": "Information retrieval or search software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Data visualization software",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "DealMaven Comparable Company Valuation Analysis",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "DealMaven M&A Accretion/Dilution One-Pager",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "DealMaven Modeling ToolPack for Excel",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "DealMaven PresLink for PowerPoint and Word",
+      "Commodity Code": "43232106",
+      "Commodity Title": "Presentation software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Decisioneering Crystal Ball",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Delphi Technology",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Derivatives Imagine Trading System",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Derivicom FinOptions XL",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Economic forecasting software",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Email software",
+      "Commodity Code": "43233501",
+      "Commodity Title": "Electronic mail software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Experian Credinomics",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Express Business Valuations",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "FileMaker Pro",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Financial modeling software",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "FinEng Solutions PerfoRM",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "FinEng Solutions Quantis",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Fractal pattern analysis software",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Fund accounting software",
+      "Commodity Code": "43231601",
+      "Commodity Title": "Accounting software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Genetic algorithm optimization software",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Genetic algorithm software",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Google Docs",
+      "Commodity Code": "43232104",
+      "Commodity Title": "Word processing software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Google Slides",
+      "Commodity Code": "43232106",
+      "Commodity Title": "Presentation software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Harland Financial Solutions DecisionPro",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Human resource management software HRMS",
+      "Commodity Code": "43231505",
+      "Commodity Title": "Human resources software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "I-flex Solutions Reveleus Investment Performance Measurement",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "IBM Cognos Impromptu",
+      "Commodity Code": "43232314",
+      "Commodity Title": "Business intelligence and data analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "IBM Lotus 1-2-3",
+      "Commodity Code": "43232110",
+      "Commodity Title": "Spreadsheet software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "IBM Lotus Approach",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "IBM Notes",
+      "Commodity Code": "43233501",
+      "Commodity Title": "Electronic mail software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "IBM Power Systems software",
+      "Commodity Code": "43233701",
+      "Commodity Title": "Enterprise system management software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "IBM SPSS Statistics",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Innova Financial Solutions Derivatives Expert",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Intuit QuickBooks",
+      "Commodity Code": "43231601",
+      "Commodity Title": "Accounting software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Ivorix Neurostrategy Finance",
+      "Commodity Code": "43231511",
+      "Commodity Title": "Expert system software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Keypoint DataDesk",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Leading Market Technologies EXPO",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "LexisNexis",
+      "Commodity Code": "43232309",
+      "Commodity Title": "Information retrieval or search software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Longview Consolidation",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Longview Performance Management Platform",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Longview Solutions Khalix",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Market forecast software",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Marketo Marketing Automation",
+      "Commodity Code": "43231514",
+      "Commodity Title": "Sales and marketing software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Mathematical software",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Matheny Pattern Forecaster Plus",
+      "Commodity Code": "43231511",
+      "Commodity Title": "Expert system software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "MergerStat Control Premiums",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "MergerStat Price to Earnings Ratios",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Microsoft Access",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Microsoft Dynamics",
+      "Commodity Code": "43231602",
+      "Commodity Title": "Enterprise resource planning ERP software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Microsoft Dynamics GP",
+      "Commodity Code": "43231602",
+      "Commodity Title": "Enterprise resource planning ERP software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Microsoft Excel",
+      "Commodity Code": "43232110",
+      "Commodity Title": "Spreadsheet software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Microsoft Exchange",
+      "Commodity Code": "43233501",
+      "Commodity Title": "Electronic mail software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Microsoft Office software",
+      "Commodity Code": "43231513",
+      "Commodity Title": "Office suite software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Microsoft OneNote",
+      "Commodity Code": "43232104",
+      "Commodity Title": "Word processing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Microsoft Outlook",
+      "Commodity Code": "43233501",
+      "Commodity Title": "Electronic mail software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Microsoft Power BI",
+      "Commodity Code": "43232314",
+      "Commodity Title": "Business intelligence and data analysis software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Microsoft PowerPoint",
+      "Commodity Code": "43232106",
+      "Commodity Title": "Presentation software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Microsoft Project",
+      "Commodity Code": "43231507",
+      "Commodity Title": "Project management software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Microsoft SharePoint",
+      "Commodity Code": "43232202",
+      "Commodity Title": "Document management software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Microsoft SharePoint Server",
+      "Commodity Code": "43232202",
+      "Commodity Title": "Document management software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Microsoft SQL Server",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Microsoft SQL Server Reporting Services SSRS",
+      "Commodity Code": "43232305",
+      "Commodity Title": "Data base reporting software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Microsoft Visio",
+      "Commodity Code": "43231518",
+      "Commodity Title": "Process mapping and design software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Microsoft Visual Basic",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Microsoft Visual Basic for Applications VBA",
+      "Commodity Code": "43232402",
+      "Commodity Title": "Development environment software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Microsoft Word",
+      "Commodity Code": "43232104",
+      "Commodity Title": "Word processing software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "MicroStrategy",
+      "Commodity Code": "43232314",
+      "Commodity Title": "Business intelligence and data analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "MoneySoft Corporate Valuation",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Monte Carlo simulation software",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Montgomery Investment Technology Bonds XL",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Montgomery Investment Technology Exotics XL",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Montgomery Investment Technology FinTools",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Montgomery Investment Technology Options XL",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Montgomery Investment Technology QuoteTools",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Montgomery Investment Technology Risk XL",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Montgomery Investment Technology SigTools",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Montgomery Investment Technology Utility XL",
+      "Commodity Code": "43232105",
+      "Commodity Title": "Charting software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Moody's KMV CreditEdge",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Moody's RiskCalc",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Moss Adams Profit Mentor",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Mutual fund analysis software",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "NetSuite ERP",
+      "Commodity Code": "43231602",
+      "Commodity Title": "Enterprise resource planning ERP software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Neural network modeling software",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "NeuroSolutions for MatLab",
+      "Commodity Code": "43231511",
+      "Commodity Title": "Expert system software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "NeuroSolutions Trading Solutions",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "OptionVue Options Analysis",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Oracle Business Intelligence Enterprise Edition",
+      "Commodity Code": "43232314",
+      "Commodity Title": "Business intelligence and data analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Oracle Database",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Oracle E-Business Suite Financials",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Oracle Essbase",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Oracle Fusion Applications",
+      "Commodity Code": "43231602",
+      "Commodity Title": "Enterprise resource planning ERP software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Oracle Hyperion",
+      "Commodity Code": "43231602",
+      "Commodity Title": "Enterprise resource planning ERP software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Oracle Hyperion Financial Management",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Oracle JD Edwards EnterpriseOne",
+      "Commodity Code": "43231602",
+      "Commodity Title": "Enterprise resource planning ERP software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Oracle PeopleSoft",
+      "Commodity Code": "43231602",
+      "Commodity Title": "Enterprise resource planning ERP software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Oracle PeopleSoft Financials",
+      "Commodity Code": "43231602",
+      "Commodity Title": "Enterprise resource planning ERP software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Oracle Primavera Enterprise Project Portfolio Management",
+      "Commodity Code": "43231507",
+      "Commodity Title": "Project management software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Palisade Bond @nalyst",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Palisade Evolver",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Palisade StatTools",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Pattern recognition software",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Peer-to-Peer Financial Analysis",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Perforce Helix software",
+      "Commodity Code": "43232401",
+      "Commodity Title": "Configuration management software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Pi Blue OptWorks Excel",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Portfolio management software",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Pricing software",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Qlik Tech QlikView",
+      "Commodity Code": "43232314",
+      "Commodity Title": "Business intelligence and data analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Quantifying marketability discount QMD modeling software",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "R",
+      "Commodity Code": "43232405",
+      "Commodity Title": "Object or component oriented development software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Report generation software",
+      "Commodity Code": "43232104",
+      "Commodity Title": "Word processing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Reporting software",
+      "Commodity Code": "43232305",
+      "Commodity Title": "Data base reporting software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "RiskMetrics Group WealthBench",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Sage 50 Accounting",
+      "Commodity Code": "43231601",
+      "Commodity Title": "Accounting software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Salesforce software",
+      "Commodity Code": "43232303",
+      "Commodity Title": "Customer relationship management CRM software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "SAP Business Objects",
+      "Commodity Code": "43231602",
+      "Commodity Title": "Enterprise resource planning ERP software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "SAP BusinessObjects Data Integrator",
+      "Commodity Code": "43231602",
+      "Commodity Title": "Enterprise resource planning ERP software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "SAP Crystal Reports",
+      "Commodity Code": "43232305",
+      "Commodity Title": "Data base reporting software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "SAP software",
+      "Commodity Code": "43231602",
+      "Commodity Title": "Enterprise resource planning ERP software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "SAS",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "SAS JMP",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Securities analysis software",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Spreadware Business Financial Analysis",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Spreadware Business Valuator",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Spreadware Pro Forma",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "SSA Global Infinium Financial Management",
+      "Commodity Code": "43231602",
+      "Commodity Title": "Enterprise resource planning ERP software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "StataCorp Stata",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Steele Mutual Fund and Variable Annuity Expert",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Structured query language SQL",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "SunGard BancWare",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "SunGard Kiodex Risk Workbench",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Tableau",
+      "Commodity Code": "43232314",
+      "Commodity Title": "Business intelligence and data analysis software",
+      "Hot Technology": "Y",
+      "In Demand": "Y"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Tax software",
+      "Commodity Code": "43231601",
+      "Commodity Title": "Accounting software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "TechHackers Convertible Bond @nalyst",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "TechHackers Credit @nalyst",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "TechHackers Exotic @nalyst",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "TechHackers Financial @nalyst",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "TechHackers IRO @nalyst",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "TechHackers MBS @nalyst",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "TechHackers Swap @nalyst",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Teradata Database",
+      "Commodity Code": "43232304",
+      "Commodity Title": "Data base management system software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Tetrahex Fractal Finance",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "The MathWorks MATLAB",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "TickQuest NeoTicker",
+      "Commodity Code": "43232105",
+      "Commodity Title": "Charting software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Tips Standard Securities Calculation Bond Analytics Module",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Tips Standard Securities Calculation Mortgage-Backed Analytics Module",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "TradeTools Financial Market Databases",
+      "Commodity Code": "43232309",
+      "Commodity Title": "Information retrieval or search software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "TradeTools Monthly U.S. Economic Database",
+      "Commodity Code": "43232309",
+      "Commodity Title": "Information retrieval or search software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Trendsetter Software ProAnalyst",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Unlimited Learning Resources Valusource Pro",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "ValuSource BIZCOMPS",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Ward Systems Group GeneHunter",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Ward Systems Group NeuralShell Predictor",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Ward Systems Group NeuroShell Trader",
+      "Commodity Code": "43232309",
+      "Commodity Title": "Information retrieval or search software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Web browser software",
+      "Commodity Code": "43232705",
+      "Commodity Title": "Internet browser software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Whitebirch Software Projected Financials",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Wolfram Research Derivatives",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Wolfram Research Mathematica",
+      "Commodity Code": "43232605",
+      "Commodity Title": "Analytical or scientific software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Wolfram Research Mathematica Finance Essentials",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Wolfram Research Mathematica UnRisk Pricing Engine",
+      "Commodity Code": "43231604",
+      "Commodity Title": "Financial analysis software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Workday software",
+      "Commodity Code": "43231602",
+      "Commodity Title": "Enterprise resource planning ERP software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Yardi software",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    }
+  ],
+  "Tools_Used": [
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "10-key calculators",
+      "Commodity Code": "44101809",
+      "Commodity Title": "Desktop calculator"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Computer data input scanners",
+      "Commodity Code": "43211711",
+      "Commodity Title": "Scanners"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Desktop computers",
+      "Commodity Code": "43211507",
+      "Commodity Title": "Desktop computer"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Laptop computers",
+      "Commodity Code": "43211503",
+      "Commodity Title": "Notebook computer"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Laser facsimile machines",
+      "Commodity Code": "44101508",
+      "Commodity Title": "Laser fax machine"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Multi-line telephone systems",
+      "Commodity Code": "43191507",
+      "Commodity Title": "Special purpose telephones"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Notebook computers",
+      "Commodity Code": "43211503",
+      "Commodity Title": "Notebook computer"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Personal computers",
+      "Commodity Code": "43211508",
+      "Commodity Title": "Personal computer"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Photocopying equipment",
+      "Commodity Code": "44101501",
+      "Commodity Title": "Photocopiers"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Example": "Tablet computers",
+      "Commodity Code": "43211509",
+      "Commodity Title": "Tablet computer"
+    }
+  ],
+  "Work_Styles": [
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.1.a",
+      "Element Name": "Innovation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.1.a",
+      "Element Name": "Innovation",
+      "Scale ID": "WI",
+      "Data Value": "1.39",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.1.b",
+      "Element Name": "Achievement Orientation",
+      "Scale ID": "DR",
+      "Data Value": "1.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.1.b",
+      "Element Name": "Achievement Orientation",
+      "Scale ID": "WI",
+      "Data Value": "2.24",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.1.c",
+      "Element Name": "Intellectual Curiosity",
+      "Scale ID": "DR",
+      "Data Value": "2.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.1.c",
+      "Element Name": "Intellectual Curiosity",
+      "Scale ID": "WI",
+      "Data Value": "2.50",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.1.d",
+      "Element Name": "Tolerance for Ambiguity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.1.d",
+      "Element Name": "Tolerance for Ambiguity",
+      "Scale ID": "WI",
+      "Data Value": "1.83",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.1.e",
+      "Element Name": "Initiative",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.1.e",
+      "Element Name": "Initiative",
+      "Scale ID": "WI",
+      "Data Value": "1.50",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.1.f",
+      "Element Name": "Adaptability",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.1.f",
+      "Element Name": "Adaptability",
+      "Scale ID": "WI",
+      "Data Value": "1.48",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.1.g",
+      "Element Name": "Self-Confidence",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.1.g",
+      "Element Name": "Self-Confidence",
+      "Scale ID": "WI",
+      "Data Value": "1.70",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.1.h",
+      "Element Name": "Perseverance",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.1.h",
+      "Element Name": "Perseverance",
+      "Scale ID": "WI",
+      "Data Value": "1.80",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.1.i",
+      "Element Name": "Leadership Orientation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.1.i",
+      "Element Name": "Leadership Orientation",
+      "Scale ID": "WI",
+      "Data Value": "1.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.2.a",
+      "Element Name": "Humility",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.2.a",
+      "Element Name": "Humility",
+      "Scale ID": "WI",
+      "Data Value": "-0.35",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.2.b",
+      "Element Name": "Sincerity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.2.b",
+      "Element Name": "Sincerity",
+      "Scale ID": "WI",
+      "Data Value": "0.63",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.2.c",
+      "Element Name": "Empathy",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.2.c",
+      "Element Name": "Empathy",
+      "Scale ID": "WI",
+      "Data Value": "0.58",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.2.d",
+      "Element Name": "Cooperation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.2.d",
+      "Element Name": "Cooperation",
+      "Scale ID": "WI",
+      "Data Value": "1.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.2.e",
+      "Element Name": "Optimism",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.2.e",
+      "Element Name": "Optimism",
+      "Scale ID": "WI",
+      "Data Value": "0.32",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.2.f",
+      "Element Name": "Social Orientation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.2.f",
+      "Element Name": "Social Orientation",
+      "Scale ID": "WI",
+      "Data Value": "1.43",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.3.a",
+      "Element Name": "Cautiousness",
+      "Scale ID": "DR",
+      "Data Value": "3.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.3.a",
+      "Element Name": "Cautiousness",
+      "Scale ID": "WI",
+      "Data Value": "2.03",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.3.b",
+      "Element Name": "Attention to Detail",
+      "Scale ID": "DR",
+      "Data Value": "5.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.3.b",
+      "Element Name": "Attention to Detail",
+      "Scale ID": "WI",
+      "Data Value": "3.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.3.c",
+      "Element Name": "Dependability",
+      "Scale ID": "DR",
+      "Data Value": "6.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.3.c",
+      "Element Name": "Dependability",
+      "Scale ID": "WI",
+      "Data Value": "2.59",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.3.d",
+      "Element Name": "Integrity",
+      "Scale ID": "DR",
+      "Data Value": "4.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.3.d",
+      "Element Name": "Integrity",
+      "Scale ID": "WI",
+      "Data Value": "2.80",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.4.a",
+      "Element Name": "Stress Tolerance",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.4.a",
+      "Element Name": "Stress Tolerance",
+      "Scale ID": "WI",
+      "Data Value": "1.80",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.4.b",
+      "Element Name": "Self-Control",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "13-2051.00",
+      "Element ID": "1.D.4.b",
+      "Element Name": "Self-Control",
+      "Scale ID": "WI",
+      "Data Value": "1.53",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    }
+  ]
+}

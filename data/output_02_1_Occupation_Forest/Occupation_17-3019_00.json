@@ -1,0 +1,195 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "17-3019.00",
+    "Title": "Drafters, All Other",
+    "Description": "All drafters not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "17-3019.00",
+      "Alternate Title": "AutoCAD Technician",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "17-3019.00",
+      "Alternate Title": "Blueprint Engineer",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "17-3019.00",
+      "Alternate Title": "Blueprint Tracer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3019.00",
+      "Alternate Title": "CAD Designer (Computer-Aided Design Designer)",
+      "Short Title": "CAD Designer",
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3019.00",
+      "Alternate Title": "CAD Draftsman (Computer-Aided Design Draftsman)",
+      "Short Title": "CAD Draftsman",
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "17-3019.00",
+      "Alternate Title": "CAD Operator (Computer-Aided Design Operator)",
+      "Short Title": "CAD Operator",
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3019.00",
+      "Alternate Title": "Chief Design Drafter",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "17-3019.00",
+      "Alternate Title": "Chief Drafter",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "17-3019.00",
+      "Alternate Title": "Commercial Drafter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3019.00",
+      "Alternate Title": "Computer Drafter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3019.00",
+      "Alternate Title": "Detail Drafter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3019.00",
+      "Alternate Title": "Detailer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3019.00",
+      "Alternate Title": "Drafter Apprentice",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3019.00",
+      "Alternate Title": "Drafting Detailer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3019.00",
+      "Alternate Title": "Drafting Engineer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3019.00",
+      "Alternate Title": "Drafting Layout Man",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3019.00",
+      "Alternate Title": "Drafting Layout Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3019.00",
+      "Alternate Title": "Draughtsman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3019.00",
+      "Alternate Title": "Drawing Checker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3019.00",
+      "Alternate Title": "Drawing Tracer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3019.00",
+      "Alternate Title": "Engineering Drafter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3019.00",
+      "Alternate Title": "Engineering Technician",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3019.00",
+      "Alternate Title": "Form Designer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3019.00",
+      "Alternate Title": "Geological Drafter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3019.00",
+      "Alternate Title": "Hull Drafter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "17-3019.00",
+      "Alternate Title": "Job Captain",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "17-3019.00",
+      "Alternate Title": "Laboratory Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3019.00",
+      "Alternate Title": "Marine Drafter",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3019.00",
+      "Alternate Title": "Steel Detailer",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "17-3019.00",
+      "Alternate Title": "Tracer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "17-3019.00",
+      "Alternate Title": "Utilities Estimator and Drafter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    }
+  ]
+}

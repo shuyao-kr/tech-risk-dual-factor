@@ -1,0 +1,1954 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "25-2055.00",
+    "Title": "Special Education Teachers, Kindergarten",
+    "Description": "Teach academic, social, and life skills to kindergarten students with learning, emotional, or physical disabilities. Includes teachers who specialize and work with students who are blind or have visual impairments; students who are deaf or have hearing impairments; and students with intellectual disabilities."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Academic Interventionist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Adapted Physical Education Teacher",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Behavior Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Blind Teacher",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Braille Teacher",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Cross-Categorical Special Education Teacher",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Developmentally Delayed Special Education Teacher (DD Special Education Teacher)",
+      "Short Title": "DD Special Education Teacher",
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Early Interventionist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Emotional Disabilities Teacher",
+      "Short Title": null,
+      "Source(s)": "02"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Emotional Support Teacher",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Exceptional Needs Teacher",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Hearing Impaired Itinerant Teacher (HI Itinerant Teacher)",
+      "Short Title": "HI Itinerant Teacher",
+      "Source(s)": "02"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Hearing Impaired Teacher",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Home Therapy Teacher",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Inclusion Special Education Teacher",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Integrated Program Teacher",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Learning and Behavioral Disabilities Teacher",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Learning Disabilities Teacher",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Learning Disabled Teacher",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Learning Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Learning Support Teacher",
+      "Short Title": null,
+      "Source(s)": "02"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Lip Reading Teacher",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Mentally Retarded Teacher",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Mildly Disabled Student Special Education Teacher",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Multi-Handicapped Students Special Education Teacher",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Physically Impaired Teacher",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Primary Special Education Teacher",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Primary Special Educator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Profound Mental Handicaps Special Education Teacher",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Reading Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Resource Program Teacher",
+      "Short Title": null,
+      "Source(s)": "02"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Resource Room Special Education Teacher",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Resource Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Self Contained Special Education Teacher",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Severe Emotional Behavioral Disorders Teacher",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Severe Mental Handicaps Special Education Teacher",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Sign Language Teacher",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Special Education Inclusion Teacher",
+      "Short Title": null,
+      "Source(s)": "02"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Special Education Kindergarten Teacher",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Special Education Resource Teacher",
+      "Short Title": null,
+      "Source(s)": "02"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Alternate Title": "Special Needs Teacher",
+      "Short Title": null,
+      "Source(s)": "08"
+    }
+  ],
+  "Interests": [
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.B.1.a",
+      "Element Name": "Realistic",
+      "Scale ID": "OI",
+      "Data Value": "2.55",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.B.1.b",
+      "Element Name": "Investigative",
+      "Scale ID": "OI",
+      "Data Value": "3.80",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.B.1.c",
+      "Element Name": "Artistic",
+      "Scale ID": "OI",
+      "Data Value": "3.65",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.B.1.d",
+      "Element Name": "Social",
+      "Scale ID": "OI",
+      "Data Value": "7.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.B.1.e",
+      "Element Name": "Enterprising",
+      "Scale ID": "OI",
+      "Data Value": "1.73",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.B.1.f",
+      "Element Name": "Conventional",
+      "Scale ID": "OI",
+      "Data Value": "3.67",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.B.1.g",
+      "Element Name": "First Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "4.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.B.1.h",
+      "Element Name": "Second Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "0.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.B.1.i",
+      "Element Name": "Third Interest High-Point",
+      "Scale ID": "IH",
+      "Data Value": "0.00",
+      "Date": "02/2026",
+      "Domain Source": "Machine Learning/Expert"
+    }
+  ],
+  "Job_Zones": [
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Job Zone": "4",
+      "Date": "11/2021",
+      "Domain Source": "Analyst - Preliminary"
+    }
+  ],
+  "Related_Occupations": [
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Related O*NET-SOC Code": "25-2056.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "1"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Related O*NET-SOC Code": "25-2057.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "2"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Related O*NET-SOC Code": "25-2051.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "3"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Related O*NET-SOC Code": "25-2058.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "4"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Related O*NET-SOC Code": "25-3011.00",
+      "Relatedness Tier": "Primary-Short",
+      "Index": "5"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Related O*NET-SOC Code": "25-9043.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "6"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Related O*NET-SOC Code": "25-2059.01",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "7"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Related O*NET-SOC Code": "25-2012.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "8"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Related O*NET-SOC Code": "25-2021.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "9"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Related O*NET-SOC Code": "25-3041.00",
+      "Relatedness Tier": "Primary-Long",
+      "Index": "10"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Related O*NET-SOC Code": "25-2031.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "11"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Related O*NET-SOC Code": "25-1081.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "12"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Related O*NET-SOC Code": "25-2022.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "13"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Related O*NET-SOC Code": "19-3034.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "14"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Related O*NET-SOC Code": "25-2011.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "15"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Related O*NET-SOC Code": "25-2023.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "16"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Related O*NET-SOC Code": "25-9031.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "17"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Related O*NET-SOC Code": "25-9042.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "18"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Related O*NET-SOC Code": "21-1012.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "19"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Related O*NET-SOC Code": "11-9031.00",
+      "Relatedness Tier": "Supplemental",
+      "Index": "20"
+    }
+  ],
+  "Sample_of_Reported_Titles": [
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Reported Job Title": "Emotional Disabilities Teacher",
+      "Shown in My Next Move": "Y"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Reported Job Title": "Hearing Impaired Itinerant Teacher (HI Itinerant Teacher)",
+      "Shown in My Next Move": "N"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Reported Job Title": "Learning Support Teacher",
+      "Shown in My Next Move": "Y"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Reported Job Title": "Resource Program Teacher",
+      "Shown in My Next Move": "Y"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Reported Job Title": "Special Education Inclusion Teacher",
+      "Shown in My Next Move": "Y"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Reported Job Title": "Special Education Resource Teacher",
+      "Shown in My Next Move": "N"
+    }
+  ],
+  "Task_Statements": [
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22329",
+      "Task": "Administer standardized ability and achievement tests to kindergarten students with special needs.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22330",
+      "Task": "Attend professional meetings, educational conferences, or teacher training workshops to maintain or improve professional competence.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22331",
+      "Task": "Collaborate with other teachers or administrators to develop, evaluate, or revise kindergarten programs.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22332",
+      "Task": "Confer with other staff members to plan, schedule, or conduct activities for a balanced program of instruction, demonstration, and work time that provides students with opportunities to observe, question, and investigate.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22333",
+      "Task": "Confer with parents, administrators, testing specialists, social workers, or other professionals to develop individual educational plans (IEPs) for students' educational, physical, or social development.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22334",
+      "Task": "Confer with parents, guardians, teachers, counselors, or administrators to resolve students' behavioral or academic problems.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22335",
+      "Task": "Control the inventory or distribution of classroom equipment, materials, or supplies.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22336",
+      "Task": "Develop or implement strategies to meet the needs of students with a variety of disabilities.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22337",
+      "Task": "Employ special educational strategies or techniques during instruction to improve the development of sensory- and perceptual-motor skills, language, cognition, or memory.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22338",
+      "Task": "Establish and enforce rules for behavior and procedures for maintaining order among students.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22339",
+      "Task": "Instruct and monitor students in the use and care of equipment or materials to prevent injuries and damage.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22340",
+      "Task": "Instruct students with disabilities in academic subjects, using a variety of techniques, such as phonetics, multisensory learning, or repetition to reinforce learning and meet students' varying needs.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22341",
+      "Task": "Interpret or transcribe classroom materials into Braille or sign language.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22342",
+      "Task": "Maintain accurate and complete student records as required by laws, district policies, or administrative regulations.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22343",
+      "Task": "Meet with parents or guardians to discuss their children's progress, advise them on using community resources, or teach skills for dealing with students' impairments.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22344",
+      "Task": "Modify the general kindergarten education curriculum for students with disabilities.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22345",
+      "Task": "Monitor teachers or teacher assistants to ensure adherence to special education program requirements.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22346",
+      "Task": "Observe and evaluate students' performance, behavior, social development, and physical health.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22347",
+      "Task": "Organize and display students' work in a manner appropriate for their perceptual skills.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22348",
+      "Task": "Organize and supervise games or other recreational activities to promote physical, mental, or social development.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22349",
+      "Task": "Perform administrative duties, such as school library assistance, hall and cafeteria monitoring, and bus loading and unloading.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22350",
+      "Task": "Plan or supervise experiential learning activities, such as class projects, field trips, demonstrations, or visits by guest speakers.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22351",
+      "Task": "Prepare assignments for teacher assistants or volunteers.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22352",
+      "Task": "Prepare classrooms with a variety of materials or resources for children to explore, manipulate, or use in learning activities or imaginative play.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22353",
+      "Task": "Prepare objectives, outlines, or other materials for courses of study, following curriculum guidelines or school or state requirements.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22354",
+      "Task": "Prepare, administer, or grade assignments to evaluate students' progress.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22355",
+      "Task": "Present information in audio-visual or interactive formats, using computers, televisions, audio-visual aids, or other equipment, materials, or technologies.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22356",
+      "Task": "Provide assistive devices, supportive technology, or assistance accessing facilities, such as restrooms.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22357",
+      "Task": "Teach socially acceptable behavior, employing techniques such as behavior modification or positive reinforcement.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22358",
+      "Task": "Visit schools to tutor students with sensory impairments or to consult with teachers regarding students' special needs.",
+      "Task Type": null,
+      "Incumbents Responding": null,
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    }
+  ],
+  "Tasks_to_DWAs": [
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22329",
+      "DWA ID": "4.A.2.a.1.I03.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22330",
+      "DWA ID": "4.A.2.b.3.I01.D18",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22331",
+      "DWA ID": "4.A.4.a.2.I07.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22332",
+      "DWA ID": "4.A.4.a.2.I07.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22333",
+      "DWA ID": "4.A.4.a.2.I07.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22334",
+      "DWA ID": "4.A.4.a.2.I03.D05",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22334",
+      "DWA ID": "4.A.4.b.6.I07.D08",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22335",
+      "DWA ID": "4.A.4.c.3.I01.D05",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22335",
+      "DWA ID": "4.A.4.c.3.I03.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22336",
+      "DWA ID": "4.A.2.b.2.I15.D07",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22337",
+      "DWA ID": "4.A.2.b.2.I15.D07",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22338",
+      "DWA ID": "4.A.2.b.2.I05.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22339",
+      "DWA ID": "4.A.1.a.2.I06.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22339",
+      "DWA ID": "4.A.4.b.3.I05.D05",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22340",
+      "DWA ID": "4.A.2.b.2.I15.D07",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22341",
+      "DWA ID": "4.A.3.b.6.I12.D04",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22342",
+      "DWA ID": "4.A.3.b.6.I08.D12",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22343",
+      "DWA ID": "4.A.4.b.6.I07.D08",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22344",
+      "DWA ID": "4.A.3.b.6.I12.D04",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22345",
+      "DWA ID": "4.A.4.b.4.I01.D06",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22346",
+      "DWA ID": "4.A.1.a.2.I06.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22346",
+      "DWA ID": "4.A.1.a.2.I06.D07",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22346",
+      "DWA ID": "4.A.2.a.1.I03.D04",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22347",
+      "DWA ID": "4.A.3.a.2.I32.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22348",
+      "DWA ID": "4.A.2.b.2.I15.D06",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22349",
+      "DWA ID": "4.A.1.a.2.I06.D04",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22350",
+      "DWA ID": "4.A.2.b.2.I15.D04",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22351",
+      "DWA ID": "4.A.3.b.6.I12.D09",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22352",
+      "DWA ID": "4.A.3.a.2.I32.D01",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22353",
+      "DWA ID": "4.A.2.b.2.I15.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22353",
+      "DWA ID": "4.A.3.b.6.I12.D09",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22354",
+      "DWA ID": "4.A.2.a.1.I03.D02",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22354",
+      "DWA ID": "4.A.2.a.1.I03.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22354",
+      "DWA ID": "4.A.2.a.1.I03.D04",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22355",
+      "DWA ID": "4.A.3.b.6.I12.D03",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22356",
+      "DWA ID": "4.A.4.a.5.I09.D05",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22357",
+      "DWA ID": "4.A.4.b.3.I01.D04",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Task ID": "22358",
+      "DWA ID": "4.A.4.b.3.I02.D10",
+      "Date": "11/2020",
+      "Domain Source": "Analyst"
+    }
+  ],
+  "Technology_Skills": [
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "American Sign Language Browser",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Children's educational software",
+      "Commodity Code": "43232502",
+      "Commodity Title": "Computer based training software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Drawing software",
+      "Commodity Code": "43232102",
+      "Commodity Title": "Graphics or photo imaging software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "EasyCBM",
+      "Commodity Code": "43232502",
+      "Commodity Title": "Computer based training software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Email software",
+      "Commodity Code": "43233501",
+      "Commodity Title": "Electronic mail software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "goQ WordQ",
+      "Commodity Code": "43233413",
+      "Commodity Title": "Voice recognition software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Individualized Educational Program IEP software",
+      "Commodity Code": "43232306",
+      "Commodity Title": "Data base user interface and query software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Microsoft Excel",
+      "Commodity Code": "43232110",
+      "Commodity Title": "Spreadsheet software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Microsoft Office software",
+      "Commodity Code": "43231513",
+      "Commodity Title": "Office suite software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Microsoft Outlook",
+      "Commodity Code": "43233501",
+      "Commodity Title": "Electronic mail software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Microsoft PowerPoint",
+      "Commodity Code": "43232106",
+      "Commodity Title": "Presentation software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Microsoft Word",
+      "Commodity Code": "43232104",
+      "Commodity Title": "Word processing software",
+      "Hot Technology": "Y",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Nuance Dragon NaturallySpeaking",
+      "Commodity Code": "43233413",
+      "Commodity Title": "Voice recognition software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Rethink Ed",
+      "Commodity Code": "43232502",
+      "Commodity Title": "Computer based training software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Scientific Learning Fast ForWord",
+      "Commodity Code": "43232502",
+      "Commodity Title": "Computer based training software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Screen magnification software",
+      "Commodity Code": "43233405",
+      "Commodity Title": "Device drivers or system software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Screen reader software",
+      "Commodity Code": "43233405",
+      "Commodity Title": "Device drivers or system software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Synapse outSPOKEN",
+      "Commodity Code": "43233405",
+      "Commodity Title": "Device drivers or system software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "The vOICe Learning Edition",
+      "Commodity Code": "43233405",
+      "Commodity Title": "Device drivers or system software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Voice activated software",
+      "Commodity Code": "43233413",
+      "Commodity Title": "Voice recognition software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Web browser software",
+      "Commodity Code": "43232705",
+      "Commodity Title": "Internet browser software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Word processing software",
+      "Commodity Code": "43232104",
+      "Commodity Title": "Word processing software",
+      "Hot Technology": "N",
+      "In Demand": "N"
+    }
+  ],
+  "Tools_Used": [
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Adaptive paint brushes",
+      "Commodity Code": "42212109",
+      "Commodity Title": "Handicraft tools or materials or equipment for the physically challenged"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Adaptive scissors",
+      "Commodity Code": "42212109",
+      "Commodity Title": "Handicraft tools or materials or equipment for the physically challenged"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Alternative computer keyboards",
+      "Commodity Code": "43211706",
+      "Commodity Title": "Keyboards"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Braille label makers",
+      "Commodity Code": "42211702",
+      "Commodity Title": "Braille devices for the physically challenged"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Braille note-taking systems",
+      "Commodity Code": "42211702",
+      "Commodity Title": "Braille devices for the physically challenged"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Braille rulers",
+      "Commodity Code": "42211702",
+      "Commodity Title": "Braille devices for the physically challenged"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Braille writers",
+      "Commodity Code": "42211702",
+      "Commodity Title": "Braille devices for the physically challenged"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Compact digital cameras",
+      "Commodity Code": "45121504",
+      "Commodity Title": "Digital cameras"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Compact disk CD players",
+      "Commodity Code": "52161515",
+      "Commodity Title": "Compact disk players or recorders"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Computer data input scanners",
+      "Commodity Code": "43211711",
+      "Commodity Title": "Scanners"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Computer laser printers",
+      "Commodity Code": "43212105",
+      "Commodity Title": "Laser printers"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Computer voice input devices",
+      "Commodity Code": "43211711",
+      "Commodity Title": "Scanners"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Desktop computers",
+      "Commodity Code": "43211507",
+      "Commodity Title": "Desktop computer"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Digital audio recorders",
+      "Commodity Code": "52161535",
+      "Commodity Title": "Digital voice recorders"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Document cameras",
+      "Commodity Code": "45121517",
+      "Commodity Title": "Document camera"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Educational board games",
+      "Commodity Code": "60141102",
+      "Commodity Title": "Board games"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Educational puzzles",
+      "Commodity Code": "60141105",
+      "Commodity Title": "Puzzles"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Emergency first aid kits",
+      "Commodity Code": "42172001",
+      "Commodity Title": "Mobile medical services first aid kits"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Enteral feeding equipment",
+      "Commodity Code": "42231502",
+      "Commodity Title": "Enteral feeding administration sets"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Eye controlled computer mouse equipment",
+      "Commodity Code": "43211708",
+      "Commodity Title": "Computer mouse"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "FM amplification systems",
+      "Commodity Code": "45111701",
+      "Commodity Title": "Assistive listening devices"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Foot operated computer mouse equipment",
+      "Commodity Code": "43211708",
+      "Commodity Title": "Computer mouse"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Head operated joysticks",
+      "Commodity Code": "43211705",
+      "Commodity Title": "Game pads or joy sticks"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Hearing aid devices",
+      "Commodity Code": "42211705",
+      "Commodity Title": "Hearing aid"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Interactive whiteboards",
+      "Commodity Code": "43211903",
+      "Commodity Title": "Touch screen monitors"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Jellybean switches",
+      "Commodity Code": "42211701",
+      "Commodity Title": "Adaptive communication switches for the physically challenged"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Laminating equipment",
+      "Commodity Code": "44102801",
+      "Commodity Title": "Laminators"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Laptop computers",
+      "Commodity Code": "43211503",
+      "Commodity Title": "Notebook computer"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Large display calculators",
+      "Commodity Code": "44101809",
+      "Commodity Title": "Desktop calculator"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Laser canes",
+      "Commodity Code": "42211501",
+      "Commodity Title": "Canes"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Motorized scooters",
+      "Commodity Code": "42192206",
+      "Commodity Title": "Patient scooters"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Mouth operated joysticks",
+      "Commodity Code": "43211705",
+      "Commodity Title": "Game pads or joy sticks"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Optical compound microscopes",
+      "Commodity Code": "41111709",
+      "Commodity Title": "Binocular light compound microscopes"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Optical pointing devices",
+      "Commodity Code": "45111601",
+      "Commodity Title": "Pointers"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Oral suction tubes",
+      "Commodity Code": "42293515",
+      "Commodity Title": "Medical or surgical suction tubing and connectors"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Overhead data projectors",
+      "Commodity Code": "45111607",
+      "Commodity Title": "Overhead projectors"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Page turners",
+      "Commodity Code": "42212110",
+      "Commodity Title": "Page turners for the physically challenged"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Pegboards",
+      "Commodity Code": "42251504",
+      "Commodity Title": "Therapeutic pegboards or activity boards"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Pencil compasses",
+      "Commodity Code": "44111803",
+      "Commodity Title": "Compasses"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Personal computers",
+      "Commodity Code": "43211508",
+      "Commodity Title": "Personal computer"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Photocopying equipment",
+      "Commodity Code": "44101501",
+      "Commodity Title": "Photocopiers"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Play structures",
+      "Commodity Code": "60141201",
+      "Commodity Title": "Balance or gross motor equipment"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Portable communication boards",
+      "Commodity Code": "42211706",
+      "Commodity Title": "Letter or symbol boards for the physically challenged"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Powered wheelchairs",
+      "Commodity Code": "42192210",
+      "Commodity Title": "Wheelchairs"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Reading pens",
+      "Commodity Code": "43211711",
+      "Commodity Title": "Scanners"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Sand tables",
+      "Commodity Code": "60124508",
+      "Commodity Title": "Sand or water tables or activity centers"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Science activity kits",
+      "Commodity Code": "60141009",
+      "Commodity Title": "Childrens science kits"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Sound switches",
+      "Commodity Code": "42211701",
+      "Commodity Title": "Adaptive communication switches for the physically challenged"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Standing aids",
+      "Commodity Code": "42211504",
+      "Commodity Title": "Standers or standing cages or standing aids"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Talking calculators",
+      "Commodity Code": "44101809",
+      "Commodity Title": "Desktop calculator"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Talking thermometers",
+      "Commodity Code": "41112213",
+      "Commodity Title": "Handheld thermometer"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Telecommunication devices TDD",
+      "Commodity Code": "42211707",
+      "Commodity Title": "Telecommunication devices TDD or teletypewriters TTY for the physically challenged"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Toy block sets",
+      "Commodity Code": "60141006",
+      "Commodity Title": "Building blocks"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Trackballs",
+      "Commodity Code": "43211708",
+      "Commodity Title": "Computer mouse"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Voice output devices",
+      "Commodity Code": "42211711",
+      "Commodity Title": "Voice synthesizers for the physically challenged"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Walkers",
+      "Commodity Code": "42211506",
+      "Commodity Title": "Walkers or rollators"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Water tables",
+      "Commodity Code": "60124508",
+      "Commodity Title": "Sand or water tables or activity centers"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Wheelchairs",
+      "Commodity Code": "42192210",
+      "Commodity Title": "Wheelchairs"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Example": "Wireless touch screen monitors",
+      "Commodity Code": "43211903",
+      "Commodity Title": "Touch screen monitors"
+    }
+  ],
+  "Work_Styles": [
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.1.a",
+      "Element Name": "Innovation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.1.a",
+      "Element Name": "Innovation",
+      "Scale ID": "WI",
+      "Data Value": "1.58",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.1.b",
+      "Element Name": "Achievement Orientation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.1.b",
+      "Element Name": "Achievement Orientation",
+      "Scale ID": "WI",
+      "Data Value": "1.83",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.1.c",
+      "Element Name": "Intellectual Curiosity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.1.c",
+      "Element Name": "Intellectual Curiosity",
+      "Scale ID": "WI",
+      "Data Value": "1.41",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.1.d",
+      "Element Name": "Tolerance for Ambiguity",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.1.d",
+      "Element Name": "Tolerance for Ambiguity",
+      "Scale ID": "WI",
+      "Data Value": "1.64",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.1.e",
+      "Element Name": "Initiative",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.1.e",
+      "Element Name": "Initiative",
+      "Scale ID": "WI",
+      "Data Value": "1.72",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.1.f",
+      "Element Name": "Adaptability",
+      "Scale ID": "DR",
+      "Data Value": "4.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.1.f",
+      "Element Name": "Adaptability",
+      "Scale ID": "WI",
+      "Data Value": "2.21",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.1.g",
+      "Element Name": "Self-Confidence",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.1.g",
+      "Element Name": "Self-Confidence",
+      "Scale ID": "WI",
+      "Data Value": "1.57",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.1.h",
+      "Element Name": "Perseverance",
+      "Scale ID": "DR",
+      "Data Value": "3.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.1.h",
+      "Element Name": "Perseverance",
+      "Scale ID": "WI",
+      "Data Value": "2.26",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.1.i",
+      "Element Name": "Leadership Orientation",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.1.i",
+      "Element Name": "Leadership Orientation",
+      "Scale ID": "WI",
+      "Data Value": "1.24",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.2.a",
+      "Element Name": "Humility",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.2.a",
+      "Element Name": "Humility",
+      "Scale ID": "WI",
+      "Data Value": "1.56",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.2.b",
+      "Element Name": "Sincerity",
+      "Scale ID": "DR",
+      "Data Value": "2.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.2.b",
+      "Element Name": "Sincerity",
+      "Scale ID": "WI",
+      "Data Value": "2.46",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.2.c",
+      "Element Name": "Empathy",
+      "Scale ID": "DR",
+      "Data Value": "5.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.2.c",
+      "Element Name": "Empathy",
+      "Scale ID": "WI",
+      "Data Value": "3.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.2.d",
+      "Element Name": "Cooperation",
+      "Scale ID": "DR",
+      "Data Value": "9.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.2.d",
+      "Element Name": "Cooperation",
+      "Scale ID": "WI",
+      "Data Value": "2.82",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.2.e",
+      "Element Name": "Optimism",
+      "Scale ID": "DR",
+      "Data Value": "1.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.2.e",
+      "Element Name": "Optimism",
+      "Scale ID": "WI",
+      "Data Value": "2.58",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.2.f",
+      "Element Name": "Social Orientation",
+      "Scale ID": "DR",
+      "Data Value": "8.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.2.f",
+      "Element Name": "Social Orientation",
+      "Scale ID": "WI",
+      "Data Value": "2.33",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.3.a",
+      "Element Name": "Cautiousness",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.3.a",
+      "Element Name": "Cautiousness",
+      "Scale ID": "WI",
+      "Data Value": "1.72",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.3.b",
+      "Element Name": "Attention to Detail",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.3.b",
+      "Element Name": "Attention to Detail",
+      "Scale ID": "WI",
+      "Data Value": "2.16",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.3.c",
+      "Element Name": "Dependability",
+      "Scale ID": "DR",
+      "Data Value": "0.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.3.c",
+      "Element Name": "Dependability",
+      "Scale ID": "WI",
+      "Data Value": "2.65",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.3.d",
+      "Element Name": "Integrity",
+      "Scale ID": "DR",
+      "Data Value": "10.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.3.d",
+      "Element Name": "Integrity",
+      "Scale ID": "WI",
+      "Data Value": "2.24",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.4.a",
+      "Element Name": "Stress Tolerance",
+      "Scale ID": "DR",
+      "Data Value": "6.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.4.a",
+      "Element Name": "Stress Tolerance",
+      "Scale ID": "WI",
+      "Data Value": "2.24",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.4.b",
+      "Element Name": "Self-Control",
+      "Scale ID": "DR",
+      "Data Value": "7.00",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    },
+    {
+      "O*NET-SOC Code": "25-2055.00",
+      "Element ID": "1.D.4.b",
+      "Element Name": "Self-Control",
+      "Scale ID": "WI",
+      "Data Value": "2.42",
+      "Date": "12/2025",
+      "Domain Source": "AI/Expert"
+    }
+  ]
+}

@@ -1,0 +1,675 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "13-1199.00",
+    "Title": "Business Operations Specialists, All Other",
+    "Description": "All business operations specialists not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Administrative Analyst",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Administrative Assistant",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Attendance Officer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Bar Examiner",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Branch Operation Evaluation Manager",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Business Agent",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Business Development Assistant",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Business Opportunity and Property Investment Broker",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Business Planner",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Business Practices Officer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Business Service Specialist",
+      "Short Title": null,
+      "Source(s)": "03"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Campaign Director",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Campaign Worker",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Campaigner",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Caseworker",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Claim Agent",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Communications Coordinator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Conciliator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Contract Negotiator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Corporate Planner",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Cue Selector",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Customs Broker",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Dealer Compliance Representative",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Demand Planner",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Director of Nurses Registry",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Disaster or Damage Control Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Employee Adviser",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Employee Operations Examiner",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Employee Relations Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Employee's Representative",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Employment Counselor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Employment Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Employment Security Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Employment Supervisor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Energy Control Officer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Ethics Officer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Field Organizer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Fire Assistant",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Fireworks Display Specialist",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Food and Beverage Analyst",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Geophysical Prospecting Permit Agent",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Grant Coordinator",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Grant Manager",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Grant Officer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Grant Writer",
+      "Short Title": null,
+      "Source(s)": "03"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Grants Administrator",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Health Services Coordinator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Hospital Insurance Representative",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Human Resources Advisor",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Import/Export Specialist",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Industrial Relations Analyst",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Industrial Relations Counselor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Industrial Relations Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Industry-Academia Liaison",
+      "Short Title": null,
+      "Source(s)": "03"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Job Training Supervisor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Labor Contract Analyst",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Labor Relations Consultant",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Labor Relations or Personnel Negotiator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Labor Relations Representative",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Labor Relations Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Labor Relations Supervisor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Labor Relations Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Labor Representative",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Lease Buyer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Legislative Assistant",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Liaison Inspection Laboratory Assistant",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Liaison Officer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Library Consultant",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Location Manager",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Mail Distribution Scheme Examiner",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Mediator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Membership Coordinator",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Mystery Shopper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Operations Assistant",
+      "Short Title": null,
+      "Source(s)": "03"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Order Department Supervisor",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Personnel Adviser",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Personnel Analyst",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Personnel Consultant",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Personnel Counselor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Personnel Officer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Personnel Representative",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Personnel Security Specialist",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Personnel Specialist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Personnel Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Police Inspector",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Port Purser",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Pricing Analyst",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Program Analyst",
+      "Short Title": null,
+      "Source(s)": "03"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Property Officer",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Proposal Specialist",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Protocol Officer",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Provider Relations Representative",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Purchase Price Analyst",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Purser",
+      "Short Title": null,
+      "Source(s)": "06,08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Quality Assurance Representative",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Questioned Documents Examiner",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Right-of-Way Agent",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Rules Examiner",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Sewer Line Photo Inspector",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Ship Purser",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Shop Steward",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Social Security Specialist",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Special Agent",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Special Service Officer",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Staff Assistant",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Tariff Publishing Agent",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Technical Consultant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Traffic Personnel Supervisor",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Travel Accommodations Rater",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Utilization Coordinator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "13-1199.00",
+      "Alternate Title": "Veterans Contact Representative",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    }
+  ]
+}

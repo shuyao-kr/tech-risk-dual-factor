@@ -1,0 +1,207 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "27-1019.00",
+    "Title": "Artists and Related Workers, All Other",
+    "Description": "All artists and related workers not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "27-1019.00",
+      "Alternate Title": "Advertising Designer",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "27-1019.00",
+      "Alternate Title": "Architectural Modeler",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-1019.00",
+      "Alternate Title": "Art Appraiser",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "27-1019.00",
+      "Alternate Title": "Art Consultant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-1019.00",
+      "Alternate Title": "Art Objects Repairer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-1019.00",
+      "Alternate Title": "Autographer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-1019.00",
+      "Alternate Title": "Calligrapher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-1019.00",
+      "Alternate Title": "Ceramic Artist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-1019.00",
+      "Alternate Title": "Ceramics Artist",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "27-1019.00",
+      "Alternate Title": "China Painter",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-1019.00",
+      "Alternate Title": "Colorer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-1019.00",
+      "Alternate Title": "Colorist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-1019.00",
+      "Alternate Title": "Commercial Artist",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "27-1019.00",
+      "Alternate Title": "Copyist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-1019.00",
+      "Alternate Title": "Creative Designer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-1019.00",
+      "Alternate Title": "Designer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-1019.00",
+      "Alternate Title": "Flag Decorator",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-1019.00",
+      "Alternate Title": "Frame Stylist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-1019.00",
+      "Alternate Title": "Framer",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "27-1019.00",
+      "Alternate Title": "Furniture Reproducer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-1019.00",
+      "Alternate Title": "Greeting Card Maker",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "27-1019.00",
+      "Alternate Title": "Inker and Opaquer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-1019.00",
+      "Alternate Title": "Ivory Carver",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-1019.00",
+      "Alternate Title": "Memorial Designer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-1019.00",
+      "Alternate Title": "Music Autographer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-1019.00",
+      "Alternate Title": "Music Grapher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-1019.00",
+      "Alternate Title": "Ornamental Metalwork Designer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-1019.00",
+      "Alternate Title": "Photo Stylist (Photographic Stylist)",
+      "Short Title": "Photo Stylist",
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "27-1019.00",
+      "Alternate Title": "Picture Copyist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "27-1019.00",
+      "Alternate Title": "Tattoo Artist",
+      "Short Title": null,
+      "Source(s)": "03,04"
+    },
+    {
+      "O*NET-SOC Code": "27-1019.00",
+      "Alternate Title": "Taxidermist",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "27-1019.00",
+      "Alternate Title": "Visual Artist",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "27-1019.00",
+      "Alternate Title": "Visualizer",
+      "Short Title": null,
+      "Source(s)": "06"
+    }
+  ]
+}

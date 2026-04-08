@@ -1,0 +1,1125 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "49-9099.00",
+    "Title": "Installation, Maintenance, and Repair Workers, All Other",
+    "Description": "All installation, maintenance, and repair workers not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "AMF Mechanic",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Angle Furnaceman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Anglesmith",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Anode Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Anvil Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Anvilsmith",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Armorer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Assembled Wood Products Repairer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Auto Dismantler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Auto Salvage Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Auto Wrecker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Automatic Dispenser Mechanic",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Automatic Pinsetter Adjuster",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Automatic Pinsetter Mechanic",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Automobile Wrecker",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Aviation Safety Equipment Technician",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Barrel Cooper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Barrel Repairer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Beltman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Bench Mechanic",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Billiard Table Mechanic",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Binder and Box Builder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Blacksmith",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Blacksmith Apprentice",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Blemish Remover",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Bonded Structures Repairer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Book Repairer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Bowling Alley Mechanic",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Bowling Pin Setters Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Braider Setter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Buffing and Polishing Wheel Repairer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Car Wrecker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Care Taker",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Caretaker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Casting Repairer",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Chain Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Checkering Machine Adjuster",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Cigarette Lighter Repairer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Complaint Inspector",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Cooper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Cooper Apprentice",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Cooperer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Coopersmith",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Curtain Mender",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Custom Motorcycle Painter",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Deicer Repairer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Display Mechanic",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Doll Repairer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Doll Surgeon",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Drink Box Mechanic",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Electrotype Servicer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Energy Conservation Representative",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Equipment Manager",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Experimental Rocket Sled Mechanic",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Fabric Awning Repairer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Figure Refinisher and Repairer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Finger Cobbler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Finished Metal Repairer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Fire Alarm Repairer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Fire Control Mechanic",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Fire Control Technician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Fire Equipment Inspector",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Fire Equipment Repairer Inspector",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Fire Extinguisher Charger",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Fire Extinguisher Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Fire Extinguisher Mechanic",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Fire Extinguisher Repairer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Fire Extinguisher Repairer Inspector",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Fire Fighting Equipment Specialist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Fishing Gear Mechanic",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Fishing Rod Mechanic",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Frame Repairer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Furnace Repair Mechanic",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Furniture Installer",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Furniture Mechanic",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Gas Meter Installer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Gasoline Pump Installer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Glass-Lined Tank Repairer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Golf Club Maker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Golf Club Repairer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Ground Water Pump Installer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Ground Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Groundsman",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Gun Fitter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Gun Mechanic",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Gun Synchronizer",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Gun Tester",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Gunsmith",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Gunsmith Apprentice",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Hand Spring Repairer Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Handtools Repairer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Handwoven Carpet Mender",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Handwoven Rug Mender",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Hearing-Aid Repairer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Hydraulic Press Operator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Installation Technician",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Installer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Jet Handler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Jet Man",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Jet Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Last Remodeler Repairer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Last Repairer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Lead Tank Mechanic",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Lighting Equipment Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Lubrication Service Technician",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Machine Gun Mechanic",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Maintenance and Repair Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Maintenance Repairman",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Mat Repairer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Match Up Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Materials Disposal Technician",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Mechanic",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Metal Furniture Repairer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Mother Repairer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Needle Board Repairer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Ordnance Artificer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Ordnance Keeper",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Ordnance Mechanic",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Parachute Repairer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Pens and Pencils Repairer",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Picture Framer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Pipe Stem Repairer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Plastic Boat Patcher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Plastics Repairer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Pool Table Mechanic",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Porcelain Enamel Repairer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Pressure Sealer and Tester",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Production Ski Repairer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Propeller Mechanic",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Pump Erector",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Pump Installer",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Pump Rebuilder",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Pump Servicer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Reclamation Worker",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Recooperer",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Repairer",
+      "Short Title": null,
+      "Source(s)": "04,08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Repairman",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Repatcher",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Roller Skate Repairer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Rubber Boots and Shoes Repairer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Rubber Goods Repairer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Safety Lamp Keeper",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Sail Repairer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Self Sealing Fuel Tank Repairer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Service Representative",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Service Technician",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Shipsmith",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Shop Cooper",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Shop Estimator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Sight Effects Specialist",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Silk Screen Repairer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Ski Binding Fitter and Repairer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Ski Lift Mechanic",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Slack Cooper",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Smoking Pipe Repairer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Sports Equipment Repairer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Stock Patcher",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Survival Equipment Repairer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Swimming Pool Maintenance",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Swimming Pool Service Technician",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Swimming Pool Servicer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Tarp Repairer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Tight Cooper",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Tool Adjuster",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Tool Repairer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Toolsmith",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Towel Cabinet Repairer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Toy Electric Train Repairer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Toy Mechanic",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Tub Mender",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Tube Repairer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Umbrella Repairer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Vehicle Dismantler",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Veneer Sheet Repairer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Venetian Blind Cleaner and Repairer",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Voting Machine Mechanic",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Weapons Mechanic",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Wheel and Caster Repairer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Wheel Truer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Wheelwright",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Windmill Mechanic",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Window Film Installer",
+      "Short Title": null,
+      "Source(s)": "03"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Window Repairer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Window Shade Installer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Wood Barrel Reconditioner",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "49-9099.00",
+      "Alternate Title": "Wooden Barrel Mechanic",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    }
+  ]
+}

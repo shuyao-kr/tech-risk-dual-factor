@@ -1,0 +1,177 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "39-3019.00",
+    "Title": "Gambling Service Workers, All Other",
+    "Description": "All gambling service workers not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "39-3019.00",
+      "Alternate Title": "Bingo Attendant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-3019.00",
+      "Alternate Title": "Bingo Caller",
+      "Short Title": null,
+      "Source(s)": "09"
+    },
+    {
+      "O*NET-SOC Code": "39-3019.00",
+      "Alternate Title": "Bingo Checker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-3019.00",
+      "Alternate Title": "Bingo Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-3019.00",
+      "Alternate Title": "Bingo Usher",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "39-3019.00",
+      "Alternate Title": "Card Player",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "39-3019.00",
+      "Alternate Title": "Card Seller",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-3019.00",
+      "Alternate Title": "Card Table Attendant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-3019.00",
+      "Alternate Title": "Cardroom Attendant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-3019.00",
+      "Alternate Title": "Cardroom Plastic Card Grader",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "39-3019.00",
+      "Alternate Title": "Chip Mucker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-3019.00",
+      "Alternate Title": "Chip Person",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-3019.00",
+      "Alternate Title": "Dice Person",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-3019.00",
+      "Alternate Title": "Dice Table Person",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-3019.00",
+      "Alternate Title": "Floor Attendant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-3019.00",
+      "Alternate Title": "Gambler",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-3019.00",
+      "Alternate Title": "Game Attendant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-3019.00",
+      "Alternate Title": "Game Room Attendant",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-3019.00",
+      "Alternate Title": "Identifier",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "39-3019.00",
+      "Alternate Title": "Keno Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-3019.00",
+      "Alternate Title": "Lottery Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-3019.00",
+      "Alternate Title": "Pit Clerk",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-3019.00",
+      "Alternate Title": "Poker Prop Player",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "39-3019.00",
+      "Alternate Title": "Proposition Player",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-3019.00",
+      "Alternate Title": "Shill",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "39-3019.00",
+      "Alternate Title": "Tattoo Identifier",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "39-3019.00",
+      "Alternate Title": "Tattoo Technician",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "39-3019.00",
+      "Alternate Title": "Ticket Dispenser Changer",
+      "Short Title": null,
+      "Source(s)": "06"
+    }
+  ]
+}

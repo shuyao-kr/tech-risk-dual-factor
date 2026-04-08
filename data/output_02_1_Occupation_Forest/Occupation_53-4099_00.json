@@ -1,0 +1,261 @@
+{
+  "Occupation_Info": {
+    "O*NET-SOC Code": "53-4099.00",
+    "Title": "Rail Transportation Workers, All Other",
+    "Description": "All rail transportation workers not listed separately."
+  },
+  "Alternate_Titles": [
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Ballast Cleaning Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Ballast Regulator Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Block Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Car Barn Laborer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Car Retarder Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Control Tower Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Hostler Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Hot Box Checker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Hot Box Spotter",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Interlocker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Interlocking Tower Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Lever Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Oiler Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Power Ballast Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Rail Tractor Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Rail Transportation Tabeler",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Rail Walker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Railroad Hand",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Railroad Worker",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Railroader",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Railway Equipment Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Retarder Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Semaphore Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Signal Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Signal Tower Director",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Signal Tower Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Tableman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Tamping Machine Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Target Man",
+      "Short Title": null,
+      "Source(s)": "06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Target Worker",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Tower Director",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Tower Observer",
+      "Short Title": null,
+      "Source(s)": "04"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Tower Operator",
+      "Short Title": null,
+      "Source(s)": "04,06,08"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Tower Switch Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Tower Watchman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Towerman",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Track Broom Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Trackmobile Operator",
+      "Short Title": null,
+      "Source(s)": "08"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Train Director",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Transfer Table Operator",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Transfer Table Operator Helper",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    },
+    {
+      "O*NET-SOC Code": "53-4099.00",
+      "Alternate Title": "Turntable Engineer",
+      "Short Title": null,
+      "Source(s)": "04,06"
+    }
+  ]
+}
